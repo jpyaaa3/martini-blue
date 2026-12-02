@@ -29,3 +29,6 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Official dataset; acquisition and fingerprints are versioned separately.
+/data/DrivingStereo/Sunny/

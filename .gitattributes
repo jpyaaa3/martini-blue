@@ -1,0 +1,3 @@
+# Preserve the original tracked bytes in the archived Genesis asset.
+dpr_live/src/vision_demo/assets/car.obj -text
+*.pdf binary
