@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "sunny-71ana-stage-audit-20261202",
+  "status": "success",
+  "started_utc": "2026-12-02T11:33:20+00:00",
+  "git_commit": "ebf063b45978856c1de9a18783dbe9a358813c06",
+  "git_dirty_before_run": false,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/diagnose_71ana.py",
+    "--source",
+    "artifacts/upstream/71ana-cb45153/detection.py",
+    "--input",
+    "artifacts/runs/sunny-71ana-pilot12-20261202",
+    "--out",
+    "artifacts/runs/sunny-71ana-stage-audit-20261202"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": null,
+  "console_path": "artifacts/runs/sunny-71ana-stage-audit-20261202/console.log",
+  "ended_utc": "2026-12-02T11:33:25+00:00",
+  "exit_code": 0,
+  "console_sha256": "4a84fdea4514a84e9914c61e5f9183ae0d840ba6e3559882d4d102b2c7fa9099"
+}
