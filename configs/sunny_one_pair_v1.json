@@ -1,0 +1,9 @@
+{
+  "frame_selection": "first timestamp with split=dev and pilot=1 in sunny-v1.csv",
+  "frame_id": "2018-10-19-09-30-39_2018-10-19-09-31-02-413",
+  "right_condition": "original, clean",
+  "left_condition": "deterministic synthetic adherent water drops, target 10 percent",
+  "glass_distance_m": 0.21,
+  "roi_wh": [1756, 800],
+  "stereo": {"max_disparity": 256, "window": 11, "min_ncc": 0.4, "roundtrip_px": 4, "glass_tolerance": 10.0, "residual_threshold": 20}
+}
