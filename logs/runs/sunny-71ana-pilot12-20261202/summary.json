@@ -1,0 +1,52 @@
+{
+  "run": "71ana single-image defaults; fixed 12 development frames",
+  "upstream_commit": "cb451538d162030da21431c34211ea0b65c4ca70",
+  "upstream_sha256": "eccf9d98896da793a0e0ef799b4bf8db1db50f2e63e8587f5259579b3feac8d2",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "pillow": "13.0.0",
+  "resized_wh": [
+    1280,
+    582
+  ],
+  "eval_wh": [
+    1756,
+    800
+  ],
+  "frames": 12,
+  "colors_rgb": {
+    "tp": [
+      0,
+      211,
+      183
+    ],
+    "fn": [
+      255,
+      167,
+      24
+    ],
+    "fp": [
+      222,
+      68,
+      196
+    ]
+  },
+  "total_pixels": {
+    "tp": 210814,
+    "fp": 78781,
+    "fn": 1471460,
+    "tn": 15096545
+  },
+  "pooled": {
+    "precision": 0.7279614634230563,
+    "recall": 0.12531490113976676,
+    "iou": 0.11970892447992823,
+    "f1": 0.21382150639824452
+  },
+  "macro": {
+    "precision": 0.6681865561765514,
+    "recall": 0.12536311360354213,
+    "iou": 0.1194150514085247,
+    "f1": 0.20699660176661863
+  }
+}
