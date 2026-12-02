@@ -2,3 +2,4 @@
 dpr_live/src/vision_demo/assets/car.obj -text
 *.pdf binary
 manifests/sunny-v1.csv text eol=lf
+configs/yamashita_pair*.json text eol=lf

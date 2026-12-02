@@ -1,0 +1,18 @@
+{
+  "width": 640,
+  "height": 480,
+  "focal_px": 700.0,
+  "baseline_m": 0.020,
+  "glass_depth_m": 0.21,
+  "background_depth_m": 3.5,
+  "seed": 20261202,
+  "probe_xy": [355, 240],
+  "spot_radius_xy": [37.0, 29.0],
+  "match": {
+    "max_disparity": 96,
+    "window": 11,
+    "min_ncc": 0.4,
+    "roundtrip_px": 4,
+    "glass_tolerance": 10.0
+  }
+}

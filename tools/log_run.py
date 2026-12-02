@@ -52,6 +52,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--id", required=True, help="unique lowercase run identifier")
     parser.add_argument("--config", type=Path, help="optional configuration file relative to repo root")
+    parser.add_argument("--manifest", default=MANIFEST.as_posix(),
+                        help="data manifest relative to repo root; use 'none' for a generated scene")
     parser.add_argument("command", nargs=argparse.REMAINDER)
     args = parser.parse_args()
     reserved = re.fullmatch(r"con|prn|aux|nul|com[1-9]|lpt[1-9]", args.id)
@@ -70,12 +72,19 @@ def main():
 
     record_file = ROOT / "logs" / "runs" / args.id / "record.json"
     console = ROOT / "artifacts" / "runs" / args.id / "console.log"
+    manifest_path, manifest_hash = None, None
+    if args.manifest != "none":
+        source = (ROOT / args.manifest).resolve()
+        if not source.is_relative_to(ROOT) or not source.is_file():
+            parser.error("--manifest must be 'none' or a file inside the repository")
+        manifest_path = source.relative_to(ROOT).as_posix()
+        manifest_hash = hashlib.sha256(source.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
     record = {
         "schema_version": 1, "id": args.id, "status": "running", "started_utc": utc_now(),
         "git_commit": git("rev-parse", "HEAD"),
         "git_dirty_before_run": bool(git("status", "--porcelain", "--untracked-files=normal")),
-        "manifest": MANIFEST.as_posix(),
-        "manifest_sha256_lf": hashlib.sha256((ROOT / MANIFEST).read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
+        "manifest": manifest_path,
+        "manifest_sha256_lf": manifest_hash,
         "platform": platform.platform(), "python_version": platform.python_version(),
         "argv": argv, "executable": executable, "config": config,
         "console_path": console.relative_to(ROOT).as_posix(),
