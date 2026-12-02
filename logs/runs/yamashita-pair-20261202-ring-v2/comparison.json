@@ -1,0 +1,23 @@
+{
+  "input_sha256": {
+    "left": "2f7a1925dffabc014f9e5b966bd56edc7e92b917ee1dcdbee327a10159527b3d",
+    "right": "b72dadaf106b7aafb258771f0e1be27535611eeabcdcbda89b1034176fa7d78b",
+    "mask_left": "0d27cc46b491d0241d4dbe94162436d0918f9732d7284028102ac9dba211bd04",
+    "mask_right": "6ce98f60d13ac9c465b272b885e52f40a9bd6ec44965968f5a7496850e1c9ac0",
+    "clean_left": "a80eee896c66698eeb1c65c6df89059bbc585d52a4582c763580a006b27be661",
+    "clean_right": "7d4bd1dc1281e7e1f5daab51577dd23b0f0e845c83f48b734350d735d8f8f3e1"
+  },
+  "denominator": "all left stain pixels whose true right background donor is clear and in bounds",
+  "v1": {
+    "visible_occluded_pixels": 3127,
+    "selected_within_1px": 489,
+    "rgb_exact": 281,
+    "both": 259
+  },
+  "v2": {
+    "visible_occluded_pixels": 3127,
+    "selected_within_1px": 3013,
+    "rgb_exact": 2988,
+    "both": 2985
+  }
+}
