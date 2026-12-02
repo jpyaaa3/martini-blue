@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "sunny-v1-data-check-20261202",
+  "status": "success",
+  "started_utc": "2026-12-02T09:22:52+00:00",
+  "git_commit": "ae6b7fe3240dcf9ff554c827680214677187cceb",
+  "git_dirty_before_run": false,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/prepare_sunny.py",
+    "verify"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": null,
+  "console_path": "artifacts/runs/sunny-v1-data-check-20261202/console.log",
+  "ended_utc": "2026-12-02T09:23:00+00:00",
+  "exit_code": 0,
+  "console_sha256": "768542a9da28dc32b8fddc61e70defe7a7eff9252f10875dd3532a837589fbe1"
+}

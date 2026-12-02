@@ -2,6 +2,11 @@
 
 최신 항목이 위에 온다. 새 항목에는 누가 무엇을 바꿨는지, 그 이유, 확인한 근거, 아직 남은 일과 다음 실행을 적는다. 개별 실험은 `logs/runs/<id>/record.json`과 연결한다.
 
+## 2026-12-02 · 첫 공유 실행 기록 · Codex
+
+- 깨끗한 코드 커밋 `ae6b7fe`에서 `python tools/log_run.py --id sunny-v1-data-check-20261202 -- python tools/prepare_sunny.py verify`를 실행해 종료 코드 0을 확인했다. 좌우 500쌍·시차 500장·보정 1개가 고정 매니페스트와 일치했다. [실행 시각·환경·명령·해시](../logs/runs/sunny-v1-data-check-20261202/record.json)
+- 이 실행이 검증한 것은 데이터 재현성이다. 복원 성능 측정의 다음 단계는 아래의 두 평면 NCC 검사다.
+
 ## 2026-12-02 · 실험 계획 v1 및 인수인계 · Codex
 
 - **채택한 설계.** 주 데이터는 DrivingStereo Sunny로 고정했다. 독립 보호창 오염에서 단안 Qian과 비학습 스테레오를 비교한다. 원법 재현은 공통 유리 시차가 양쪽에 들어오는 가상 장치에서 먼저 확인한다. Sunny의 보정으로는 21cm 유리 시차가 영상 폭을 초과하기 때문이다. [비교군과 통과 기준](EXPERIMENT.md)
