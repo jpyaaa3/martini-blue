@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "sunny-real-pair-20261202-water10",
+  "status": "success",
+  "started_utc": "2026-12-02T10:08:29+00:00",
+  "git_commit": "ab92ff33a36fa28b36f1425eded9c5a24a5db04e",
+  "git_dirty_before_run": false,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/run_sunny_pair.py",
+    "--config",
+    "configs/sunny_one_pair_v1.json",
+    "--output",
+    "artifacts/runs/sunny-real-pair-20261202-water10"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "configs/sunny_one_pair_v1.json",
+    "sha256": "3cfe25493a852eb28a18cf5582519f88571ce797e07451337314c35739223515"
+  },
+  "console_path": "artifacts/runs/sunny-real-pair-20261202-water10/console.log",
+  "ended_utc": "2026-12-02T10:09:00+00:00",
+  "exit_code": 0,
+  "console_sha256": "623addcc9634c1a5e265089c0f1d9a492001fc1a1278488945b2eac207ab5f03"
+}

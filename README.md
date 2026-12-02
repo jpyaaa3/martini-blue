@@ -1,6 +1,6 @@
 # Martini Blue · 차량 스테레오 카메라의 오염 복원
 
-같은 왼쪽 카메라 영상이 물방울·진흙·먼지·벌레 자국으로 손상됐을 때, 한 장으로 배경을 추정하는 단안 AI와 오른쪽 카메라에서 대응 화소를 가져오는 비학습 스테레오 보정을 비교한다. 640×480 공통 유리 양성 대조에서 첫 복원과 실패 원인을 측정했다. [실험 그림](logs/runs/yamashita-pair-20261202-ring-v2/comparison.png) · [영역별 측정값](logs/runs/yamashita-pair-20261202-ring-v2/metrics.json)
+같은 왼쪽 카메라 영상이 물방울·진흙·먼지·벌레 자국으로 손상됐을 때, 한 장으로 배경을 추정하는 단안 AI와 오른쪽 카메라에서 대응 화소를 가져오는 비학습 스테레오 보정을 비교한다. DrivingStereo Sunny 실촬영 1쌍에서 왼쪽 물방울 복원을 측정했다. [실제 사진과 결과](logs/runs/sunny-real-pair-20261202-water10/figure.png) · [주행 지표](logs/runs/sunny-real-pair-20261202-water10/metrics.json). 이전 640×480 공통 유리 양성 대조도 별도로 기록했다. [실험 그림](logs/runs/yamashita-pair-20261202-ring-v2/comparison.png) · [영역별 측정값](logs/runs/yamashita-pair-20261202-ring-v2/metrics.json)
 
 | 팀원이 찾는 것 | 위치 |
 |---|---|
