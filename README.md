@@ -1,0 +1,21 @@
+# Martini Blue · 차량 스테레오 카메라의 오염 복원
+
+같은 왼쪽 카메라 영상이 물방울·진흙·먼지·벌레 자국으로 손상됐을 때, 한 장으로 배경을 추정하는 단안 AI와 오른쪽 카메라에서 대응 화소를 가져오는 비학습 스테레오 보정을 비교한다. 현재 단계는 데이터 검증과 실험 설계다.
+
+| 팀원이 찾는 것 | 위치 |
+|---|---|
+| 최근 결정, 진행 상태, 다음 실행 | [팀 작업 로그](docs/TEAM_LOG.md) |
+| 입력·비교군·분할·지표·완료 기준 | [실험 계획 v1](docs/EXPERIMENT.md) |
+| 실행 기록과 인수인계 규칙 | [AGENTS.md](AGENTS.md) |
+| 원본 다운로드·보정·시차 단위 | [데이터 안내](data/DrivingStereo/README.md) |
+| 500프레임의 분할과 파일 해시 | [고정 매니페스트](manifests/sunny-v1.csv) |
+| 기존 논문 조사와 인용 목록 | [문헌 조사 PDF](literature/Martini_Blue_Literature_Review.pdf) · [BibTeX](literature/Martini_Blue_Selected_References.bib) |
+
+저장소 루트에서 Python 3.9 이상으로 실행한다. 공식 데이터 다운로드는 약 2.11 GB이며, 이미 설치된 데이터는 같은 명령이 검증한다.
+
+```sh
+python tools/prepare_sunny.py fetch
+python tools/prepare_sunny.py verify
+```
+
+과거 Genesis 데모는 [dpr_live](dpr_live/README.md)에 보관한다. 문헌 조사 PDF 작성 당시 후보였던 KITTI는 현재 주 실험용 데이터인 DrivingStereo Sunny로 교체했다.

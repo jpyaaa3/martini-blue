@@ -32,3 +32,6 @@ Thumbs.db
 
 # Official dataset; acquisition and fingerprints are versioned separately.
 /data/DrivingStereo/Sunny/
+# Generated trials and temporary dataset downloads.
+/artifacts/
+/data/DrivingStereo/.sunny-*/

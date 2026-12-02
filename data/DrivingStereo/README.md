@@ -2,6 +2,8 @@
 
 본 실험은 같은 차량에서 동시에 찍은 좌우 원해상도 PNG를 쓴다. `Sunny/`는 각 팀원의 로컬 데이터 디렉터리다. 공식 Sunny 폴더의 이름에 `full-size`가 붙은 세 ZIP과 아래 주행 보정 파일을 사용한다. [공식 배포 및 시차 형식](https://drivingstereo-dataset.github.io/) · [Sunny 다운로드](https://drive.google.com/drive/folders/1Fugpyu29fZABySlnF9g9s9BjiQ2MXu0O) · [해당 주행의 보정 파일](https://drive.google.com/file/d/1sbQmThsrCSQZAKBPbgz6Tq5RWJudqcsu/view)
 
+저장소 루트에서 `python tools/prepare_sunny.py fetch`로 설치하거나 `python tools/prepare_sunny.py verify`로 오프라인 검증한다. 각 PNG의 SHA-256은 [프레임 매니페스트](../../manifests/sunny-v1.csv)와 대조하고, 보정 파일도 별도로 검사한다.
+
 | 공식 파일 | 압축 해제 후 저장 위치 | 파일 SHA-256 |
 |---|---|---|
 | left-image-full-size.zip | `Sunny/left/*.png` | `d617d323b2a6e7332bc87511581e5c8e21fe4fd1c3893ccdabbcb9eff99dff14` |
