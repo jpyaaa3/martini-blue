@@ -71,7 +71,8 @@ def score(scene, result, control, config, glass, background):
         "left_xy": [x, y], "true_right_background_xy": [x - background, y],
         "true_right_glass_xy": [x - glass, y], "left_occluded": bool(truth[y, x]),
         "true_donor_visible": bool(visible[y, x]), "detected": bool(detected[y, x]),
-        "raw_ncc_disparity_px": int(disparity[y, x]), "raw_ncc": float(result["score_left"][y, x]),
+        "raw_ncc_disparity_px": int(disparity[y, x]),
+        "raw_ncc": float(result["score_left"][y, x]) if np.isfinite(result["score_left"][y, x]) else None,
         "background_disparity_px": float(result["d_background"][y, x]) if applied else None,
         "selected_right_x": float(result["donor_x"][y, x]) if applied else None,
         "left_rgb": left[y, x].tolist(), "restored_rgb": result["output"][y, x].tolist(),
@@ -123,6 +124,7 @@ def main():
     elapsed = time.perf_counter() - started
     control = restore_left(scene["clean_left"], scene["clean_right"], glass, **cfg["match"])
     metrics = score(scene, result, control, cfg, glass, background)
+    metrics["background_initialization"] = cfg["match"].get("seed_mode", "scanline")
     metrics["numpy_version"], metrics["pillow_version"] = np.__version__, PIL.__version__
     metrics["dirty_pair_elapsed_s"] = round(elapsed, 4)
     metrics["config_sha256"] = sha256(args.config)

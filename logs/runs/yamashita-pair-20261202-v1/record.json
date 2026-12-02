@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "yamashita-pair-20261202-v1",
+  "status": "success",
+  "started_utc": "2026-12-02T09:32:07+00:00",
+  "git_commit": "b57b88e743a263ee1b36b20aacc897a71adf3a2d",
+  "git_dirty_before_run": false,
+  "manifest": null,
+  "manifest_sha256_lf": null,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/run_yamashita_pair.py",
+    "--config",
+    "configs/yamashita_pair_v1.json",
+    "--output",
+    "artifacts/runs/yamashita-pair-20261202-v1"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "configs/yamashita_pair_v1.json",
+    "sha256": "dcaff1a968f92efa990821c1dff36d576af9c20f0c7b84f4b771437620491780"
+  },
+  "console_path": "artifacts/runs/yamashita-pair-20261202-v1/console.log",
+  "ended_utc": "2026-12-02T09:32:14+00:00",
+  "exit_code": 0,
+  "console_sha256": "5a9b6f8504d60548d00977ae2a29d44f3fc035c6665a39538be40f071c2ca41e"
+}

@@ -96,7 +96,56 @@ def _transport(u):
     return beta * np.sqrt(norm_sq)
 
 
-def _background(d, trusted, detected):
+def _components(mask):
+    """Yield the coordinates of each 8-connected component of the estimated mask."""
+    remaining = mask.copy()
+    h, w = mask.shape
+    for y, x in zip(*np.nonzero(mask)):
+        if not remaining[y, x]:
+            continue
+        stack = [(int(y), int(x))]
+        remaining[y, x] = False
+        points = []
+        while stack:
+            y0, x0 = stack.pop()
+            points.append((y0, x0))
+            for row in range(max(0, y0-1), min(h, y0+2)):
+                for col in range(max(0, x0-1), min(w, x0+2)):
+                    if remaining[row, col]:
+                        remaining[row, col] = False
+                        stack.append((row, col))
+        yield np.asarray(points, dtype=np.intp).T
+
+
+def _square_dilation(mask, radius):
+    a = np.pad(mask.astype(np.int32), radius)
+    sums = np.pad(a, ((1, 0), (1, 0))).cumsum(0).cumsum(1)
+    n = 2 * radius + 1
+    return (sums[n:, n:] - sums[:-n, n:] - sums[n:, :-n] + sums[:-n, :-n]) > 0
+
+
+def ring_median_seed(field, disparity, known, detected, window):
+    """Seed each component from a surrounding trusted 2D ring.
+
+    Samples in the NCC half-window halo around any detection are excluded.
+    The outer radius is one further NCC window. An empty ring retains the
+    scanline initialization. All arguments derive from the noisy stereo pair.
+    """
+    r = window // 2
+    outer = r + window
+    valid = known & ~_square_dilation(detected, r)
+    for rows, cols in _components(detected):
+        y0, x0 = max(0, int(rows.min())-outer), max(0, int(cols.min())-outer)
+        sub = np.s_[y0:rows.max()+outer+1, x0:cols.max()+outer+1]
+        component = np.zeros_like(detected[sub])
+        component[rows-y0, cols-x0] = True
+        ring = _square_dilation(component, outer) & valid[sub]
+        samples = disparity[sub][ring]
+        if samples.size:
+            field[rows, cols] = np.median(samples)
+
+
+def _background(d, trusted, detected, window=11, seed_mode="scanline"):
     """Disparity inpainting, adapted from Bertalmío et al., SIGGRAPH 2000.
 
     Initialize missing/unreliable disparities by scanline interpolation. Hold the
@@ -111,7 +160,10 @@ def _background(d, trusted, detected):
         return result
     y, x = np.nonzero(detected)
     roi = np.s_[max(0,y.min()-3):y.max()+4, max(0,x.min()-3):x.max()+4]
-    init = _seed_disparity(d, known)[roi]
+    initial = _seed_disparity(d, known)
+    if seed_mode == "component_ring_median":
+        ring_median_seed(initial, d, known, detected, window)
+    init = initial[roi]
     mask = detected[roi]
     lo, hi = init.min(), init.max()
     if hi > lo:
@@ -129,7 +181,8 @@ def _background(d, trusted, detected):
 
 
 def restore_left(left_rgb, right_rgb, glass_disparity, *, max_disparity=96,
-                 window=11, min_ncc=0.4, roundtrip_px=4, glass_tolerance=10.0):
+                 window=11, min_ncc=0.4, roundtrip_px=4, glass_tolerance=10.0,
+                 seed_mode="scanline"):
     """Restore the left image from two rectified uint8 RGB images and glass disparity.
 
     Disparities in both views use positive xL−xR. Border/textureless pixels
@@ -137,6 +190,8 @@ def restore_left(left_rgb, right_rgb, glass_disparity, *, max_disparity=96,
     includes known non-glass and reconstructed glass pixels, others NaN.
     donor_x is NaN except where a right-view sample was actually copied.
     """
+    if seed_mode not in ("scanline", "component_ring_median"):
+        raise ValueError("Unknown disparity seed mode")
     left, right = np.asarray(left_rgb), np.asarray(right_rgb)
     if (left.shape != right.shape or left.ndim != 3 or left.shape[2] != 3
             or left.dtype != np.uint8 or right.dtype != np.uint8):
@@ -148,7 +203,7 @@ def restore_left(left_rgb, right_rgb, glass_disparity, *, max_disparity=96,
     tl = _trust(dl, dr, sl, -1, min_ncc, roundtrip_px)
     tr = _trust(dr, dl, sr, +1, min_ncc, roundtrip_px)
     al, ar = tl & (abs(dl - glass_disparity) < glass_tolerance), tr & (abs(dr - glass_disparity) < glass_tolerance)
-    bg = _background(dl, tl, al)
+    bg = _background(dl, tl, al, window, seed_mode)
     xpos = np.arange(w)[None, :] - bg
     replaced = al & np.isfinite(xpos) & (xpos >= 0) & (xpos <= w - 1)
     y, x = np.nonzero(replaced)
