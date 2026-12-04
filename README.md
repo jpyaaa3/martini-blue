@@ -1,7 +1,5 @@
 # 물방울 8조건 + DeRaindrop 실행 코드
 
-압축을 풀면 이 README와 두 코드 폴더가 나온다. `martini-blue`는 팀 GitHub 저장소 이름이고, 이 묶음의 기능 이름은 아니다.
-
 ## 들어 있는 것
 
 - `waterdrop_conditions/`: 공통 물방울 생성 코드 1개 + 설정 JSON 8개
