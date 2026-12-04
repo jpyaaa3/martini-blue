@@ -26,7 +26,7 @@ def restore(left, right, cfg, *, trace=None):
     n = cfg["disparities"]
     def match(first, second, minimum):
         matcher = cv2.StereoSGBM_create(minDisparity=minimum, numDisparities=n,
-            blockSize=5, P1=200, P2=800, uniquenessRatio=10, speckleWindowSize=60,
+            blockSize=5, P1=200, P2=800, uniquenessRatio=cfg.get("uniqueness",10), speckleWindowSize=cfg.get("speckle",60),
             speckleRange=2, mode=cv2.STEREO_SGBM_MODE_SGBM_3WAY)
         return matcher.compute(first, second).astype(np.float32) / 16
     dl, dr = match(a, b, 0), match(b, a, 1-n)
