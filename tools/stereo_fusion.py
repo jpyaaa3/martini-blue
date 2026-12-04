@@ -68,7 +68,8 @@ def restore_pair(left, right, binary, *, return_geometry=False):
             # Independent Windows benchmark drivers share this Ubuntu VM.
             # flock releases the lock automatically when the SPS command exits.
             cmd = ["wsl", "-d", "Ubuntu-22.04", "--cd", linux(folder), "--",
-                   "flock", "-x", "/tmp/martini-blue-sps.lock", linux(binary)]
+                   "flock", "-x", "/tmp/martini-blue-sps.lock", "sh",
+                   linux(Path(__file__).with_name("sps_memory_guard.sh")), linux(binary)]
         else:
             cmd = [str(binary)]
         subprocess.run(cmd+["left.png","right.png"], cwd=folder, check=True)

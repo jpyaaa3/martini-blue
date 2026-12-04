@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "sunny-material-pilot12-v2",
+  "status": "failed",
+  "started_utc": "2026-12-04T08:28:49+00:00",
+  "git_commit": "89143bfee18688df8ef8ffa344adfb889568d969",
+  "git_dirty_before_run": true,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/resume_sunny_stereo.py",
+    "materials",
+    "--config",
+    "configs/sunny_fusion_v1.json",
+    "--out",
+    "artifacts/runs/sunny-material-pilot12-v2/frames"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "configs/sunny_fusion_v1.json",
+    "sha256": "f5b748f1f7acd0eae82773f9c7e5dff68d307d75850c89e7a0109ca0f0564690"
+  },
+  "console_path": "artifacts/runs/sunny-material-pilot12-v2/console.log",
+  "ended_utc": "2026-12-04T08:34:39+00:00",
+  "exit_code": 1,
+  "console_sha256": "48cb45630ecd5c840dbfebc8a46eee5500eed6f7f09ccc5fd32a9d50e95b446b"
+}

@@ -20,6 +20,8 @@ def main():
     parser.add_argument("experiment", choices=RUNS)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--config", type=Path, required=True)
+    parser.add_argument("--use-latest", action="store_true",
+                        help="Also import audited results of the subsequent failed serial run")
     args = parser.parse_args()
     parent, script, split, expected = RUNS[args.experiment]
     record = json.loads((ROOT/"logs/runs"/parent/"record.json").read_text())
@@ -41,6 +43,21 @@ def main():
             target = args.out/relative
             target.parent.mkdir(exist_ok=True,parents=True)
             target.write_bytes(blob)
+    if args.use_latest:
+        from audit_stereo_results import audit
+        newer = {"water":"sunny-context-water-test402-v3","materials":"sunny-material-pilot12-v2"}[args.experiment]
+        newer_record = json.loads((ROOT/"logs/runs"/newer/"record.json").read_text())
+        assert newer_record["exit_code"] != 0 and newer_record["config"]["sha256"] == record["config"]["sha256"]
+        audit(newer, "water-test" if args.experiment == "water" else "material-pilot", True)
+        recent = ROOT/"artifacts/runs"/newer/"frames"
+        for path in recent.rglob("*.json"):
+            dest = args.out/path.relative_to(recent)
+            if dest.exists():
+                assert dest.read_bytes() == path.read_bytes()
+            else:
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copyfile(path,dest)
+        original = recent
     for image in original.rglob("*.jpg"):
         target = args.out/image.relative_to(original)
         target.parent.mkdir(exist_ok=True,parents=True)
