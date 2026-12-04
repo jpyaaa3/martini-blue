@@ -1,0 +1,21 @@
+{
+  "pixels": 74266800,
+  "known": 3207663,
+  "common": 2299681,
+  "before_missing": 19475351,
+  "before_within2": 1950120,
+  "before_common_sum": 5355735.652064644,
+  "after_missing": 15318186,
+  "after_within2": 2138516,
+  "after_common_sum": 4883466.442152713,
+  "before_missing_pct": 26.223495559253934,
+  "before_common_mae": 2.3289037271102573,
+  "before_within2_pct": 60.79566338483812,
+  "after_missing_pct": 20.62588666806702,
+  "after_common_mae": 2.1235408050737097,
+  "after_within2_pct": 66.66897364218124,
+  "frames": 75,
+  "less_missing": 72,
+  "less_error": 66,
+  "both": 65
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "sunny-vertical-dev75-v1",
+  "status": "success",
+  "started_utc": "2026-12-04T05:58:53+00:00",
+  "git_commit": "4c67143855a603081788d91771783d6ab83bbfde",
+  "git_dirty_before_run": false,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/validate_vertical.py",
+    "--config",
+    "configs/sunny_surface_v1.json",
+    "--out",
+    "artifacts/runs/sunny-vertical-dev75-v1"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "configs/sunny_surface_v1.json",
+    "sha256": "1c6eae8cb8cf5f4cf2e919df6ae3f0cb313b0c2764b34e370b98671745367e84"
+  },
+  "console_path": "artifacts/runs/sunny-vertical-dev75-v1/console.log",
+  "ended_utc": "2026-12-04T06:02:51+00:00",
+  "exit_code": 0,
+  "console_sha256": "19949d4e526dc97365749b360b1d7d144fd22e403aa3d41bf22bac4cd29c1cbb"
+}
