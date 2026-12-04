@@ -22,7 +22,7 @@ def _sample(rgb, x, y):
     return (1 - ty) * top + ty * bottom
 
 
-def contaminate(left_rgb, frame_id, *, side="L", diagnostics=None):
+def contaminate(left_rgb, frame_id, *, side="L", diagnostics=None, coverage_pct=10):
     """Return a new uint8 RGB, evaluation mask, and JSON-safe rendering metadata.
 
     If supplied, diagnostics receives float32 spatial strength and source-lookup
@@ -37,8 +37,11 @@ def contaminate(left_rgb, frame_id, *, side="L", diagnostics=None):
         raise ValueError("a frame must be at least 64 x 64")
     roi_w, roi_h = w - w % 4, h - h % 4
     area = roi_w * roi_h
-    target = 0.10 * area
-    identifier = f"v1|{frame_id}|water|10|{side}|0"
+    if coverage_pct not in (5, 10, 15):
+        raise ValueError("Supported coverage percentages are 5, 10 and 15")
+    fraction = coverage_pct / 100
+    target = fraction * area
+    identifier = f"v1|{frame_id}|water|{coverage_pct}|{side}|0"
     seed = int.from_bytes(hashlib.sha256(identifier.encode("utf-8")).digest()[:8], "big")
     rng = np.random.Generator(np.random.PCG64(seed))
     dirty = rgb.copy()
@@ -94,11 +97,11 @@ def contaminate(left_rgb, frame_id, *, side="L", diagnostics=None):
             diagnostics["strength"][box][support] = weight[support]
             diagnostics["displacement_px"][box][support] = displacement[support]
         shapes.append([float(n) for n in (cx, cy, rx, ry, angle, refraction)])
-    if abs(covered / area - 0.10) > 0.01:
+    if abs(covered / area - fraction) > 0.01:
         raise RuntimeError("could not synthesize the planned 10% covered area")
     info = {
         "renderer": "photograph_cap_gradient_v1", "material": "water", "seed_key": identifier,
-        "seed": seed, "rng": "PCG64", "roi_wh": [roi_w, roi_h], "target_coverage": 0.10,
+        "seed": seed, "rng": "PCG64", "roi_wh": [roi_w, roi_h], "target_coverage": fraction,
         "coverage": covered / area, "mask_pixels_roi": covered, "drop_count": len(shapes),
         "placement_trials": attempt - (1 if covered >= target - 0.0007 * area else 0),
         "shape_columns": ["cx", "cy", "radius_x", "radius_y", "angle_rad", "refraction"],
