@@ -1,0 +1,61 @@
+{
+  "branches": {
+    "edge": {
+      "success": 178273,
+      "copied": 52489,
+      "harm": 48006,
+      "left_only": 245472,
+      "right_only": 237295,
+      "left_only_picked": 192242,
+      "right_only_picked": 52719
+    },
+    "texture": {
+      "success": 57692,
+      "copied": 29015,
+      "harm": 25984,
+      "left_only": 142509,
+      "right_only": 104642,
+      "left_only_picked": 63883,
+      "right_only_picked": 29080
+    },
+    "bright": {
+      "success": 18191,
+      "copied": 35277,
+      "harm": 33546,
+      "left_only": 71777,
+      "right_only": 63143,
+      "left_only_picked": 31058,
+      "right_only_picked": 35359
+    },
+    "dark": {
+      "success": 4990,
+      "copied": 7280,
+      "harm": 6434,
+      "left_only": 9754,
+      "right_only": 11856,
+      "left_only_picked": 6149,
+      "right_only_picked": 7286
+    }
+  },
+  "sky": {
+    "x": 448,
+    "y": 0,
+    "label": 2,
+    "offset": -1.0,
+    "crop_harm": 2900,
+    "component_harm_in_crop": 1429,
+    "branch": "bright",
+    "right": 1,
+    "area": 1451,
+    "mean_l": 244.3239145416954,
+    "mean_r": 197.70158511371469,
+    "var_l": 546.0908064544474,
+    "var_r": 858.9330023116736,
+    "edge_l": 64.87163543701172,
+    "edge_r": 364.6624450683594
+  },
+  "prior_counts": {
+    "improved": 280749,
+    "damaged": 353480
+  }
+}

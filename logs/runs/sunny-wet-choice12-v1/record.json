@@ -1,0 +1,13 @@
+{
+  "type": "post-hoc development diagnostic",
+  "parent_commit": "fd63427",
+  "verified_frozen_outputs": true,
+  "parent_run": "sunny-wet-sps12-v1",
+  "argv": [
+    "python",
+    "tools/audit_wet_choice.py"
+  ],
+  "completed_frames": 12,
+  "id": "sunny-wet-choice12-v1",
+  "config": "configs/sunny_surface_v1.json"
+}

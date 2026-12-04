@@ -54,7 +54,7 @@ def restore(left, right, cfg, *, trace=None):
     return output, eye, bg, warp
 
 
-def select_donor(left, warp, valid, anchors, cfg):
+def select_donor(left, warp, valid, anchors, cfg, *, trace=None):
     """Select left/right RGB after the disparity estimator has registered the pair."""
     a = gray(left)
     # Median camera offset, estimated on mutually consistent matches.
@@ -83,13 +83,23 @@ def select_donor(left, warp, valid, anchors, cfg):
         al, ar = a[box][region], b[box][region]
         vl, vr = al.var(), ar.var()
         if max(vl,vr) <= cfg["P"]:
+            branch = "edge"
             dirty_left = va[box][edge].mean() > vb[box][edge].mean()
         elif min(vl,vr) > cfg["P"] and abs(vl-vr) > cfg["Q"]:
+            branch = "texture"
             dirty_left = vl < vr
         else:
             ml, mr = al.mean(), ar.mean()
+            branch = "bright" if ml+mr > cfg["R"] else "dark"
             dirty_left = ml > mr if ml+mr > cfg["R"] else ml < mr
         eye[box][region] = 2 if dirty_left else 1
+        if trace is not None:
+            trace["regions"][label] = dict(branch=branch, right=int(dirty_left),
+                area=int(area), mean_l=float(al.mean()), mean_r=float(ar.mean()),
+                var_l=float(vl), var_r=float(vr), edge_l=float(va[box][edge].mean()),
+                edge_r=float(vb[box][edge].mean()))
+    if trace is not None:
+        trace.update(labels=labels, offset=float(delta))
     output = left.copy()
     output[eye==2] = warp[eye==2]
     return output, eye
