@@ -1,9 +1,10 @@
 """Render one two-column, three-row sheet per stereo pair from saved RGB files."""
 import argparse
 import csv
+import math
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 LABELS = ("Clean left", "Clean right", "Contaminated left", "Contaminated right",
@@ -18,13 +19,15 @@ def render(folder, frame_id, destination):
         w, h = restored.size
     tile_w = 878
     tile_h = round(tile_w * h / w)
-    with Image.open(folder / "eye_codes.png") as codes:
-        if codes.size != (w, h) or not set(codes.getdata()).issubset({0, 1, 2, 3}):
-            raise ValueError("Invalid eye-selection map")
-        usable = codes.convert("L").point(lambda value: 255 if value != 3 else 0)
-    tile_mask = usable.resize((tile_w, tile_h), Image.Resampling.NEAREST)
-    inset = ImageOps.expand(tile_mask, 1, fill=0).filter(ImageFilter.MinFilter(3))
-    outline = ImageChops.subtract(tile_mask, inset.crop((1, 1, tile_w+1, tile_h+1)))
+    # Same intrinsics and row coordinates in the rectified Sunny pair.
+    calib = data / "calibration" / (frame_id.split("_")[0] + ".txt")
+    fields = dict(line.split(":", 1) for line in calib.read_text().splitlines() if ":" in line)
+    left_p = list(map(float, fields["P_rect_101"].split()))
+    right_p = list(map(float, fields["P_rect_103"].split()))
+    depth_m = 20
+    shift = (left_p[3] - right_p[3]) / depth_m + left_p[2] - right_p[2]
+    start = math.ceil(shift)
+    bounds = (round(start*tile_w/w), 0, tile_w-1, tile_h-1)
     red = (255, 42, 42)
     band = 36
     sheet = Image.new("RGB", (2 * tile_w, 3 * (tile_h + band)), "#17232b")
@@ -38,9 +41,9 @@ def render(folder, frame_id, destination):
             tile = src.crop((0, 0, w, h)).convert("RGB").resize((tile_w, tile_h), Image.Resampling.LANCZOS)
         draw.text((x + 10, y + 3), label, font=font, fill="white")
         if i >= 4:
-            tile.paste(red, mask=outline)
-            draw.line((x+tile_w-245, y+18, x+tile_w-215, y+18), fill=red, width=3)
-            draw.text((x+tile_w-206, y+5), "Usable right region", font=font, fill="white")
+            ImageDraw.Draw(tile).rectangle(bounds, outline=red, width=2)
+            draw.line((x+tile_w-335, y+18, x+tile_w-305, y+18), fill=red, width=3)
+            draw.text((x+tile_w-296, y+5), f"Geometric overlap at {depth_m} m", font=font, fill="white")
         sheet.paste(tile, (x, y + band))
     sheet.save(destination, quality=94, subsampling=0)
 
