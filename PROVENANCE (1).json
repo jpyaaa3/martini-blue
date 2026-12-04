@@ -1,0 +1,16 @@
+{
+  "renderer": "waterdrop_conditions_v2",
+  "upstream_repository": "https://github.com/jpyaaa3/martini-blue",
+  "upstream_commit": "ec8996113bb12e450bf2dff30aa69dda46ac7dbb",
+  "upstream_path": "tools/road_drops.py",
+  "upstream_local_copy_sha256": "ac9809bf227332ade008242d30bf7420dfb27f7b8077516c810f1d362d06f44e",
+  "changes": [
+    "Eight separate factorial JSON configs",
+    "Clarity-independent geometry and geometric coverage mask",
+    "Shared sharp/soft geometry",
+    "Explicit crop before synthesis",
+    "Full droplet appearance blur",
+    "Source and result hashes, metadata, CLI and tests"
+  ],
+  "license_note": "Team-derived code; no new license assigned"
+}

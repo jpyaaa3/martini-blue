@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/rui1996/DeRaindrop",
+  "commit": "a52440ded1c30c7755a338ffeb6945bdac2297e4",
+  "weights_sha256": "d3a33a82b6bad049d414833213abaf5ee45c9db168ed7bb9d105615dcf30587d",
+  "changes": [
+    "Remove unused imports",
+    "Allocate recurrent states on input device",
+    "Replace F.tanh with torch.tanh",
+    "BGR 0-1 input and top-left multiple-of-four crop preserved",
+    "Output clipped and rounded to uint8 PNG; no JPEG compression"
+  ]
+}
