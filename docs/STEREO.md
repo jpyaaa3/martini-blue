@@ -23,7 +23,13 @@ SPS는 [저자 배포본](https://home.ttic.edu/~dmcallester/SPS/spsstereo.zip)�
 
 주변 분포와 가중치 규칙은 팀 구현이다. 통계적 원리는 [OpenCV 히스토그램 역투영](https://docs.opencv.org/4.8.0/d6/dc7/group__imgproc__hist.html)과 관련된다. 국소 빈도 계산에는 OpenCV의 상자 필터를 사용한다. [OpenCV 소스](https://github.com/opencv/opencv/tree/4.x/modules/imgproc/src)
 
-두 눈의 색이 모두 틀렸거나 주변에 비교할 배경 색이 부족하면 깨끗한 배경을 보장할 수 없다. 자연 차폐 및 카메라 노출 차이도 복사 판단에 영향을 줄 수 있다. 실제 Sunny 장면에 독립적으로 합성한 물방울에서의 측정값은 [12쌍 실험](../logs/runs/sunny-context12-v1/summary.json) 및 팀 로그에 기록한다.
+주변에 비교할 배경색이 부족하거나 두 눈에 모두 오염이 있으면 복원이 어려워진다. 자연 차폐 및 좌우 노출 차이도 복사 판단에 영향을 준다.
+
+## 검증된 성능
+
+동일 주행의 별도 평가 구간 402쌍에서 좌우에 독립 물방울 10%를 합성했다. 왼쪽 오염 내부 MAE는 0.09158에서 0.07515로, 전체 MAE는 0.00914에서 0.00836으로 줄었다. 전체 MAE가 개선된 장면은 360/402쌍이다. 원래 깨끗한 영역의 MAE는 0.00095였다. 기존 야마시타 양안 규칙은 같은 시차로 내부 MAE 0.07024, 외부 MAE 0.00610을 기록했다. [평가 분할 요약](../logs/runs/sunny-context-water-test402-v4/summary.json) · [프레임별 결과](../logs/runs/sunny-context-water-test402-v4/verified-scores.csv) · [정렬 및 복원 그림](../logs/runs/sunny-context-water-test402-v4/report)
+
+개발 12쌍의 물·진흙·먼지막·벌레 자국 근사, 두 면적, 오른쪽 두 조건을 조합한 192개 오염 조건 중 188개에서 전체 MAE가 개선됐다. 같은 12쌍의 무오염 대조 평균 MAE는 0.00048이다. [조건별 점수](../logs/runs/sunny-material-pilot12-v3/summary.csv) · [재질별 그림](../logs/runs/sunny-material-pilot12-v3/report)
 
 ## 팀 재현
 

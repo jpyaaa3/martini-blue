@@ -31,6 +31,7 @@ def audit(run, kind, partial):
                              for p in (5,15) for s in ("clear","dirty")})
     invalid_psnr = Counter()
     cond_counts = defaultdict(Counter)
+    paired_inputs = {}
     seen = set()
     values = defaultdict(list)
     per_frame = []
@@ -67,6 +68,10 @@ def audit(run, kind, partial):
             sums[key] += val
             metrics_counts[key] += val
         metrics = row if is_water else row["scores"]
+        if not is_water and pct:
+            pair = (fid, mat, pct)
+            left_input = (row["left_seed"], count, metrics["input"])
+            assert paired_inputs.setdefault(pair, left_input) == left_input, path
         assert metrics["input"]["outside"] == metrics["oracle_left_mask"]["outside"] == 0, path
         for method in METHODS:
             s = metrics[method]
