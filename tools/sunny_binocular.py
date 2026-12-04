@@ -50,6 +50,13 @@ def restore(left, right, cfg, *, trace=None):
         bg = extend_background(bg, dl, anchors, cfg['surface'])
     valid = np.isfinite(bg) & (x >= bg)
     warp = cv2.remap(right, np.where(valid,x-bg,-1), y, cv2.INTER_LINEAR)
+    output, eye = select_donor(left,warp,valid,anchors,cfg)
+    return output, eye, bg, warp
+
+
+def select_donor(left, warp, valid, anchors, cfg):
+    """Select left/right RGB after the disparity estimator has registered the pair."""
+    a = gray(left)
     # Median camera offset, estimated on mutually consistent matches.
     b = gray(warp)
     delta = np.median(a[anchors].astype(float)-b[anchors]) if anchors.any() else 0
@@ -85,7 +92,7 @@ def restore(left, right, cfg, *, trace=None):
         eye[box][region] = 2 if dirty_left else 1
     output = left.copy()
     output[eye==2] = warp[eye==2]
-    return output, eye, bg, warp
+    return output, eye
 
 
 def panel(images, labels, width=530):
