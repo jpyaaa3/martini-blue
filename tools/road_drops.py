@@ -22,7 +22,7 @@ def _sample(rgb, x, y):
     return (1 - ty) * top + ty * bottom
 
 
-def contaminate(left_rgb, frame_id, *, diagnostics=None):
+def contaminate(left_rgb, frame_id, *, side="L", diagnostics=None):
     """Return a new uint8 RGB, evaluation mask, and JSON-safe rendering metadata.
 
     If supplied, diagnostics receives float32 spatial strength and source-lookup
@@ -38,7 +38,7 @@ def contaminate(left_rgb, frame_id, *, diagnostics=None):
     roi_w, roi_h = w - w % 4, h - h % 4
     area = roi_w * roi_h
     target = 0.10 * area
-    identifier = f"v1|{frame_id}|water|10|L|0"
+    identifier = f"v1|{frame_id}|water|10|{side}|0"
     seed = int.from_bytes(hashlib.sha256(identifier.encode("utf-8")).digest()[:8], "big")
     rng = np.random.Generator(np.random.PCG64(seed))
     dirty = rgb.copy()
