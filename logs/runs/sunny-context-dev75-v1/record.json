@@ -1,0 +1,19 @@
+{
+  "id": "sunny-context-dev75-v1",
+  "type": "development validation",
+  "status": "success",
+  "frames": 75,
+  "parent_run": "new SPS from native RGB",
+  "clean_parent": "sunny-sps-author12-v1",
+  "config": "configs/sunny_fusion_v1.json",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "pillow": "13.0.0",
+  "scripts": [
+    "tools/validate_context.py --split dev75"
+  ],
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "binary_sha256": "4fa6452cb019296e033fab8b7888983b8df983f8c308ca4fe5939f478cf7649b",
+  "crop": "top left 1756x800",
+  "input": "seeded left/right independent water 10 percent"
+}

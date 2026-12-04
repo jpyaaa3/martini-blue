@@ -1,0 +1,203 @@
+{
+  "clean_frames": [
+    {
+      "fusion": 0.0001597603733976506,
+      "yamashita": 0.001054125351735227
+    },
+    {
+      "fusion": 0.0009088084550448882,
+      "yamashita": 0.005168737065821014
+    },
+    {
+      "fusion": 0.00032940562329715484,
+      "yamashita": 0.0016898904968213556
+    },
+    {
+      "fusion": 0.0003088467923236113,
+      "yamashita": 0.0007321452498995042
+    },
+    {
+      "fusion": 0.0007206394137001801,
+      "yamashita": 0.009054868834397843
+    },
+    {
+      "fusion": 0.0006394388241249423,
+      "yamashita": 0.003640561957508896
+    },
+    {
+      "fusion": 0.0003358308395491834,
+      "yamashita": 0.0010251165006625277
+    },
+    {
+      "fusion": 0.0006659427248500006,
+      "yamashita": 0.0033392504875906326
+    },
+    {
+      "fusion": 0.0004838406509148838,
+      "yamashita": 0.002826595463546087
+    },
+    {
+      "fusion": 0.0006686458752065747,
+      "yamashita": 0.005919277695892328
+    },
+    {
+      "fusion": 0.00031379713996456597,
+      "yamashita": 0.0007728897747405721
+    },
+    {
+      "fusion": 0.00019931942025101614,
+      "yamashita": 0.0006068484151443416
+    }
+  ],
+  "donor_frames": [
+    {
+      "fusion": {
+        "improved": 31246,
+        "harm": 5085,
+        "added_error": 121.41307189542484
+      },
+      "yamashita": {
+        "improved": 18658,
+        "harm": 5918,
+        "added_error": 871.9006535947713
+      }
+    },
+    {
+      "fusion": {
+        "improved": 31217,
+        "harm": 8333,
+        "added_error": 295.2366013071895
+      },
+      "yamashita": {
+        "improved": 22312,
+        "harm": 11643,
+        "added_error": 1639.8549019607842
+      }
+    },
+    {
+      "fusion": {
+        "improved": 27908,
+        "harm": 5475,
+        "added_error": 155.89411764705883
+      },
+      "yamashita": {
+        "improved": 21041,
+        "harm": 10774,
+        "added_error": 1763.3385620915033
+      }
+    },
+    {
+      "fusion": {
+        "improved": 39124,
+        "harm": 4840,
+        "added_error": 183.69411764705882
+      },
+      "yamashita": {
+        "improved": 23963,
+        "harm": 7539,
+        "added_error": 1223.4549019607844
+      }
+    },
+    {
+      "fusion": {
+        "improved": 26407,
+        "harm": 5884,
+        "added_error": 151.7986928104575
+      },
+      "yamashita": {
+        "improved": 16950,
+        "harm": 7070,
+        "added_error": 821.2209150326797
+      }
+    },
+    {
+      "fusion": {
+        "improved": 29993,
+        "harm": 6806,
+        "added_error": 547.5058823529412
+      },
+      "yamashita": {
+        "improved": 20070,
+        "harm": 12602,
+        "added_error": 2208.088888888889
+      }
+    },
+    {
+      "fusion": {
+        "improved": 35640,
+        "harm": 5542,
+        "added_error": 377.4222222222222
+      },
+      "yamashita": {
+        "improved": 28976,
+        "harm": 9395,
+        "added_error": 1766.4993464052288
+      }
+    },
+    {
+      "fusion": {
+        "improved": 34787,
+        "harm": 7856,
+        "added_error": 251.34640522875816
+      },
+      "yamashita": {
+        "improved": 26238,
+        "harm": 10546,
+        "added_error": 2010.929411764706
+      }
+    },
+    {
+      "fusion": {
+        "improved": 29518,
+        "harm": 7950,
+        "added_error": 250.55816993464052
+      },
+      "yamashita": {
+        "improved": 18970,
+        "harm": 11821,
+        "added_error": 1775.5830065359478
+      }
+    },
+    {
+      "fusion": {
+        "improved": 28633,
+        "harm": 8935,
+        "added_error": 305.35686274509806
+      },
+      "yamashita": {
+        "improved": 27522,
+        "harm": 11971,
+        "added_error": 2292.3307189542484
+      }
+    },
+    {
+      "fusion": {
+        "improved": 30806,
+        "harm": 5018,
+        "added_error": 146.21176470588236
+      },
+      "yamashita": {
+        "improved": 17014,
+        "harm": 5197,
+        "added_error": 952.916339869281
+      }
+    },
+    {
+      "fusion": {
+        "improved": 28769,
+        "harm": 5904,
+        "added_error": 187.6091503267974
+      },
+      "yamashita": {
+        "improved": 17432,
+        "harm": 9494,
+        "added_error": 1622.8771241830066
+      }
+    }
+  ],
+  "sky": {
+    "input": 0.0,
+    "yamashita": 0.19973874226924862,
+    "fusion": 0.0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "right_down_px": 1.5,
+  "agreement_width": 15,
+  "bin_step": 16,
+  "color_bandwidth": 24,
+  "radius": 23,
+  "confidence_radius": 2,
+  "support_min": 0.025,
+  "support_ramp": 0.18,
+  "disagreement_min": 9,
+  "disagreement_ramp": 22
+}
