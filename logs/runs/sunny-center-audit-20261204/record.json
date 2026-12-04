@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "sunny-center-audit-20261204",
+  "status": "success",
+  "started_utc": "2026-12-04T05:19:46+00:00",
+  "git_commit": "6974d5b0dd547451b86078cc0448fb6dd005c39d",
+  "git_dirty_before_run": false,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/audit_center.py",
+    "--config",
+    "configs/sunny_binocular_v1.json",
+    "--out",
+    "artifacts/runs/sunny-center-audit-20261204"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "configs/sunny_binocular_v1.json",
+    "sha256": "b4aab6dc69cadec0f5e56dce4577cb2b0d453b0546f04bdaf974c63b99a529b9"
+  },
+  "console_path": "artifacts/runs/sunny-center-audit-20261204/console.log",
+  "ended_utc": "2026-12-04T05:20:25+00:00",
+  "exit_code": 0,
+  "console_sha256": "2013008801ad6f610ba317b6dfafcf5603597a6b91e77d4fa55d2f3ad814062f"
+}

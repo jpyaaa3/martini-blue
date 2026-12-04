@@ -1,0 +1,34 @@
+{
+  "left_only_left_drop": {
+    "pixels": 1213329,
+    "clean_valid_pct": 66.0730931181897,
+    "current_valid_pct": 22.308623629699778,
+    "lost_of_clean_valid_pct": 68.56255083050179,
+    "lost": 549655,
+    "invalid_both": 392997
+  },
+  "left_only_outside_left_drop": {
+    "pixels": 10729071,
+    "clean_valid_pct": 64.70231206411067,
+    "current_valid_pct": 61.27234128658483,
+    "lost_of_clean_valid_pct": 8.22776632007372,
+    "lost": 571168,
+    "invalid_both": 3583950
+  },
+  "both_dirty_left_drop": {
+    "pixels": 1213329,
+    "clean_valid_pct": 66.0730931181897,
+    "current_valid_pct": 22.503541908254068,
+    "lost_of_clean_valid_pct": 70.38022462715983,
+    "lost": 564227,
+    "invalid_both": 376060
+  },
+  "both_dirty_outside_left_drop": {
+    "pixels": 10729071,
+    "clean_valid_pct": 64.70231206411067,
+    "current_valid_pct": 54.85614737753157,
+    "lost_of_clean_valid_pct": 19.410866417063662,
+    "lost": 1347494,
+    "invalid_both": 3496022
+  }
+}
