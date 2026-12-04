@@ -10,6 +10,8 @@ Python에 NumPy, OpenCV 및 Pillow가 필요하다. Linux에서는 SPS 실행 �
 python tools/stereo_fusion.py --left left.png --right right.png --binary artifacts/upstream/sps-2702e4d4/spsbin --output restored.png
 ~~~
 
+오른쪽 복사 비율을 16비트 PNG로 얻으려면 같은 명령에 `--alpha alpha.png`를 추가한다. 0은 원래 왼쪽 유지, 65535는 오른쪽만 사용한 픽셀이다. `--aligned aligned.png`도 함께 지정할 수 있다. 검증 환경은 Python 3.12.16, NumPy 2.2.6, OpenCV 4.12.0, Pillow 13.0.0이다.
+
 SPS는 [저자 배포본](https://home.ttic.edu/~dmcallester/SPS/spsstereo.zip)을 사용한다. 압축 파일 SHA-256, 실행 파일 SHA-256 및 빌드 명령은 [팀 빌드 기록](../logs/runs/sunny-sps-author12-v1/provenance.json)에 있다. GCC, libpng 및 png++ 개발 헤더가 설치된 Linux 환경에서 배포본의 CMakeLists.txt로 Release 빌드할 수 있다. 팀 검증 실행은 기록에 고정된 바이너리를 요구한다.
 
 ## 복원 규칙
@@ -22,3 +24,25 @@ SPS는 [저자 배포본](https://home.ttic.edu/~dmcallester/SPS/spsstereo.zip)�
 주변 분포와 가중치 규칙은 팀 구현이다. 통계적 원리는 [OpenCV 히스토그램 역투영](https://docs.opencv.org/4.8.0/d6/dc7/group__imgproc__hist.html)과 관련된다. 국소 빈도 계산에는 OpenCV의 상자 필터를 사용한다. [OpenCV 소스](https://github.com/opencv/opencv/tree/4.x/modules/imgproc/src)
 
 두 눈의 색이 모두 틀렸거나 주변에 비교할 배경 색이 부족하면 깨끗한 배경을 보장할 수 없다. 자연 차폐 및 카메라 노출 차이도 복사 판단에 영향을 줄 수 있다. 실제 Sunny 장면에 독립적으로 합성한 물방울에서의 측정값은 [12쌍 실험](../logs/runs/sunny-context12-v1/summary.json) 및 팀 로그에 기록한다.
+
+## 팀 재현
+
+검증된 저자 소스 압축 파일은 SHA-256이 2702e4d47f8a2358d7934f546d07897d7aedb7bc75c69db982dcc4f01b87ef11이다. 아래는 Linux 또는 WSL 셸에서 저장소 루트 기준으로 실행하는 빌드 예다. g++, unzip, curl, png++ 헤더 및 libpng16을 사용한다.
+
+~~~sh
+mkdir -p artifacts/upstream/sps-2702e4d4
+cd artifacts/upstream/sps-2702e4d4
+curl -fL https://home.ttic.edu/~dmcallester/SPS/spsstereo.zip -o spsstereo.zip
+echo '2702e4d47f8a2358d7934f546d07897d7aedb7bc75c69db982dcc4f01b87ef11  spsstereo.zip' | sha256sum -c -
+unzip -n spsstereo.zip
+g++ -O3 -msse4.2 spsstereo/*.cpp -l:libpng16.so.16 -o spsbin
+~~~
+
+다른 컴파일러가 만든 바이너리는 해시가 달라질 수 있다. 팀 기록의 정확한 바이너리 재현에는 빌드 기록의 헤더 및 컴파일러 버전을 사용한다. 일반 사진 처리 명령은 사진과 바이너리만 받는다. 아래 평가 명령에는 매니페스트로 검증되는 Sunny 원본과 정답 파일이 필요하다.
+
+~~~sh
+python tools/validate_context.py --split dev75 --binary artifacts/upstream/sps-2702e4d4/spsbin --config configs/sunny_fusion_v1.json --out artifacts/runs/my-context-dev75 --workers 2
+python tools/validate_material_grid.py --split pilot --binary artifacts/upstream/sps-2702e4d4/spsbin --config configs/sunny_fusion_v1.json --out artifacts/runs/my-material-pilot --workers 1
+~~~
+
+같은 실행을 재개할 때는 동일한 입력·설정과 기존 출력 폴더를 사용한다. 조건 또는 코드를 변경하면 새 출력 폴더를 지정한다. 재질 격자는 각 장면에 4가지 재질 × 2가지 면적 × 오른쪽 깨끗함/독립 오염의 16개 조건과 무오염 대조를 적용한다. 벌레는 신체 이미지를 합성하는 대신 충돌 자국의 중심·번짐·주변 튐을 근사한다. 측정 결과의 적용 범위는 해당 합성 조건이다.
