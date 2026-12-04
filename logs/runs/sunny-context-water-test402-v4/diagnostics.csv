@@ -1,0 +1,2 @@
+condition,frames,seconds,left_pixels,outside_pixels,left_gt_missing,left_gt_outside,left_gt_right_clear,left_gt_right_dirty,tp,detected,actual,union,disparity_error,disparity_samples,epe,precision,recall,iou,input_perfect_psnr,yamashita_perfect_psnr,fusion_perfect_psnr,oracle_left_mask_perfect_psnr
+water-10-dirty,402,7726.903165199445,56390412,508339188,53779143,78901,2264913,267455,15056252,40969629,56390412,82303789,108459149.9765625,25241028,4.296938697447763,0.3674978848356181,0.2670002127311998,0.18293510156622314,0,0,0,0
