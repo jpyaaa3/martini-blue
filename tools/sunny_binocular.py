@@ -8,6 +8,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+from binocular_report import render
 from road_drops import contaminate
 from run_sunny_pair import read_png, ssim
 
@@ -154,10 +155,7 @@ def main():
         for name,img in [("left",left),("right",right),("restored",out),("eye_codes",eye),
                          ("choice",overlay),("aligned_right",warp)]:
             Image.fromarray(img).save(folder/(name+".png"))
-        labels=["Dirty left","Dirty right (native view)","Right warped to left",
-                "Eye selection (left coordinates)","Restored left","Clean left (scoring only)"]
-        imgs=[left,right,warp,overlay,out,clean]
-        panel(imgs,labels).save(folder/"comparison.jpg",quality=93)
+        render(folder, fid, folder/"comparison.jpg")
         # Zoom the tile with the largest total absolute output change, no GT selection.
         change=np.abs(out.astype(float)-left).mean(2)
         _,v,u=max((change[v:v+180,u:u+360].sum(),v,u) for v in range(0,621,90)
