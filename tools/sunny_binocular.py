@@ -20,7 +20,7 @@ def gray(rgb):
     return cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
 
 
-def restore(left, right, cfg):
+def restore(left, right, cfg, *, trace=None):
     """The only scene inputs available to inference are the two dirty RGBs."""
     a, b = gray(left), gray(right)
     n = cfg["disparities"]
@@ -43,6 +43,8 @@ def restore(left, right, cfg):
         bridge = (gaps > 1) & (gaps <= cfg["max_gap"]) & (abs(np.diff(dl[row,ids])) <= 4)
         for lo, hi in zip(ids[:-1][bridge], ids[1:][bridge]):
             bg[row,lo:hi+1] = np.linspace(dl[row,lo],dl[row,hi],hi-lo+1)
+    if trace is not None:
+        trace.update(dl=dl, xr=xr, back=back, anchors=anchors, row=np.isfinite(bg) & (x >= bg))
     if 'surface' in cfg:
         from surface_pilot import extend_background
         bg = extend_background(bg, dl, anchors, cfg['surface'])
