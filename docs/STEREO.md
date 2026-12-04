@@ -46,3 +46,10 @@ python tools/validate_material_grid.py --split pilot --binary artifacts/upstream
 ~~~
 
 같은 실행을 재개할 때는 동일한 입력·설정과 기존 출력 폴더를 사용한다. 조건 또는 코드를 변경하면 새 출력 폴더를 지정한다. 재질 격자는 각 장면에 4가지 재질 × 2가지 면적 × 오른쪽 깨끗함/독립 오염의 16개 조건과 무오염 대조를 적용한다. 벌레는 신체 이미지를 합성하는 대신 충돌 자국의 중심·번짐·주변 튐을 근사한다. 측정 결과의 적용 범위는 해당 합성 조건이다.
+## 한 장면의 마스크와 보고 그림 재생성
+
+아래 명령은 지정한 프레임의 오염 좌우 입력, 정렬된 오른쪽, 복원된 왼쪽, 픽셀별 α, 2열 3행 그림을 저장한다. reference 폴더에는 깨끗한 좌우 영상과 각 눈의 평가용 mask, float32 strength, displacement_px가 들어 있다. 파일럿의 물방울 10%와 네 재질의 5%, 15% 조건을 지원한다.
+
+~~~sh
+python tools/render_stereo_condition.py --frame 2018-10-19-09-30-39_2018-10-19-09-31-02-413 --material mud --coverage 15 --right dirty --binary artifacts/upstream/sps-2702e4d4/spsbin --out artifacts/runs/mud-example
+~~~

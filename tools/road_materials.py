@@ -37,9 +37,9 @@ def impact_field(rng, shape, fraction):
     return cv2.GaussianBlur(field, (0,0), 2.6) + 0.025*noise_field(rng, shape, 8, 8)
 
 
-def soil(rgb, frame_id, material, coverage_pct, side):
+def soil(rgb, frame_id, material, coverage_pct, side, *, diagnostics=None):
     if material == "water":
-        return contaminate(rgb, frame_id, side=side, coverage_pct=coverage_pct)
+        return contaminate(rgb, frame_id, side=side, coverage_pct=coverage_pct, diagnostics=diagnostics)
     if material not in ("mud", "grime", "insect") or coverage_pct not in (5,15):
         raise ValueError("Unknown condition")
     key = f"v1|{frame_id}|{material}|{coverage_pct}|{side}|0"
@@ -57,6 +57,9 @@ def soil(rgb, frame_id, material, coverage_pct, side):
     low,high = np.quantile(field[roi], [1-fraction,1-fraction*.09])
     mask = field >= low
     strength = np.where(mask,.05+.95*np.clip((field-low)/max(high-low,1e-6),0,1),0).astype(np.float32)
+    if diagnostics is not None:
+        diagnostics["strength"] = strength
+        diagnostics["displacement_px"] = np.zeros_like(strength)
     a = strength[:,:,None]
     scene = rgb.astype(np.float32)
     if material == "grime":
