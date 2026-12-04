@@ -65,7 +65,10 @@ def restore_pair(left, right, binary, *, return_geometry=False):
             def linux(path):
                 path = path.resolve()
                 return "/mnt/" + path.drive[0].lower() + "/" + "/".join(path.parts[1:])
-            cmd = ["wsl","-d","Ubuntu-22.04","--cd",linux(folder),"--",linux(binary)]
+            # Independent Windows benchmark drivers share this Ubuntu VM.
+            # flock releases the lock automatically when the SPS command exits.
+            cmd = ["wsl", "-d", "Ubuntu-22.04", "--cd", linux(folder), "--",
+                   "flock", "-x", "/tmp/martini-blue-sps.lock", linux(binary)]
         else:
             cmd = [str(binary)]
         subprocess.run(cmd+["left.png","right.png"], cwd=folder, check=True)

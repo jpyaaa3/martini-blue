@@ -41,7 +41,7 @@ g++ -O3 -msse4.2 spsstereo/*.cpp -l:libpng16.so.16 -o spsbin
 다른 컴파일러가 만든 바이너리는 해시가 달라질 수 있다. 팀 기록의 정확한 바이너리 재현에는 빌드 기록의 헤더 및 컴파일러 버전을 사용한다. 일반 사진 처리 명령은 사진과 바이너리만 받는다. 아래 평가 명령에는 매니페스트로 검증되는 Sunny 원본과 정답 파일이 필요하다.
 
 ~~~sh
-python tools/validate_context.py --split dev75 --binary artifacts/upstream/sps-2702e4d4/spsbin --config configs/sunny_fusion_v1.json --out artifacts/runs/my-context-dev75 --workers 2
+python tools/validate_context.py --split dev75 --binary artifacts/upstream/sps-2702e4d4/spsbin --config configs/sunny_fusion_v1.json --out artifacts/runs/my-context-dev75 --workers 1
 python tools/validate_material_grid.py --split pilot --binary artifacts/upstream/sps-2702e4d4/spsbin --config configs/sunny_fusion_v1.json --out artifacts/runs/my-material-pilot --workers 1
 ~~~
 
@@ -53,3 +53,4 @@ python tools/validate_material_grid.py --split pilot --binary artifacts/upstream
 ~~~sh
 python tools/render_stereo_condition.py --frame 2018-10-19-09-30-39_2018-10-19-09-31-02-413 --material mud --coverage 15 --right dirty --binary artifacts/upstream/sps-2702e4d4/spsbin --out artifacts/runs/mud-example
 ~~~
+Windows에서 이 복원기를 통해 Ubuntu-22.04를 호출하면 모든 평가 프로세스가 같은 flock 잠금을 사용한다. 이 환경의 WSL 메모리는 7,787 MiB이며 SPS를 동시에 실행했을 때 커널 메모리 할당 실패와 OOM 종료가 관측됐다. 대량 검증에는 작업자 한 개를 사용한다.
