@@ -43,6 +43,9 @@ def restore(left, right, cfg):
         bridge = (gaps > 1) & (gaps <= cfg["max_gap"]) & (abs(np.diff(dl[row,ids])) <= 4)
         for lo, hi in zip(ids[:-1][bridge], ids[1:][bridge]):
             bg[row,lo:hi+1] = np.linspace(dl[row,lo],dl[row,hi],hi-lo+1)
+    if 'surface' in cfg:
+        from surface_pilot import extend_background
+        bg = extend_background(bg, dl, anchors, cfg['surface'])
     valid = np.isfinite(bg) & (x >= bg)
     warp = cv2.remap(right, np.where(valid,x-bg,-1), y, cv2.INTER_LINEAR)
     # Median camera offset, estimated on mutually consistent matches.
@@ -138,6 +141,10 @@ def main():
             record[name+"_ssim"]=ssim(img.astype(np.float32)/255,clean.astype(np.float32)/255)
         # Sparse GT is opened only after inference, for independent evaluation.
         gt=read("disparity")[:,:width].astype(float)/128
+        if 'surface' in cfg:
+            from surface_pilot import score_extension
+            prior = ROOT / 'artifacts/runs/sunny-binocular12-20261204' / folder.name
+            record.update(score_extension(prior,ml,left,right,clean,out,eye,bg,warp,gt))
         yy,xx=np.indices(gt.shape)
         donor=np.rint(xx-gt).astype(int)
         known=(gt>0)&(donor>=0)&(donor<width)

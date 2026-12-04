@@ -1,0 +1,17 @@
+{
+  "P": 800,
+  "Q": 50,
+  "R": 200,
+  "difference": 20,
+  "min_area": 12,
+  "max_gap": 96,
+  "disparities": 256,
+  "surface": {
+    "local_tol": 1.5,
+    "edge_tol": 2,
+    "grid": 16,
+    "max_edge": 144,
+    "min_support": 12,
+    "slope": 0.12
+  }
+}
