@@ -2,6 +2,14 @@
 
 최신 항목이 위에 온다. 새 항목에는 누가 무엇을 바꿨는지, 그 이유, 확인한 근거, 아직 남은 일과 다음 실행을 적는다. 개별 실험은 `logs/runs/<id>/record.json`과 연결한다.
 
+## 2026-12-04 · 저자판 SPS-Stereo와 기존 양안 정렬의 정확한 채움 비교 · Codex
+
+측정 완료. 깨끗한 파일럿 12쌍과 표시 장면 1쌍 별도 채점. 오른쪽만 아래 1.5px, 1758×800 입력. [저자 공식 ZIP](https://home.ttic.edu/~dmcallester/SPS/spsstereo.zip), SHA-256 2702e4d47f8a2358d7934f546d07897d7aedb7bc75c69db982dcc4f01b87ef11. Ubuntu 22.04 WSL에서 원본 cpp를 수정 없이 g++ -O3 -msse4.2로 빌드. 시스템에 없던 png++/libpng/zlib 헤더는 Ubuntu 패키지에서 로컬 추출. 저자 KITTI 기본값(1000 superpixels, 바깥/안쪽 반복 10/10), 시차 256단계. SPS 출력 /256, GT /128. GT는 추론 이후에만 조회. 유효 SPS는 양수 시차이며 대응이 영상 안에 있는 점. 기존 고정 SGBM+주변 삼각형 보간, 기본 필터 사용. 시차 절대 오차 ≤2px인 점을 센다. 표준 그림 마지막 왼쪽 복원 영상은 팀의 양안 선택으로 합성하며 SPS 시차 채점과 구별한다.
+
+파일럿 중앙(양끝 256px·상하 2행 제외) 501,828개 정답 중 정확 345,296→411,115 (68.81→81.92%). 기존 무대응→SPS 유효 중 GT가 있는 85,470점에서 56,835점 정확. 표시 장면의 나무는 전체 GT 2,349점 중 정확 112→2,325, 기존 결측만 보면 1,940/1,946. 도로는 전체 GT 1,367점 중 95→789, 기존 결측만 보면 450/783. 두 영역 모두 SPS 가용률 100%. 도로에서 기존 정답 75점이 SPS에서 기준을 벗어났으며 조밀한 시차가 모든 픽셀의 정확성을 보장하지 않는다. 재검산한 기존 정답 수가 앞선 필터 대조와 세 구역에서 일치했다. 깨끗한 입력 검증이며 물방울 복원은 미검증.
+
+[표준 2열×3행 그림](../logs/runs/sunny-sps-author12-v1/standard) · [동일 장면·국소 시차 오차 그림](../logs/runs/sunny-sps-author12-v1/report) · [총계](../logs/runs/sunny-sps-author12-v1/summary.json) · [실행 기록](../logs/runs/sunny-sps-author12-v1/record.json) · [원본·실행파일 SHA 및 빌드 명령](../logs/runs/sunny-sps-author12-v1/provenance.json). 표준 그림 재생성: tools/sps_standard.py --input artifacts/runs/sunny-sps-author12-v1 --out logs/runs/sunny-sps-author12-v1/standard --config configs/sunny_surface_v1.json (출력 폴더 생성 후).
+ 
 ## 2026-12-04 · 깨끗한 양안의 SGBM 유일성·스페클 필터 대조 · Codex
 
 오른쪽 아래 1.5px, 같은 왕복·보간·시차 범위. 파일럿 12쌍 중앙(x=256:1500, y=2:798)과 별도 지정 장면(개발 75의 01번)의 나무·도로. 원래 uniquenessRatio=10, speckleWindowSize=60. 각각 0, 동시 0까지 포함했다. 최종 마스크 기준이며 새 대응은 기본값에서 비었다가 해당 변형에서 유효한 위치다. 정확도는 공개 양수 정답 시차에서 절대 오차 ≤2px.

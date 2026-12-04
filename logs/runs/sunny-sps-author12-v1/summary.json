@@ -1,0 +1,53 @@
+{
+  "center": {
+    "known": 501828,
+    "base": 9278188,
+    "sps": 11876401,
+    "base_measured": 416302,
+    "sps_measured": 501754,
+    "base_good": 345296,
+    "sps_good": 411115,
+    "new_valid": 2599906,
+    "new_tested": 85470,
+    "new_good": 56835,
+    "gain_good": 92894,
+    "lost_good": 27075,
+    "pixels": 11882688,
+    "base_err": 815813.2367123961,
+    "sps_err": 917236.3125
+  },
+  "tree": {
+    "known": 2349,
+    "base": 13584,
+    "sps": 53250,
+    "base_measured": 403,
+    "sps_measured": 2349,
+    "base_good": 112,
+    "sps_good": 2325,
+    "new_valid": 39666,
+    "new_tested": 1946,
+    "new_good": 1940,
+    "gain_good": 2231,
+    "lost_good": 18,
+    "pixels": 53250,
+    "base_err": 61898.89646911621,
+    "sps_err": 1455.5546875
+  },
+  "road": {
+    "known": 1367,
+    "base": 8648,
+    "sps": 23625,
+    "base_measured": 584,
+    "sps_measured": 1367,
+    "base_good": 95,
+    "sps_good": 789,
+    "new_valid": 14977,
+    "new_tested": 783,
+    "new_good": 450,
+    "gain_good": 769,
+    "lost_good": 75,
+    "pixels": 23625,
+    "base_err": 22993.982894152403,
+    "sps_err": 2975.68359375
+  }
+}

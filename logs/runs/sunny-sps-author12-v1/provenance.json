@@ -1,0 +1,7 @@
+{
+  "url": "https://home.ttic.edu/~dmcallester/SPS/spsstereo.zip",
+  "archive_sha256": "2702e4d47f8a2358d7934f546d07897d7aedb7bc75c69db982dcc4f01b87ef11",
+  "binary_sha256": "4fa6452cb019296e033fab8b7888983b8df983f8c308ca4fe5939f478cf7649b",
+  "build": "g++ -O3 -msse4.2 -Ideps/usr/include spsstereo/*.cpp -l:libpng16.so.16 -o spsbin",
+  "compiler": "11.4.0"
+}
