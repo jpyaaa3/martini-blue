@@ -86,7 +86,7 @@ def main():
         start=math.ceil(projection_scale(DATA/"calibration"/(fid.split("_")[0]+".txt"))/20)
         sheet(report/(tag+".jpg"),[a,b,left,right,warp,out],
               ["Clean left","Clean right","Contaminated left","Contaminated right | native view",
-               "Aligned right | down 1.5 px + SPS","Restored left | binocular selection"],crop,start)
+               "Aligned right | down 1.5 px + SPS","Restored left | binocular selection"],crop,start,outline_from=4)
         overlays=[]
         for name in ("previous_shifted","sps"):
             err=errors[name]; source=errors["input"]

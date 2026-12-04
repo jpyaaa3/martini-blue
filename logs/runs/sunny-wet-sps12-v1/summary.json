@@ -1,0 +1,50 @@
+{
+  "input": {
+    "inside": 0.09296643310222581,
+    "outside": 0.0,
+    "full_mae": 0.009277669837866811,
+    "psnr": 26.36583137512207,
+    "ssim": 0.9425909497123565,
+    "improved_inside": 0,
+    "worsened_inside": 0,
+    "changed_outside": 0,
+    "inside_pixels": 1682274,
+    "outside_pixels": 15175326
+  },
+  "previous_unshifted": {
+    "inside": 0.0896194677219519,
+    "outside": 0.0008014273290100527,
+    "full_mae": 0.009665398993057106,
+    "psnr": 26.235588709513348,
+    "ssim": 0.9388714496402365,
+    "improved_inside": 35183,
+    "worsened_inside": 4281,
+    "changed_outside": 64302,
+    "inside_pixels": 1682274,
+    "outside_pixels": 15175326
+  },
+  "previous_shifted": {
+    "inside": 0.08857781460558899,
+    "outside": 0.0006071232272671629,
+    "full_mae": 0.009386572057955048,
+    "psnr": 26.368043104807537,
+    "ssim": 0.940711864925626,
+    "improved_inside": 42306,
+    "worsened_inside": 3208,
+    "changed_outside": 45159,
+    "inside_pixels": 1682274,
+    "outside_pixels": 15175326
+  },
+  "sps": {
+    "inside": 0.07006273309517481,
+    "outside": 0.004443601869501711,
+    "full_mae": 0.010992965605629748,
+    "psnr": 25.76784308751424,
+    "ssim": 0.9277683093434742,
+    "improved_inside": 280749,
+    "worsened_inside": 49242,
+    "changed_outside": 353480,
+    "inside_pixels": 1682274,
+    "outside_pixels": 15175326
+  }
+}

@@ -19,7 +19,7 @@ def linux(path):
     return "/mnt/"+p.drive[0].lower()+"/"+"/".join(p.parts[1:])
 
 
-def sheet(path,images,labels,box,start):
+def sheet(path,images,labels,box,start,outline_from=2):
     h,w=images[0][box].shape[:2]
     tw=640
     th=round(tw*h/w)
@@ -27,7 +27,7 @@ def sheet(path,images,labels,box,start):
     draw=ImageDraw.Draw(canvas)
     for i,(im,label) in enumerate(zip(images,labels)):
         tile=Image.fromarray(im[box]).resize((tw,th),Image.Resampling.LANCZOS)
-        if w==1756 and i>=2:
+        if w==1756 and i>=outline_from:
             ImageDraw.Draw(tile).rectangle((round(start*tw/w),0,tw-1,th-1),outline="red",width=2)
         x,y=i%2*tw,i//2*(th+32)
         draw.text((x+6,y+4),label,font=ImageFont.load_default(size=18),fill="white")
