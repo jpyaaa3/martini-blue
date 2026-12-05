@@ -1,0 +1,426 @@
+[
+  {
+    "scope": "local",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "input",
+    "recovery": 0.0,
+    "inside_gain": 0.0,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "half",
+    "recovery": 41.977391504377096,
+    "inside_gain": 7.019541896798214,
+    "clean_damage": 3.622456852594199,
+    "net": -1.5860110296288423,
+    "beats_input": 0,
+    "beats_half": 0
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "yam",
+    "recovery": 57.61777385230731,
+    "inside_gain": 9.634957367809351,
+    "clean_damage": 0.8912765693340051,
+    "net": 1.123016575933995,
+    "beats_input": 8,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "fusion",
+    "recovery": 40.91185589805695,
+    "inside_gain": 6.841360938833862,
+    "clean_damage": 0.25692025731455315,
+    "net": 1.1014021248371337,
+    "beats_input": 8,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      -1
+    ],
+    "method": "input",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      -1
+    ],
+    "method": "half",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 2.0517707632172506,
+    "net": -2.0517707632172506,
+    "beats_input": 0,
+    "beats_half": 0
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      -1
+    ],
+    "method": "yam",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      -1
+    ],
+    "method": "fusion",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.0019484890353207917,
+    "net": -0.0019484890353207917,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      0
+    ],
+    "method": "input",
+    "recovery": 0.0,
+    "inside_gain": 0.0,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 2
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      0
+    ],
+    "method": "half",
+    "recovery": 41.977391504377096,
+    "inside_gain": 7.019541896798214,
+    "clean_damage": 2.137607131925314,
+    "net": 1.3670047984002707,
+    "beats_input": 7,
+    "beats_half": 0
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      0
+    ],
+    "method": "yam",
+    "recovery": 57.61777385230731,
+    "inside_gain": 9.634957367809351,
+    "clean_damage": 0.0,
+    "net": 3.687478104100486,
+    "beats_input": 9,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      0
+    ],
+    "method": "fusion",
+    "recovery": 40.91185589805695,
+    "inside_gain": 6.841360938833862,
+    "clean_damage": 0.006434292419140904,
+    "net": 2.614344815641446,
+    "beats_input": 9,
+    "beats_half": 8
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      1
+    ],
+    "method": "input",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      1
+    ],
+    "method": "half",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 4.539026857657955,
+    "net": -4.539026857657955,
+    "beats_input": 0,
+    "beats_half": 0
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      1
+    ],
+    "method": "yam",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 1.4414449522324961,
+    "net": -1.4414449522324961,
+    "beats_input": 0,
+    "beats_half": 8
+  },
+  {
+    "scope": "local",
+    "conditions": [
+      1
+    ],
+    "method": "fusion",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.41154056596717875,
+    "net": -0.41154056596717875,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "input",
+    "recovery": 0.0,
+    "inside_gain": 0.0,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "half",
+    "recovery": 41.977391504377096,
+    "inside_gain": 7.019541896798214,
+    "clean_damage": 3.30391972500505,
+    "net": -3.290688380578757,
+    "beats_input": 0,
+    "beats_half": 0
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "yam",
+    "recovery": 57.61777385230731,
+    "inside_gain": 9.634957367809351,
+    "clean_damage": 0.38276274827214446,
+    "net": -0.36992326573441325,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0,
+      1
+    ],
+    "method": "fusion",
+    "recovery": 40.91185589805695,
+    "inside_gain": 6.841360938833862,
+    "clean_damage": 0.12347632498958283,
+    "net": -0.11454965251413145,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      -1
+    ],
+    "method": "input",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      -1
+    ],
+    "method": "half",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 3.283857541339745,
+    "net": -3.283857541339745,
+    "beats_input": 0,
+    "beats_half": 0
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      -1
+    ],
+    "method": "yam",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.35251629334345735,
+    "net": -0.35251629334345735,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      -1
+    ],
+    "method": "fusion",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.1187569602632245,
+    "net": -0.1187569602632245,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0
+    ],
+    "method": "input",
+    "recovery": 0.0,
+    "inside_gain": 0.0,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0
+    ],
+    "method": "half",
+    "recovery": 41.977391504377096,
+    "inside_gain": 7.019541896798214,
+    "clean_damage": 3.30097160439817,
+    "net": -3.2745164726229645,
+    "beats_input": 0,
+    "beats_half": 0
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0
+    ],
+    "method": "yam",
+    "recovery": 57.61777385230731,
+    "inside_gain": 9.634957367809351,
+    "clean_damage": 0.36396326500587217,
+    "net": -0.3383324896650638,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      0
+    ],
+    "method": "fusion",
+    "recovery": 40.91185589805695,
+    "inside_gain": 6.841360938833862,
+    "clean_damage": 0.122999210226649,
+    "net": -0.10514708828988441,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      1
+    ],
+    "method": "input",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.0,
+    "net": 0.0,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      1
+    ],
+    "method": "half",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 3.306860288534548,
+    "net": -3.306860288534548,
+    "beats_input": 0,
+    "beats_half": 0
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      1
+    ],
+    "method": "yam",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.4015140418037628,
+    "net": -0.4015140418037628,
+    "beats_input": 0,
+    "beats_half": 9
+  },
+  {
+    "scope": "frame",
+    "conditions": [
+      1
+    ],
+    "method": "fusion",
+    "recovery": null,
+    "inside_gain": null,
+    "clean_damage": 0.12395221673837846,
+    "net": -0.12395221673837846,
+    "beats_input": 0,
+    "beats_half": 9
+  }
+]

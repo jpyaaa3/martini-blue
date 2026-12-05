@@ -1,0 +1,24 @@
+{
+  "protocol": "docs/EVALUATION_V2.md",
+  "renderer_commit": "6809a649dd34d29a31ec72e4f8cb7cc2e0dfb361",
+  "renderer_sha256": "288f5602aedc920ad6157626834f097708edc24a5a7247c1f08ee06a4630ab84",
+  "generator_sha256": "17d315f190e90581c4c6847a305ec48df37ebd396424ed2dddadca3d42e86e46",
+  "inference_sha256": "4a7eecd9194a8418d1676721ee27dad134a8e70c54c43eff03599292cadc9870",
+  "sources": {
+    "sps": "4fa6452cb019296e033fab8b7888983b8df983f8c308ca4fe5939f478cf7649b",
+    "gan_weights": "d3a33a82b6bad049d414833213abaf5ee45c9db168ed7bb9d105615dcf30587d",
+    "yolo_weights": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "yolo_commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7"
+  },
+  "selection": "Original dev3 and the middle rank of each of six equal-count consecutive bins in the time-ordered 402-frame test manifest. All variants of a frame share the split.",
+  "frames": {
+    "dev": ["2018-10-19-09-30-39_2018-10-19-09-31-10-423", "2018-10-19-09-30-39_2018-10-19-09-35-41-003", "2018-10-19-09-30-39_2018-10-19-09-39-20-566"],
+    "test": ["2018-10-19-09-30-39_2018-10-19-09-43-59-714", "2018-10-19-09-30-39_2018-10-19-09-50-22-772", "2018-10-19-09-30-39_2018-10-19-09-56-20-815", "2018-10-19-09-30-39_2018-10-19-10-03-48-750", "2018-10-19-09-30-39_2018-10-19-10-13-54-285", "2018-10-19-09-30-39_2018-10-19-10-20-52-296"]
+  },
+  "conditions": ["c01_05pct_small_many_sharp", "c02_05pct_small_many_soft", "c03_05pct_large_few_sharp", "c04_05pct_large_few_soft", "c05_15pct_small_many_sharp", "c06_15pct_small_many_soft", "c07_15pct_large_few_sharp", "c08_15pct_large_few_soft"],
+  "replicate": 0,
+  "right_down_px": 1.5,
+  "width": 1756,
+  "height": 800,
+  "runs": {"mono":"sunny-water-matrix-mono-v1","stereo":"sunny-water-matrix-stereo-v1","score":"sunny-water-matrix-score-v1","cost":"sunny-water-matrix-cost-v1"}
+}

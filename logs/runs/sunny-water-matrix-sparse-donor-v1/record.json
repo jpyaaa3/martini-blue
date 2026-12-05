@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "sunny-water-matrix-sparse-donor-v1",
+  "status": "failed",
+  "started_utc": "2026-12-05T16:47:25+00:00",
+  "git_commit": "c122b9b8157f024c5719f9075e6c8b521a279cb4",
+  "git_dirty_before_run": true,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/audit_sunny_sparse_donor.py",
+    "--config",
+    "configs/sunny_water_matrix_v1.json",
+    "--out",
+    "logs/runs/sunny-water-matrix-sparse-donor-v1/results.json"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "configs/sunny_water_matrix_v1.json",
+    "sha256": "c90291e8f9942d2e4a0710099d0acea729d97ab915b92f34015b7a89f5af4ea3"
+  },
+  "console_path": "artifacts/runs/sunny-water-matrix-sparse-donor-v1/console.log",
+  "ended_utc": "2026-12-05T17:13:54+00:00",
+  "exit_code": 4294967295,
+  "console_sha256": "50d4da48d420acb3a016d0311611a2359b81eb8c39d1c4ee0772e712cf261130"
+}

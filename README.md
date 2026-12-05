@@ -8,7 +8,8 @@
 |---|---|
 | 좌우 실사진 한 쌍 복원 실행 | [스테레오 실행 및 검증](docs/STEREO.md) |
 | 최근 결정, 진행 상태, 다음 실행 | [팀 작업 로그](docs/TEAM_LOG.md) |
-| 입력·비교군·분할·지표·완료 기준 | [실험 계획 v1](docs/EXPERIMENT.md) |
+| Sunny 물방울 채점·승패 기준 | [팀 공통 평가 기준 v2.1](docs/EVALUATION_V2.md) |
+| 입력·비교군·분할·초기 실험 설계 | [실험 계획 v1](docs/EXPERIMENT.md) |
 | 실행 기록과 인수인계 규칙 | [AGENTS.md](AGENTS.md) |
 | 원본 다운로드·보정·시차 단위 | [데이터 안내](data/DrivingStereo/README.md) |
 | 500프레임의 분할과 파일 해시 | [고정 매니페스트](manifests/sunny-v1.csv) |

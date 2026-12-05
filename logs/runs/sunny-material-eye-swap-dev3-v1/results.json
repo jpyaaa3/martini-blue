@@ -1,0 +1,1370 @@
+[
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-32-01-553",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        921,
+        511
+      ]
+    ],
+    "material": "water",
+    "wet": 0,
+    "gains": [
+      0.3017202615737915,
+      2.882827043533325
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 36802.0,
+          "remaining": 36802.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 45981.66666666667,
+          "changed": 4605
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 36802.0,
+          "remaining": 25112.666666666664,
+          "damage": 6294.0,
+          "changed": 1518
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 36802.0,
+          "remaining": 11285.333333333334,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-32-01-553",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        921,
+        511
+      ]
+    ],
+    "material": "water",
+    "wet": 1,
+    "gains": [
+      2.653357982635498,
+      0.4545519948005676
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 37771.0,
+          "changed": 3828
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 37627.33333333333,
+          "remaining": 37627.33333333333,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 37627.33333333333,
+          "remaining": 23567.333333333336,
+          "damage": 19618.333333333332,
+          "changed": 1988
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 37627.33333333333,
+          "remaining": 12423.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-32-01-553",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        921,
+        511
+      ]
+    ],
+    "material": "muddy_water",
+    "wet": 0,
+    "gains": [
+      0.983638346195221,
+      8.30286693572998
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 178069.66666666666,
+          "remaining": 178069.66666666666,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 131622.33333333334,
+          "changed": 4456
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 178069.66666666666,
+          "remaining": 33176.0,
+          "damage": 9828.0,
+          "changed": 2343
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 178069.66666666666,
+          "remaining": 10710.333333333332,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-32-01-553",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        921,
+        511
+      ]
+    ],
+    "material": "muddy_water",
+    "wet": 1,
+    "gains": [
+      8.146991729736328,
+      0.8773154020309448
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 125969.33333333333,
+          "changed": 3990
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 185965.66666666666,
+          "remaining": 185965.66666666666,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 185965.66666666666,
+          "remaining": 112216.0,
+          "damage": 7201.0,
+          "changed": 1930
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 185965.66666666666,
+          "remaining": 11791.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-32-01-553",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        921,
+        511
+      ]
+    ],
+    "material": "opaque_mud",
+    "wet": 0,
+    "gains": [
+      4.510502815246582,
+      18.952117919921875
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 371710.6666666667,
+          "remaining": 371710.6666666667,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 262131.33333333334,
+          "changed": 4456
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 371710.6666666667,
+          "remaining": 251587.0,
+          "damage": 6594.0,
+          "changed": 1483
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 371710.6666666667,
+          "remaining": 10710.333333333332,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-32-01-553",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        921,
+        511
+      ]
+    ],
+    "material": "opaque_mud",
+    "wet": 1,
+    "gains": [
+      18.68376922607422,
+      4.50800085067749
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 266078.6666666667,
+          "changed": 3990
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 388009.6666666666,
+          "remaining": 388009.6666666666,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 388009.6666666666,
+          "remaining": 263951.6666666667,
+          "damage": 5802.666666666666,
+          "changed": 1484
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 388009.6666666666,
+          "remaining": 11791.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-35-43-004",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        929,
+        511
+      ]
+    ],
+    "material": "water",
+    "wet": 0,
+    "gains": [
+      0.4425216019153595,
+      2.0535728931427
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 26389.333333333336,
+          "remaining": 26389.333333333336,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 27135.0,
+          "changed": 3816
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 26389.333333333336,
+          "remaining": 20037.0,
+          "damage": 11314.0,
+          "changed": 2184
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 26389.333333333336,
+          "remaining": 5637.333333333334,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-35-43-004",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        929,
+        511
+      ]
+    ],
+    "material": "water",
+    "wet": 1,
+    "gains": [
+      2.2957684993743896,
+      0.3132786750793457
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 31583.333333333336,
+          "changed": 5708
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 26657.666666666668,
+          "remaining": 26657.666666666668,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 26657.666666666668,
+          "remaining": 24685.0,
+          "damage": 4742.000000000001,
+          "changed": 633
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 26657.666666666668,
+          "remaining": 4402.666666666667,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-35-43-004",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        929,
+        511
+      ]
+    ],
+    "material": "muddy_water",
+    "wet": 0,
+    "gains": [
+      0.7051209807395935,
+      2.9266557693481445
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 72601.33333333334,
+          "remaining": 72601.33333333334,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 46934.66666666667,
+          "changed": 4107
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 72601.33333333334,
+          "remaining": 26976.333333333336,
+          "damage": 12544.999999999998,
+          "changed": 2191
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 72601.33333333334,
+          "remaining": 5217.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-35-43-004",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        929,
+        511
+      ]
+    ],
+    "material": "muddy_water",
+    "wet": 1,
+    "gains": [
+      2.6533021926879883,
+      0.4136132299900055
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 43423.0,
+          "changed": 4332
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 72068.66666666667,
+          "remaining": 72068.66666666667,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 72068.66666666667,
+          "remaining": 25094.666666666668,
+          "damage": 6491.333333333333,
+          "changed": 1391
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 72068.66666666667,
+          "remaining": 4395.666666666666,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-35-43-004",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        929,
+        511
+      ]
+    ],
+    "material": "opaque_mud",
+    "wet": 0,
+    "gains": [
+      0.7051209807395935,
+      6.79416036605835
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 152064.3333333333,
+          "remaining": 152064.3333333333,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 94185.66666666666,
+          "changed": 4107
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 152064.3333333333,
+          "remaining": 52051.666666666664,
+          "damage": 12544.999999999998,
+          "changed": 2191
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 152064.3333333333,
+          "remaining": 5217.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-35-43-004",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        929,
+        511
+      ]
+    ],
+    "material": "opaque_mud",
+    "wet": 1,
+    "gains": [
+      5.813787937164307,
+      0.4136132299900055
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 77564.66666666666,
+          "changed": 5055
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 150685.33333333334,
+          "remaining": 150685.33333333334,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 150685.33333333334,
+          "remaining": 48202.00000000001,
+          "damage": 6491.333333333333,
+          "changed": 1391
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 150685.33333333334,
+          "remaining": 4395.666666666666,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-38-23-432",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        924,
+        511
+      ]
+    ],
+    "material": "water",
+    "wet": 0,
+    "gains": [
+      0.8943237662315369,
+      3.8398654460906982
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 55944.00000000001,
+          "remaining": 55944.00000000001,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 56313.99999999999,
+          "changed": 4646
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 55944.00000000001,
+          "remaining": 50132.66666666667,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 55944.00000000001,
+          "remaining": 18315.66666666667,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-38-23-432",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        924,
+        511
+      ]
+    ],
+    "material": "water",
+    "wet": 1,
+    "gains": [
+      4.9598798751831055,
+      0.6403243541717529
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 73062.33333333334,
+          "changed": 5763
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 54508.0,
+          "remaining": 54508.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 54508.0,
+          "remaining": 50145.0,
+          "damage": 12663.999999999998,
+          "changed": 1529
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3601,
+          "outside": 5808,
+          "before": 54508.0,
+          "remaining": 20618.333333333332,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-38-23-432",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        924,
+        511
+      ]
+    ],
+    "material": "muddy_water",
+    "wet": 0,
+    "gains": [
+      5.601471424102783,
+      14.123736381530762
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 301413.3333333334,
+          "remaining": 301413.3333333334,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 193576.0,
+          "changed": 5197
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 301413.3333333334,
+          "remaining": 107818.66666666666,
+          "damage": 15343.0,
+          "changed": 2202
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 301413.3333333334,
+          "remaining": 17549.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-38-23-432",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        924,
+        511
+      ]
+    ],
+    "material": "muddy_water",
+    "wet": 1,
+    "gains": [
+      16.145036697387695,
+      3.781935930252075
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 220683.0,
+          "changed": 3991
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 294084.6666666666,
+          "remaining": 294084.6666666666,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 294084.6666666666,
+          "remaining": 177324.6666666667,
+          "damage": 16229.333333333332,
+          "changed": 1930
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 294084.6666666666,
+          "remaining": 19956.666666666668,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-38-23-432",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        924,
+        511
+      ]
+    ],
+    "material": "opaque_mud",
+    "wet": 0,
+    "gains": [
+      12.480870246887207,
+      30.990354537963867
+    ],
+    "decision": 1,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 626405.0,
+          "remaining": 626405.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 395114.6666666666,
+          "changed": 5197
+        }
+      ],
+      "eye": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 626405.0,
+          "remaining": 323468.0,
+          "damage": 14161.666666666666,
+          "changed": 2026
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "mask": [
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 626405.0,
+          "remaining": 17549.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  },
+  {
+    "frame": "2018-10-19-09-30-39_2018-10-19-09-38-23-432",
+    "centers": [
+      [
+        967,
+        512
+      ],
+      [
+        924,
+        511
+      ]
+    ],
+    "material": "opaque_mud",
+    "wet": 1,
+    "gains": [
+      33.54405212402344,
+      14.61109733581543
+    ],
+    "decision": 0,
+    "metrics": {
+      "auto": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 440294.6666666666,
+          "changed": 3991
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 610940.6666666667,
+          "remaining": 610940.6666666667,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ],
+      "eye": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 610940.6666666667,
+          "remaining": 318113.6666666667,
+          "damage": 16268.0,
+          "changed": 2026
+        }
+      ],
+      "mask": [
+        {
+          "inside": 0,
+          "outside": 9409,
+          "before": 0.0,
+          "remaining": 0.0,
+          "damage": 0.0,
+          "changed": 0
+        },
+        {
+          "inside": 3457,
+          "outside": 5952,
+          "before": 610940.6666666667,
+          "remaining": 19956.666666666668,
+          "damage": 0.0,
+          "changed": 0
+        }
+      ]
+    }
+  }
+]

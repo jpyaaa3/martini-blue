@@ -3,6 +3,7 @@ import argparse
 import json
 import os
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -51,13 +52,15 @@ def fuse(left, aligned, valid):
     return result, alpha
 
 
-def restore_pair(left, right, binary, *, return_geometry=False):
+def align_sps(left, right, binary, *, resources=None, gentle=False):
+    """Return the aligned right RGB, its validity and disparity from the frozen SPS run."""
     if left.shape != right.shape or left.ndim != 3 or left.shape[2] != 3:
         raise ValueError("Expected equal-size RGB stereo images")
     shifted = cv2.warpAffine(right, np.float32([[1, 0, 0], [0, 1, DEFAULTS["right_down_px"]]]),
                              right.shape[1::-1], borderMode=cv2.BORDER_REFLECT_101)
     binary = Path(binary).resolve(strict=True)
-    with tempfile.TemporaryDirectory() as tmp:
+    cleanup_options = {'ignore_cleanup_errors': True} if os.name == 'nt' and sys.version_info >= (3, 10) else {}
+    with tempfile.TemporaryDirectory(**cleanup_options) as tmp:
         folder = Path(tmp)
         for name, image in (("left",left),("right",shifted)):
             Image.fromarray(image).save(folder/(name+".png"))
@@ -67,19 +70,33 @@ def restore_pair(left, right, binary, *, return_geometry=False):
                 return "/mnt/" + path.drive[0].lower() + "/" + "/".join(path.parts[1:])
             # Independent Windows benchmark drivers share this Ubuntu VM.
             # flock releases the lock automatically when the SPS command exits.
-            cmd = ["wsl", "-d", "Ubuntu-22.04", "--cd", linux(folder), "--",
-                   "flock", "-x", "/tmp/martini-blue-sps.lock", "sh",
+            launcher = ["wsl", "-d", "Ubuntu-22.04", "--cd", linux(folder), "--"]
+            cmd = ["flock", "-x", "/tmp/martini-blue-sps.lock", "sh",
                    linux(Path(__file__).with_name("sps_memory_guard.sh")), linux(binary)]
         else:
-            cmd = [str(binary)]
-        subprocess.run(cmd+["left.png","right.png"], cwd=folder, check=True)
-        raw = np.array(Image.open(folder/"left_left_disparity.png"))
+            launcher = []
+            cmd = (["sh", str(Path(__file__).with_name("sps_memory_guard.sh")), str(binary)]
+                   if gentle else [str(binary)])
+        if gentle:
+            cmd = ["env", "MARTINI_SPS_GENTLE=1", *cmd]
+        if resources is not None:
+            cmd = ["/usr/bin/time", "-f", "%M", "-o", "sps-rss.txt", *cmd]
+        subprocess.run([*launcher, *cmd, "left.png", "right.png"], cwd=folder, check=True)
+        if resources is not None:
+            resources["linux_peak_rss_kib"] = int((folder / "sps-rss.txt").read_text().strip())
+        with Image.open(folder / "left_left_disparity.png") as disparity_file:
+            raw = np.array(disparity_file)
     if raw.shape != left.shape[:2] or raw.dtype != np.uint16:
         raise ValueError("SPS returned an unexpected disparity image")
     disparity = raw.astype(np.float32)/256
     y,x = np.indices(raw.shape,dtype=np.float32)
     valid = (raw>0) & (x>=disparity)
     aligned = cv2.remap(shifted,np.where(valid,x-disparity,-1),y,cv2.INTER_LINEAR)
+    return aligned, valid, disparity
+
+
+def restore_pair(left, right, binary, *, return_geometry=False):
+    aligned, valid, disparity = align_sps(left, right, binary)
     out,alpha = fuse(left,aligned,valid)
     if return_geometry:
         return out,alpha,aligned,valid,disparity

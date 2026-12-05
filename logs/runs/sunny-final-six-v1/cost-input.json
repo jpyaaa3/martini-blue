@@ -1,0 +1,43 @@
+{
+  "method": "input",
+  "rows": [
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-43-59-714",
+      "ms": 0.124769,
+      "parent_peak_mib": 72.21484375,
+      "sampled_tree_peak_mib": 72.21484375,
+      "sps_peak_mib": 0.0,
+      "cuda_peak_mib": 0,
+      "cuda_reserved_mib": 0,
+      "max_difference": 0,
+      "mean_difference": 0.0
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-03-48-750",
+      "ms": 0.004278,
+      "parent_peak_mib": 84.859375,
+      "sampled_tree_peak_mib": 84.859375,
+      "sps_peak_mib": 0.0,
+      "cuda_peak_mib": 0,
+      "cuda_reserved_mib": 0,
+      "max_difference": 0,
+      "mean_difference": 0.0
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-20-52-296",
+      "ms": 0.003369,
+      "parent_peak_mib": 93.359375,
+      "sampled_tree_peak_mib": 85.3984375,
+      "sps_peak_mib": 0.0,
+      "cuda_peak_mib": 0,
+      "cuda_reserved_mib": 0,
+      "max_difference": 0,
+      "mean_difference": 0.0
+    }
+  ],
+  "affinity": [
+    79
+  ],
+  "gpu": null,
+  "torch": null
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "sunny-material-test402-v2",
+  "status": "failed",
+  "started_utc": "2026-12-04T10:20:07+00:00",
+  "git_commit": "ec8996113bb12e450bf2dff30aa69dda46ac7dbb",
+  "git_dirty_before_run": true,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "powershell.exe",
+    "-NoProfile",
+    "-NonInteractive",
+    "-Command",
+    "Copy-Item -ErrorAction Stop -Recurse -LiteralPath artifacts/runs/sunny-material-test402-v1/frames -Destination artifacts/runs/sunny-material-test402-v2/frames; & $env:MARTINI_EVAL_PY tools/validate_material_grid.py --split test --config configs/sunny_fusion_v1.json --binary artifacts/upstream/sps-2702e4d4/spsbin --out artifacts/runs/sunny-material-test402-v2/frames --workers 1; exit $LASTEXITCODE"
+  ],
+  "executable": "powershell.exe",
+  "config": {
+    "path": "configs/sunny_fusion_v1.json",
+    "sha256": "f5b748f1f7acd0eae82773f9c7e5dff68d307d75850c89e7a0109ca0f0564690"
+  },
+  "console_path": "artifacts/runs/sunny-material-test402-v2/console.log",
+  "ended_utc": "2026-12-04T10:21:07+00:00",
+  "exit_code": 1,
+  "console_sha256": "500460a02bb1e095f8f51aaa3cfd086394d2b662816a331b0a925164e02cfdca"
+}

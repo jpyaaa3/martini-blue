@@ -1,0 +1,41 @@
+{
+  "A": {
+    "mae": [
+      0.0,
+      41.8712,
+      16.5277,
+      31.4942,
+      22.2119
+    ],
+    "total": 3724,
+    "copied": 3291,
+    "right_dirty": 421,
+    "invalid": 12,
+    "copy_improved": 2121,
+    "copy_worse": 1139,
+    "copy_equal": 31
+  },
+  "B": {
+    "mae": [
+      0.0,
+      0.0,
+      28.7242,
+      1.2355,
+      0.0
+    ],
+    "total": 7904,
+    "copied": 0,
+    "right_dirty": 0,
+    "invalid": 0,
+    "copy_improved": 0,
+    "copy_worse": 0,
+    "copy_equal": 0
+  },
+  "frame": "2018-10-19-09-30-39_2018-10-19-09-41-00-330",
+  "scene_oracle": {
+    "inside": 0.04220189154148102,
+    "outside": 0.0,
+    "full": 0.00421976950019598,
+    "psnr": 31.053309591256454
+  }
+}

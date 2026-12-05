@@ -1,0 +1,117 @@
+Processing image: 0_rain.png
+PSNR is 32.0766 and SSIM is 0.9487
+Processing image: 10_rain.png
+PSNR is 33.6916 and SSIM is 0.9608
+Processing image: 11_rain.png
+PSNR is 30.3878 and SSIM is 0.9333
+Processing image: 12_rain.png
+PSNR is 31.2603 and SSIM is 0.9257
+Processing image: 13_rain.png
+PSNR is 31.0779 and SSIM is 0.9207
+Processing image: 14_rain.png
+PSNR is 30.1263 and SSIM is 0.9135
+Processing image: 15_rain.png
+PSNR is 31.5090 and SSIM is 0.9093
+Processing image: 16_rain.png
+PSNR is 31.4436 and SSIM is 0.8919
+Processing image: 17_rain.png
+PSNR is 31.5033 and SSIM is 0.9280
+Processing image: 18_rain.png
+PSNR is 31.3703 and SSIM is 0.8974
+Processing image: 19_rain.png
+PSNR is 32.2381 and SSIM is 0.9019
+Processing image: 1_rain.png
+PSNR is 31.4715 and SSIM is 0.9162
+Processing image: 20_rain.png
+PSNR is 31.4050 and SSIM is 0.9405
+Processing image: 21_rain.png
+PSNR is 31.6689 and SSIM is 0.9124
+Processing image: 22_rain.png
+PSNR is 31.1972 and SSIM is 0.9124
+Processing image: 23_rain.png
+PSNR is 33.0592 and SSIM is 0.9318
+Processing image: 24_rain.png
+PSNR is 31.0543 and SSIM is 0.9117
+Processing image: 25_rain.png
+PSNR is 31.8013 and SSIM is 0.9005
+Processing image: 26_rain.png
+PSNR is 31.2034 and SSIM is 0.9255
+Processing image: 27_rain.png
+PSNR is 31.4562 and SSIM is 0.9100
+Processing image: 28_rain.png
+PSNR is 30.4917 and SSIM is 0.9381
+Processing image: 29_rain.png
+PSNR is 31.3061 and SSIM is 0.9352
+Processing image: 2_rain.png
+PSNR is 30.0117 and SSIM is 0.9251
+Processing image: 30_rain.png
+PSNR is 31.6286 and SSIM is 0.9254
+Processing image: 31_rain.png
+PSNR is 30.5837 and SSIM is 0.8886
+Processing image: 32_rain.png
+PSNR is 32.4491 and SSIM is 0.9325
+Processing image: 33_rain.png
+PSNR is 31.2523 and SSIM is 0.9353
+Processing image: 34_rain.png
+PSNR is 34.0296 and SSIM is 0.9538
+Processing image: 35_rain.png
+PSNR is 34.1594 and SSIM is 0.9244
+Processing image: 36_rain.png
+PSNR is 31.2351 and SSIM is 0.9029
+Processing image: 37_rain.png
+PSNR is 29.9797 and SSIM is 0.9120
+Processing image: 38_rain.png
+PSNR is 31.2504 and SSIM is 0.9463
+Processing image: 39_rain.png
+PSNR is 32.4709 and SSIM is 0.9502
+Processing image: 3_rain.png
+PSNR is 32.4621 and SSIM is 0.9123
+Processing image: 40_rain.png
+PSNR is 34.1060 and SSIM is 0.9170
+Processing image: 41_rain.png
+PSNR is 34.3821 and SSIM is 0.9498
+Processing image: 42_rain.png
+PSNR is 30.7885 and SSIM is 0.9203
+Processing image: 43_rain.png
+PSNR is 30.7973 and SSIM is 0.9098
+Processing image: 44_rain.png
+PSNR is 33.4511 and SSIM is 0.9290
+Processing image: 45_rain.png
+PSNR is 31.2306 and SSIM is 0.9234
+Processing image: 46_rain.png
+PSNR is 29.8108 and SSIM is 0.9040
+Processing image: 47_rain.png
+PSNR is 30.4796 and SSIM is 0.9265
+Processing image: 48_rain.png
+PSNR is 31.9467 and SSIM is 0.9089
+Processing image: 49_rain.png
+PSNR is 33.1964 and SSIM is 0.9429
+Processing image: 4_rain.png
+PSNR is 32.6818 and SSIM is 0.9249
+Processing image: 50_rain.png
+PSNR is 30.0600 and SSIM is 0.9182
+Processing image: 51_rain.png
+PSNR is 30.2942 and SSIM is 0.9284
+Processing image: 52_rain.png
+PSNR is 29.9808 and SSIM is 0.9204
+Processing image: 53_rain.png
+PSNR is 31.4034 and SSIM is 0.9303
+Processing image: 54_rain.png
+PSNR is 29.7864 and SSIM is 0.9174
+Processing image: 55_rain.png
+PSNR is 30.2374 and SSIM is 0.9348
+Processing image: 56_rain.png
+PSNR is 31.6974 and SSIM is 0.9081
+Processing image: 57_rain.png
+PSNR is 32.5182 and SSIM is 0.9039
+Processing image: 5_rain.png
+PSNR is 30.6440 and SSIM is 0.9234
+Processing image: 6_rain.png
+PSNR is 32.0536 and SSIM is 0.9044
+Processing image: 7_rain.png
+PSNR is 30.9986 and SSIM is 0.8927
+Processing image: 8_rain.png
+PSNR is 30.8558 and SSIM is 0.9007
+Processing image: 9_rain.png
+PSNR is 30.2151 and SSIM is 0.9224
+In testing dataset, PSNR is 31.5160 and SSIM is 0.9213

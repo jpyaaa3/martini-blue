@@ -1,0 +1,5 @@
+model name	: Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+index, name, driver_version, utilization.gpu [%], memory.used [MiB]
+0, NVIDIA RTX A6000, 580.65.06, 0 %, 113 MiB
+1, NVIDIA RTX A6000, 580.65.06, 0 %, 33 MiB
+2, NVIDIA RTX A6000, 580.65.06, 44 %, 11890 MiB

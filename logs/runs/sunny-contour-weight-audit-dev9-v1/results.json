@@ -1,0 +1,834 @@
+{
+  "frames": {
+    "2018-10-19-09-30-39_2018-10-19-09-31-26-431": {
+      "25-normal": {
+        "n": 743750,
+        "half": 16453100,
+        "adaptive": 15983047,
+        "better": 38737,
+        "worse": 39797,
+        "equal": 665216,
+        "half_weight": 648910
+      },
+      "25-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "25-drop": {
+        "n": 76324,
+        "half": 5195425,
+        "adaptive": 4613344,
+        "better": 23666,
+        "worse": 7576,
+        "equal": 45082,
+        "half_weight": 41821
+      },
+      "50-normal": {
+        "n": 253616,
+        "half": 7465460,
+        "adaptive": 7529590,
+        "better": 8227,
+        "worse": 13759,
+        "equal": 231630,
+        "half_weight": 227245
+      },
+      "50-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "50-drop": {
+        "n": 21501,
+        "half": 1938515,
+        "adaptive": 1612290,
+        "better": 9300,
+        "worse": 1721,
+        "equal": 10480,
+        "half_weight": 9811
+      },
+      "75-normal": {
+        "n": 1342,
+        "half": 47017,
+        "adaptive": 47658,
+        "better": 2,
+        "worse": 68,
+        "equal": 1272,
+        "half_weight": 1258
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 225,
+        "half": 16545,
+        "adaptive": 6855,
+        "better": 155,
+        "worse": 0,
+        "equal": 70,
+        "half_weight": 70
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-32-04-060": {
+      "25-normal": {
+        "n": 627115,
+        "half": 10201231,
+        "adaptive": 9547523,
+        "better": 42632,
+        "worse": 25060,
+        "equal": 559423,
+        "half_weight": 538563
+      },
+      "25-glass": {
+        "n": 8643,
+        "half": 257823,
+        "adaptive": 235036,
+        "better": 1522,
+        "worse": 259,
+        "equal": 6862,
+        "half_weight": 6595
+      },
+      "25-drop": {
+        "n": 76819,
+        "half": 4400236,
+        "adaptive": 3843412,
+        "better": 24036,
+        "worse": 6520,
+        "equal": 46263,
+        "half_weight": 42296
+      },
+      "50-normal": {
+        "n": 133521,
+        "half": 2500027,
+        "adaptive": 2518392,
+        "better": 7230,
+        "worse": 7363,
+        "equal": 118928,
+        "half_weight": 114593
+      },
+      "50-glass": {
+        "n": 2422,
+        "half": 62076,
+        "adaptive": 60788,
+        "better": 245,
+        "worse": 236,
+        "equal": 1941,
+        "half_weight": 1829
+      },
+      "50-drop": {
+        "n": 25141,
+        "half": 2375395,
+        "adaptive": 2036761,
+        "better": 10269,
+        "worse": 1752,
+        "equal": 13120,
+        "half_weight": 12114
+      },
+      "75-normal": {
+        "n": 746,
+        "half": 21277,
+        "adaptive": 14104,
+        "better": 282,
+        "worse": 21,
+        "equal": 443,
+        "half_weight": 408
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-32-32-083": {
+      "25-normal": {
+        "n": 562441,
+        "half": 7544128,
+        "adaptive": 6745615,
+        "better": 31813,
+        "worse": 15970,
+        "equal": 514658,
+        "half_weight": 502541
+      },
+      "25-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "25-drop": {
+        "n": 89217,
+        "half": 4950823,
+        "adaptive": 3511354,
+        "better": 34443,
+        "worse": 6796,
+        "equal": 47978,
+        "half_weight": 44276
+      },
+      "50-normal": {
+        "n": 61890,
+        "half": 1245255,
+        "adaptive": 1224650,
+        "better": 4757,
+        "worse": 2918,
+        "equal": 54215,
+        "half_weight": 52881
+      },
+      "50-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "50-drop": {
+        "n": 23759,
+        "half": 2368293,
+        "adaptive": 1593698,
+        "better": 12813,
+        "worse": 1760,
+        "equal": 9186,
+        "half_weight": 8437
+      },
+      "75-normal": {
+        "n": 760,
+        "half": 22941,
+        "adaptive": 23227,
+        "better": 40,
+        "worse": 35,
+        "equal": 685,
+        "half_weight": 667
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 157,
+        "half": 23391,
+        "adaptive": 22583,
+        "better": 70,
+        "worse": 7,
+        "equal": 80,
+        "half_weight": 77
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-33-46-722": {
+      "25-normal": {
+        "n": 947370,
+        "half": 18571466,
+        "adaptive": 17547595,
+        "better": 68280,
+        "worse": 46437,
+        "equal": 832653,
+        "half_weight": 805700
+      },
+      "25-glass": {
+        "n": 11606,
+        "half": 363577,
+        "adaptive": 264741,
+        "better": 3635,
+        "worse": 302,
+        "equal": 7669,
+        "half_weight": 6977
+      },
+      "25-drop": {
+        "n": 117864,
+        "half": 8972129,
+        "adaptive": 8336837,
+        "better": 31951,
+        "worse": 7009,
+        "equal": 78904,
+        "half_weight": 73610
+      },
+      "50-normal": {
+        "n": 221507,
+        "half": 6130917,
+        "adaptive": 6069425,
+        "better": 14395,
+        "worse": 15137,
+        "equal": 191975,
+        "half_weight": 184972
+      },
+      "50-glass": {
+        "n": 108,
+        "half": 2330,
+        "adaptive": 2179,
+        "better": 21,
+        "worse": 4,
+        "equal": 83,
+        "half_weight": 72
+      },
+      "50-drop": {
+        "n": 45261,
+        "half": 4033340,
+        "adaptive": 3774411,
+        "better": 13778,
+        "worse": 2634,
+        "equal": 28849,
+        "half_weight": 26847
+      },
+      "75-normal": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-35-17-891": {
+      "25-normal": {
+        "n": 887986,
+        "half": 13543442,
+        "adaptive": 12664224,
+        "better": 61036,
+        "worse": 39540,
+        "equal": 787410,
+        "half_weight": 766815
+      },
+      "25-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "25-drop": {
+        "n": 111381,
+        "half": 5924383,
+        "adaptive": 5191002,
+        "better": 32911,
+        "worse": 8572,
+        "equal": 69898,
+        "half_weight": 64594
+      },
+      "50-normal": {
+        "n": 168285,
+        "half": 3942002,
+        "adaptive": 4115982,
+        "better": 9590,
+        "worse": 13653,
+        "equal": 145042,
+        "half_weight": 140675
+      },
+      "50-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "50-drop": {
+        "n": 41326,
+        "half": 3037908,
+        "adaptive": 2679431,
+        "better": 14832,
+        "worse": 4414,
+        "equal": 22080,
+        "half_weight": 20452
+      },
+      "75-normal": {
+        "n": 500,
+        "half": 7711,
+        "adaptive": 7541,
+        "better": 22,
+        "worse": 2,
+        "equal": 476,
+        "half_weight": 470
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-36-53-169": {
+      "25-normal": {
+        "n": 849859,
+        "half": 13682094,
+        "adaptive": 13020017,
+        "better": 51888,
+        "worse": 44541,
+        "equal": 753430,
+        "half_weight": 733197
+      },
+      "25-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "25-drop": {
+        "n": 120066,
+        "half": 5876267,
+        "adaptive": 5135440,
+        "better": 37586,
+        "worse": 11506,
+        "equal": 70974,
+        "half_weight": 65672
+      },
+      "50-normal": {
+        "n": 209644,
+        "half": 5587108,
+        "adaptive": 5684105,
+        "better": 13276,
+        "worse": 20671,
+        "equal": 175697,
+        "half_weight": 168865
+      },
+      "50-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "50-drop": {
+        "n": 33735,
+        "half": 2441369,
+        "adaptive": 2106785,
+        "better": 12703,
+        "worse": 2824,
+        "equal": 18208,
+        "half_weight": 16685
+      },
+      "75-normal": {
+        "n": 157,
+        "half": 6331,
+        "adaptive": 6282,
+        "better": 12,
+        "worse": 1,
+        "equal": 144,
+        "half_weight": 142
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-37-33-301": {
+      "25-normal": {
+        "n": 970293,
+        "half": 18042484,
+        "adaptive": 17313459,
+        "better": 92685,
+        "worse": 41068,
+        "equal": 836540,
+        "half_weight": 792616
+      },
+      "25-glass": {
+        "n": 2610,
+        "half": 27568,
+        "adaptive": 27600,
+        "better": 43,
+        "worse": 59,
+        "equal": 2508,
+        "half_weight": 2449
+      },
+      "25-drop": {
+        "n": 126211,
+        "half": 5678605,
+        "adaptive": 5061341,
+        "better": 36127,
+        "worse": 10953,
+        "equal": 79131,
+        "half_weight": 71866
+      },
+      "50-normal": {
+        "n": 268375,
+        "half": 6199536,
+        "adaptive": 6203056,
+        "better": 19622,
+        "worse": 16385,
+        "equal": 232368,
+        "half_weight": 222437
+      },
+      "50-glass": {
+        "n": 385,
+        "half": 4102,
+        "adaptive": 4099,
+        "better": 17,
+        "worse": 12,
+        "equal": 356,
+        "half_weight": 336
+      },
+      "50-drop": {
+        "n": 48109,
+        "half": 2693279,
+        "adaptive": 2368872,
+        "better": 15493,
+        "worse": 3223,
+        "equal": 29393,
+        "half_weight": 27159
+      },
+      "75-normal": {
+        "n": 1156,
+        "half": 65869,
+        "adaptive": 79460,
+        "better": 97,
+        "worse": 251,
+        "equal": 808,
+        "half_weight": 783
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-38-17-828": {
+      "25-normal": {
+        "n": 929089,
+        "half": 18570915,
+        "adaptive": 17769457,
+        "better": 52086,
+        "worse": 59757,
+        "equal": 817246,
+        "half_weight": 787303
+      },
+      "25-glass": {
+        "n": 8531,
+        "half": 88101,
+        "adaptive": 83463,
+        "better": 700,
+        "worse": 667,
+        "equal": 7164,
+        "half_weight": 6860
+      },
+      "25-drop": {
+        "n": 113700,
+        "half": 8232024,
+        "adaptive": 7590417,
+        "better": 29528,
+        "worse": 9974,
+        "equal": 74198,
+        "half_weight": 68989
+      },
+      "50-normal": {
+        "n": 228400,
+        "half": 6228898,
+        "adaptive": 6348483,
+        "better": 10239,
+        "worse": 18802,
+        "equal": 199359,
+        "half_weight": 192773
+      },
+      "50-glass": {
+        "n": 176,
+        "half": 3538,
+        "adaptive": 3440,
+        "better": 47,
+        "worse": 12,
+        "equal": 117,
+        "half_weight": 101
+      },
+      "50-drop": {
+        "n": 32749,
+        "half": 3514397,
+        "adaptive": 3128926,
+        "better": 10349,
+        "worse": 1424,
+        "equal": 20976,
+        "half_weight": 19997
+      },
+      "75-normal": {
+        "n": 297,
+        "half": 14891,
+        "adaptive": 15994,
+        "better": 6,
+        "worse": 62,
+        "equal": 229,
+        "half_weight": 224
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 157,
+        "half": 8377,
+        "adaptive": 3060,
+        "better": 139,
+        "worse": 0,
+        "equal": 18,
+        "half_weight": 15
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-39-08-561": {
+      "25-normal": {
+        "n": 648696,
+        "half": 10624036,
+        "adaptive": 9618793,
+        "better": 34179,
+        "worse": 24720,
+        "equal": 589797,
+        "half_weight": 576464
+      },
+      "25-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "25-drop": {
+        "n": 80619,
+        "half": 4247437,
+        "adaptive": 3606720,
+        "better": 27339,
+        "worse": 6466,
+        "equal": 46814,
+        "half_weight": 42527
+      },
+      "50-normal": {
+        "n": 122396,
+        "half": 2445435,
+        "adaptive": 2407872,
+        "better": 6013,
+        "worse": 7333,
+        "equal": 109050,
+        "half_weight": 105580
+      },
+      "50-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "50-drop": {
+        "n": 23252,
+        "half": 1430055,
+        "adaptive": 1129167,
+        "better": 9154,
+        "worse": 1393,
+        "equal": 12705,
+        "half_weight": 11675
+      },
+      "75-normal": {
+        "n": 157,
+        "half": 3373,
+        "adaptive": 3365,
+        "better": 5,
+        "worse": 0,
+        "equal": 152,
+        "half_weight": 146
+      },
+      "75-glass": {
+        "n": 0,
+        "half": 0,
+        "adaptive": 0,
+        "better": 0,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      },
+      "75-drop": {
+        "n": 151,
+        "half": 29627,
+        "adaptive": 3335,
+        "better": 151,
+        "worse": 0,
+        "equal": 0,
+        "half_weight": 0
+      }
+    }
+  },
+  "total": {
+    "25-normal": {
+      "n": 7166599,
+      "half": 127232896,
+      "adaptive": 120209730,
+      "better": 473336,
+      "worse": 336890,
+      "equal": 6356373,
+      "half_weight": 6152109
+    },
+    "25-glass": {
+      "n": 31390,
+      "half": 737069,
+      "adaptive": 610840,
+      "better": 5900,
+      "worse": 1287,
+      "equal": 24203,
+      "half_weight": 22881
+    },
+    "25-drop": {
+      "n": 912201,
+      "half": 53477329,
+      "adaptive": 46889867,
+      "better": 277587,
+      "worse": 75372,
+      "equal": 559242,
+      "half_weight": 515651
+    },
+    "50-normal": {
+      "n": 1667634,
+      "half": 41744638,
+      "adaptive": 42101555,
+      "better": 93349,
+      "worse": 116021,
+      "equal": 1458264,
+      "half_weight": 1410021
+    },
+    "50-glass": {
+      "n": 3091,
+      "half": 72046,
+      "adaptive": 70506,
+      "better": 330,
+      "worse": 264,
+      "equal": 2497,
+      "half_weight": 2338
+    },
+    "50-drop": {
+      "n": 294833,
+      "half": 23832551,
+      "adaptive": 20430341,
+      "better": 108691,
+      "worse": 21145,
+      "equal": 164997,
+      "half_weight": 153177
+    },
+    "75-normal": {
+      "n": 5115,
+      "half": 189410,
+      "adaptive": 197631,
+      "better": 466,
+      "worse": 440,
+      "equal": 4209,
+      "half_weight": 4098
+    },
+    "75-glass": {
+      "n": 0,
+      "half": 0,
+      "adaptive": 0,
+      "better": 0,
+      "worse": 0,
+      "equal": 0,
+      "half_weight": 0
+    },
+    "75-drop": {
+      "n": 690,
+      "half": 77940,
+      "adaptive": 35833,
+      "better": 515,
+      "worse": 7,
+      "equal": 168,
+      "half_weight": 162
+    }
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "records": [
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-43-59-714",
+      "condition": "c04_05pct_large_few_soft",
+      "input_files": {
+        "input.png": "91fdf5e0f137a7c93f1d0f55435aeb577f9d400b37f2b921e63b5589b02a1691",
+        "right.png": "16515603f6de339e6008ceed44800c1de3d122303ffe5cdbfc0eae651ec25e74",
+        "mask.png": "0188a84a23f04409d6eff6dde71ce50faaa2eb89fc514fc95809e79a216864d8",
+        "right-mask.png": "8d0da1d08a90c7679bc28a37f6a48342df46ac68d8990b0acaa2d2c507c50ebd",
+        "gan.png": "6e18f5ced34fd176b4f45773dbb5803d933c94b96e654dc36427263d93c323ab"
+      },
+      "fusion_sha256": "f36667ebf58c95c7c617502b69c32e9f9b85d198cab68496e9825cc37e226f37",
+      "sums": {
+        "gan": {
+          "inside": 3951607,
+          "whole": 31849529
+        },
+        "fusion": {
+          "inside": 3404153,
+          "whole": 3792121
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 18.75288059984814,
+          "whole": 7.557310411921033
+        },
+        "fusion": {
+          "inside": 16.154864274867123,
+          "whole": 0.8998009206529992
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-43-59-714",
+      "condition": "c08_15pct_large_few_soft",
+      "input_files": {
+        "input.png": "da904c1c83b65a5b234d448954c67e7210f579680add1b3ab7757978f688e3df",
+        "right.png": "46184796e88db4eacb85d54996f91221bdb2f60bf43b7f7677cbce97fce6dc5a",
+        "mask.png": "02babf9fd802d8a2df2bc8a4cf4adc800e9e5e657ac93b8f3d6d81fa902c21a6",
+        "right-mask.png": "af68c77578899a89dec69c8c7bd24e0b0f21236f687eb3ea0d961bcc5a33f3af",
+        "gan.png": "b75bd7af251dbfe87452615b63854e02be8609347a2cb7e65fa5ce831a22fda0"
+      },
+      "fusion_sha256": "2c6df2669566b0c4099d2f7271bd898e9d542f7237febd515703593fb7d99561",
+      "sums": {
+        "gan": {
+          "inside": 10224318,
+          "whole": 35286415
+        },
+        "fusion": {
+          "inside": 9149070,
+          "whole": 9732939
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 16.226294539983623,
+          "whole": 8.372820567577829
+        },
+        "fusion": {
+          "inside": 14.519844217181817,
+          "whole": 2.3094483200455582
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-50-22-772",
+      "condition": "c04_05pct_large_few_soft",
+      "input_files": {
+        "input.png": "28b370eee5337e5e52dd0bb6c05d197a950320e0cc8aa6c0ce7dba862dd21bf6",
+        "right.png": "ccd8b64bd7338af71b3f87e9e4b3785622a28b11656ae7fcc62d09ad0320db7a",
+        "mask.png": "635c8b2076423fca7b7c0fb9f725f18fc172d05692dd5b093700cf02a01c7fd1",
+        "right-mask.png": "c60321120f18e2f022f4f3e6d0f8b7e4842af35ce0886969bb74a9f00e502908",
+        "gan.png": "701bc0ce03c37fc834837aefb4055d60a73b8cd541a87d810a3c5df95a9aa744"
+      },
+      "fusion_sha256": "d22939eb14e4b90815deb0d4db893b986e4099eb63f5eb51c90a6dee616bf59a",
+      "sums": {
+        "gan": {
+          "inside": 3527923,
+          "whole": 29570228
+        },
+        "fusion": {
+          "inside": 2350276,
+          "whole": 3107091
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 16.742231397114654,
+          "whole": 7.0164739939255885
+        },
+        "fusion": {
+          "inside": 11.153549734244494,
+          "whole": 0.7372558371298406
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-50-22-772",
+      "condition": "c08_15pct_large_few_soft",
+      "input_files": {
+        "input.png": "f25ba7e36a1c7f25c131f51e2e955184f5124c74223b61fe5681563e57c5f051",
+        "right.png": "93171d07753d6d03546866915e2cf7386cef126f75399bdba904a709f19f27fa",
+        "mask.png": "10b422299892e4fd021e1b993a0b52ef98e267778cd0dfacacda8ea68909c36f",
+        "right-mask.png": "5aabb572fd3475a4b6f127a60f9f39f87e2bb2bc26f403f611112948c899fdd4",
+        "gan.png": "89caf8cc958625b372ae82e372d27d379fc994802f579dc0a689add5f08fc3dd"
+      },
+      "fusion_sha256": "7015c0cb9d94d81072caf7904ba9d1ff767f45921b0c405e8f9d19ca603fbaf3",
+      "sums": {
+        "gan": {
+          "inside": 8705826,
+          "whole": 31628344
+        },
+        "fusion": {
+          "inside": 7755216,
+          "whole": 8813522
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 13.801092885779644,
+          "whole": 7.504827258921792
+        },
+        "fusion": {
+          "inside": 12.294118486319904,
+          "whole": 2.0912874905087318
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-56-20-815",
+      "condition": "c04_05pct_large_few_soft",
+      "input_files": {
+        "input.png": "f87792f891cf69dce1af7d29f3090c4dc63253c0db11df8145f6b770036d8ffe",
+        "right.png": "43ecb7aae2ae656b57492ef3326b0dfb40ed5bf196e1ac9d3dd10d0f13bd6eeb",
+        "mask.png": "569ee93e86e615332246d0e3866722f4c27be768d169f21f462d30cea95e1c5d",
+        "right-mask.png": "433c244691935d720bd672ad741b1528426a67fefd919619194755f755124044",
+        "gan.png": "5c4291d1adb6ba70cb671a26bd9c2421e870d87ec8a8c660f607ef9e44fb4fdc"
+      },
+      "fusion_sha256": "b1e2741b14889cbd056e40be6e0bbaa9479e284e0fff737b7ff31a0d0c6afc2a",
+      "sums": {
+        "gan": {
+          "inside": 5771320,
+          "whole": 47451416
+        },
+        "fusion": {
+          "inside": 4275082,
+          "whole": 5125939
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 27.663872152159637,
+          "whole": 11.259352695520121
+        },
+        "fusion": {
+          "inside": 20.49190165993203,
+          "whole": 1.2162915242976462
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-56-20-815",
+      "condition": "c08_15pct_large_few_soft",
+      "input_files": {
+        "input.png": "2a5275174f0d1ee69307cee386f90d04677fd8aceca3addb21ae0815cca33b0a",
+        "right.png": "d72db908089b5f05acfb6ee0d8feaf4c3767abfa277e1da6af30a3b551357a00",
+        "mask.png": "0a007e4928101bdbc6fa52c268294bac76a72684ad0582287e2a1d16b63df98c",
+        "right-mask.png": "fe026b946260af1306a1f4924137769ae99178c141fe0e8c240ec615e1b8bde9",
+        "gan.png": "514947197b485d93a6ac78d65773077313836b149fb376a1f0c7a5d45344a749"
+      },
+      "fusion_sha256": "44074621df0d4c2ce447f8eb1c2277ac8d4b93faacadbf9a844802ffb6fcc5b8",
+      "sums": {
+        "gan": {
+          "inside": 17714043,
+          "whole": 52482906
+        },
+        "fusion": {
+          "inside": 14382788,
+          "whole": 15260741
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 28.02145501138952,
+          "whole": 12.45323320045558
+        },
+        "fusion": {
+          "inside": 22.75181599595039,
+          "whole": 3.621094580485953
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-03-48-750",
+      "condition": "c04_05pct_large_few_soft",
+      "input_files": {
+        "input.png": "170ba27e9cec96f80b8e9e33042124b26ba980ad8e9023ed2469b5eab0bd492d",
+        "right.png": "15394cd6d0c36c86bca002c43500266e38561385b22b9e584846da438b3433b4",
+        "mask.png": "dd8e3b3d01c779b4fd26fca7ad0e1c797fe564741b4dd917cad20198d5f14b8d",
+        "right-mask.png": "66b487d046510df9e49d9f21ee6213d2d772a044146dfa83c16001abf9719387",
+        "gan.png": "f2721cf109b6bb69a1b71c1d36300651f29bfed79f54fe2decc8e7acda0b5489"
+      },
+      "fusion_sha256": "4448e174ecf4685bfae91473e01908ad1372671bf51fed86c14ae98dae282f2f",
+      "sums": {
+        "gan": {
+          "inside": 3108500,
+          "whole": 27625791
+        },
+        "fusion": {
+          "inside": 2684864,
+          "whole": 4328802
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 14.751803340926347,
+          "whole": 6.555094675398633
+        },
+        "fusion": {
+          "inside": 12.741381928625664,
+          "whole": 1.027145501138952
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-03-48-750",
+      "condition": "c08_15pct_large_few_soft",
+      "input_files": {
+        "input.png": "e4c4e03d68d46ae64b0a48c664be0f5dee0e18332aeb0ea01219f4514cf64fd5",
+        "right.png": "60f7ff788ba724f1d4c06a04dc8f15daa0a4b9282ae4bb2a47df7d56f2cb7120",
+        "mask.png": "4462465715a5e4f885f95a2adebf94a08a5983575adb34d8622e55cadd07ffa5",
+        "right-mask.png": "0710f15687cf070b1156bba861bd259358594650e1f3d3321201a1559201bed5",
+        "gan.png": "ef7267ca53f87a3d7ceabf5b9802404611c1ec773486f34426881686f402d4f1"
+      },
+      "fusion_sha256": "7b1b8cad3d1e35a4faac650abc5f16608d7c828f6051cf2eb49f0c5057f58aac",
+      "sums": {
+        "gan": {
+          "inside": 9653161,
+          "whole": 31188446
+        },
+        "fusion": {
+          "inside": 8191208,
+          "whole": 10482142
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 15.270123070108832,
+          "whole": 7.400447513287776
+        },
+        "fusion": {
+          "inside": 12.957491774234372,
+          "whole": 2.487220482156416
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-13-54-285",
+      "condition": "c04_05pct_large_few_soft",
+      "input_files": {
+        "input.png": "b408e69fae80b9fa64dde033f673fca2830d03d3908def3e33a032b5b01bcb8b",
+        "right.png": "e9e76f4d39f148a9209e069b6f4632566d4f360712ef8742e93c89b8cbaf5ca5",
+        "mask.png": "c5da5e38ba3f16617d7fff8a43bc83db73726102a588843c9481f154dc71d0ab",
+        "right-mask.png": "c64413332908b2f198b3d7e0f468d0c23348959c365256a1c1f1b14bb19948dc",
+        "gan.png": "5b99287ec384e5adb5a4d77822c1d46830567fc62be0c38e75a5187376527f1d"
+      },
+      "fusion_sha256": "1d0862e00bbd3add2cbd380f6a6b8d2885674fce9a0a2f6aee3a68921528e659",
+      "sums": {
+        "gan": {
+          "inside": 4042552,
+          "whole": 44899218
+        },
+        "fusion": {
+          "inside": 3125700,
+          "whole": 4057362
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 19.338097834926284,
+          "whole": 10.653762813211845
+        },
+        "fusion": {
+          "inside": 14.952211474986367,
+          "whole": 0.9627377562642369
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-13-54-285",
+      "condition": "c08_15pct_large_few_soft",
+      "input_files": {
+        "input.png": "1091f237e2bdaffb18ed49ac3c3eade2f248227b29db0852bdd00e68deb44846",
+        "right.png": "f72e94ab16f2d3da065b4e6a8c1d430734023978347130439ba6080e1ce26fc4",
+        "mask.png": "f61553f164e74f39f59420693c8148bd1e94f1e98b52cade0e933632728846d6",
+        "right-mask.png": "3168fbbaef19bc8502e5b4f05742b189f7b272e90b12d3344f8a9bb44b1211bd",
+        "gan.png": "e4d4744bddb82d2e1b64ba8cede3fe1b2d0372b16a7614ef388294911c3b4a85"
+      },
+      "fusion_sha256": "698635325a5d96bc01dc2f6927b485a21280bf633590d1e112cd40b5aa253ca6",
+      "sums": {
+        "gan": {
+          "inside": 13964833,
+          "whole": 51185037
+        },
+        "fusion": {
+          "inside": 10819904,
+          "whole": 11700116
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 22.09066217413313,
+          "whole": 12.14527263667426
+        },
+        "fusion": {
+          "inside": 17.115768159959504,
+          "whole": 2.7762234244495065
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-20-52-296",
+      "condition": "c04_05pct_large_few_soft",
+      "input_files": {
+        "input.png": "e6db74f25adbb4ccd98a1a7612511954d4ad705f6369a7c85740d5674e8817e4",
+        "right.png": "d086710f189d739595d6809490d6ba93f3d2b7eb302bfa98cc56a03027c16351",
+        "mask.png": "a0d43848835ee41a8e4520388216610e4514db18a68ed919662f6382ae0ff839",
+        "right-mask.png": "5a08ea22aba2d5806208af1f90c00630e886983aa5e0a73c0091f605e51086f7",
+        "gan.png": "2a3a3de1963b9a17a3e2be0e11a6de5b061efc436692e6fbcce07e40e9daff82"
+      },
+      "fusion_sha256": "627fc055fb7bad54e6fdca9dcbfe0b2b7b7df305ef89ecef17fc57e9f0947742",
+      "sums": {
+        "gan": {
+          "inside": 3374089,
+          "whole": 31486713
+        },
+        "fusion": {
+          "inside": 2503517,
+          "whole": 2839769
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 16.012191533788915,
+          "whole": 7.471220814350797
+        },
+        "fusion": {
+          "inside": 11.880775436598329,
+          "whole": 0.6738252182991648
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-20-52-296",
+      "condition": "c08_15pct_large_few_soft",
+      "input_files": {
+        "input.png": "ca37ef3f37368c9f8df24ca7ee78f2b82d1fe1fbaf497d3e30372318c21c35ee",
+        "right.png": "4ed232362ac43ec2de2013d6001f85acd7c7d4fc16a00dc75ea017700fa63240",
+        "mask.png": "f4766bd07555cca50d328a6ac48a8ede52a8f192ff8983879eda44953d760cac",
+        "right-mask.png": "699ef7827987fdf88af435d634e18c825b07db5f927b04d92682c411ba460f51",
+        "gan.png": "1d8fbc42e4d010df9804b713672dd57cb1cb3058a9130567086f805c38297273"
+      },
+      "fusion_sha256": "c105034e63f392fdfc224acaa234ae811ee484eb27c625501fabcd3dff4e34ba",
+      "sums": {
+        "gan": {
+          "inside": 10694396,
+          "whole": 35882048
+        },
+        "fusion": {
+          "inside": 8760398,
+          "whole": 9383650
+        }
+      },
+      "mae": {
+        "gan": {
+          "inside": 16.91722981523665,
+          "whole": 8.51415337889142
+        },
+        "fusion": {
+          "inside": 13.85788091622374,
+          "whole": 2.2265684320425208
+        }
+      },
+      "winner": {
+        "inside": "fusion",
+        "whole": "fusion"
+      }
+    }
+  ],
+  "summary": {
+    "c04_05pct_large_few_soft": {
+      "inside": {
+        "wins": {
+          "fusion": 6,
+          "gan": 0,
+          "tie": 0
+        },
+        "mean_mae": {
+          "fusion": 14.562447418209,
+          "gan": 18.87684614312733
+        }
+      },
+      "whole": {
+        "wins": {
+          "fusion": 6,
+          "gan": 0,
+          "tie": 0
+        },
+        "mean_mae": {
+          "fusion": 0.9195094596304733,
+          "gan": 8.41886923405467
+        }
+      }
+    },
+    "c08_15pct_large_few_soft": {
+      "inside": {
+        "wins": {
+          "fusion": 6,
+          "gan": 0,
+          "tie": 0
+        },
+        "mean_mae": {
+          "fusion": 15.582819924978288,
+          "gan": 18.721142916105233
+        }
+      },
+      "whole": {
+        "wins": {
+          "fusion": 6,
+          "gan": 0,
+          "tie": 0
+        },
+        "mean_mae": {
+          "fusion": 2.585307121614781,
+          "gan": 9.398459092634777
+        }
+      }
+    }
+  },
+  "config_sha256": "c90291e8f9942d2e4a0710099d0acea729d97ab915b92f34015b7a89f5af4ea3",
+  "opencv": "4.12.0",
+  "server": true,
+  "code_sha256": {
+    "sunny_soft_duel.py": "9388fe3ff509679ce1075831dbd5e73a8f1b5b917d215f92b96883b12d7ecff0",
+    "stereo_fusion.py": "430a4adce5c7eb995269dda22ea12f7a17ce4a5bc13da7e32d6700a44b9e6fcd",
+    "score_restoration_pair.py": "c011bb5524cff3ac5e81002fba69f31edefb898fa683d18736d7f54527657e2e"
+  }
+}

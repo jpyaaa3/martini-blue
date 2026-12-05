@@ -1,0 +1,43 @@
+{
+  "method": "yam",
+  "rows": [
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-09-43-59-714",
+      "ms": 7292.989347,
+      "parent_peak_mib": 134.1953125,
+      "sampled_tree_peak_mib": 2237.17578125,
+      "sps_peak_mib": 2123.80859375,
+      "cuda_peak_mib": 0,
+      "cuda_reserved_mib": 0,
+      "max_difference": 0,
+      "mean_difference": 0.0
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-03-48-750",
+      "ms": 7471.091545,
+      "parent_peak_mib": 148.078125,
+      "sampled_tree_peak_mib": 2253.00390625,
+      "sps_peak_mib": 2121.93359375,
+      "cuda_peak_mib": 0,
+      "cuda_reserved_mib": 0,
+      "max_difference": 0,
+      "mean_difference": 0.0
+    },
+    {
+      "frame": "2018-10-19-09-30-39_2018-10-19-10-20-52-296",
+      "ms": 7153.890827,
+      "parent_peak_mib": 156.078125,
+      "sampled_tree_peak_mib": 2268.13671875,
+      "sps_peak_mib": 2123.80859375,
+      "cuda_peak_mib": 0,
+      "cuda_reserved_mib": 0,
+      "max_difference": 0,
+      "mean_difference": 0.0
+    }
+  ],
+  "affinity": [
+    79
+  ],
+  "gpu": null,
+  "torch": null
+}

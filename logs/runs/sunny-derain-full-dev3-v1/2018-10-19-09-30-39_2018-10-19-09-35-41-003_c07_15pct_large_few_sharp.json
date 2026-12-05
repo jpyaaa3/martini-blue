@@ -1,0 +1,1 @@
+{"frame": "2018-10-19-09-30-39_2018-10-19-09-35-41-003", "condition": "c07_15pct_large_few_sharp", "errors": {"input": [194079.66666666666, 0.0], "normal": [230323.33333333337, 324297.33333333326], "full": [228383.0, 311093.0]}, "inside": 7194, "outside": 58342, "difference_sum": 146336, "difference_max": 12, "changed": 49476}

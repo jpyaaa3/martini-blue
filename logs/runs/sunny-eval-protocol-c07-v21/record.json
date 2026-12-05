@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "sunny-eval-protocol-c07-v21",
+  "status": "success",
+  "started_utc": "2026-12-05T16:07:54+00:00",
+  "git_commit": "c122b9b8157f024c5719f9075e6c8b521a279cb4",
+  "git_dirty_before_run": true,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/verify_c07_scorecard.py",
+    "--protocol",
+    "docs/EVALUATION_V2.md",
+    "--out",
+    "logs/runs/sunny-eval-protocol-c07-v21/results.json"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "docs/EVALUATION_V2.md",
+    "sha256": "2bf3ba999d6843fbf01e0bc0f6a4b812bee5ac92e71f37262200b1e4c8284f62"
+  },
+  "console_path": "artifacts/runs/sunny-eval-protocol-c07-v21/console.log",
+  "ended_utc": "2026-12-05T16:08:34+00:00",
+  "exit_code": 0,
+  "console_sha256": "1f203c2dc67527146496a8c34df12bd6e879e698880661e948685974eeacc2e4"
+}

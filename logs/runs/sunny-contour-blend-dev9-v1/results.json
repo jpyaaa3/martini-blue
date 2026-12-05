@@ -1,0 +1,578 @@
+{
+  "frames": {
+    "2018-10-19-09-30-39_2018-10-19-09-31-26-431": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 820074,
+        "input": 9981484,
+        "output": 22597199,
+        "gain": 3657469,
+        "harm": 16273184,
+        "improved": 59589,
+        "worsened": 754229
+      },
+      "drop": {
+        "n": 139671,
+        "candidate": 76324,
+        "input": 9981484,
+        "output": 6614152,
+        "gain": 3657469,
+        "harm": 290137,
+        "improved": 59589,
+        "worsened": 15256
+      },
+      "normal": {
+        "n": 1265129,
+        "candidate": 743750,
+        "input": 0,
+        "output": 15983047,
+        "gain": 0,
+        "harm": 15983047,
+        "improved": 0,
+        "worsened": 738973
+      },
+      "glass": {
+        "n": 0,
+        "candidate": 0,
+        "input": 0,
+        "output": 0,
+        "gain": 0,
+        "harm": 0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-32-04-060": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 703934,
+        "input": 9886855,
+        "output": 16366976,
+        "gain": 3385264,
+        "harm": 9865385,
+        "improved": 55979,
+        "worsened": 643514
+      },
+      "drop": {
+        "n": 140468,
+        "candidate": 76819,
+        "input": 9886855,
+        "output": 6819453,
+        "gain": 3385264,
+        "harm": 317862,
+        "improved": 55979,
+        "worsened": 19309
+      },
+      "normal": {
+        "n": 1264332,
+        "candidate": 627115,
+        "input": 0,
+        "output": 9547523,
+        "gain": 0,
+        "harm": 9547523,
+        "improved": 0,
+        "worsened": 624205
+      },
+      "glass": {
+        "n": 10011,
+        "candidate": 8643,
+        "input": 0,
+        "output": 235036,
+        "gain": 0,
+        "harm": 235036,
+        "improved": 0,
+        "worsened": 8643
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-32-32-083": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 651658,
+        "input": 10244756,
+        "output": 12253015,
+        "gain": 5005072,
+        "harm": 7013331,
+        "improved": 66583,
+        "worsened": 576267
+      },
+      "drop": {
+        "n": 139788,
+        "candidate": 89217,
+        "input": 10244756,
+        "output": 5507400,
+        "gain": 5005072,
+        "harm": 267716,
+        "improved": 66583,
+        "worsened": 19498
+      },
+      "normal": {
+        "n": 1265012,
+        "candidate": 562441,
+        "input": 0,
+        "output": 6745615,
+        "gain": 0,
+        "harm": 6745615,
+        "improved": 0,
+        "worsened": 556769
+      },
+      "glass": {
+        "n": 0,
+        "candidate": 0,
+        "input": 0,
+        "output": 0,
+        "gain": 0,
+        "harm": 0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-33-46-722": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 1065234,
+        "input": 11721431,
+        "output": 26831325,
+        "gain": 4255064,
+        "harm": 19364958,
+        "improved": 78118,
+        "worsened": 978104
+      },
+      "drop": {
+        "n": 140471,
+        "candidate": 117864,
+        "input": 11721431,
+        "output": 9283730,
+        "gain": 4255064,
+        "harm": 1817363,
+        "improved": 78118,
+        "worsened": 37427
+      },
+      "normal": {
+        "n": 1264329,
+        "candidate": 947370,
+        "input": 0,
+        "output": 17547595,
+        "gain": 0,
+        "harm": 17547595,
+        "improved": 0,
+        "worsened": 940677
+      },
+      "glass": {
+        "n": 40414,
+        "candidate": 11606,
+        "input": 0,
+        "output": 264741,
+        "gain": 0,
+        "harm": 264741,
+        "improved": 0,
+        "worsened": 11445
+      },
+      "examples": [
+        {
+          "xywh": [
+            1022,
+            309,
+            128,
+            76
+          ],
+          "pixels": 4431,
+          "before": 79.22786428947566,
+          "after": 46.01572256074626
+        },
+        {
+          "xywh": [
+            959,
+            388,
+            128,
+            76
+          ],
+          "pixels": 3618,
+          "before": 0.0,
+          "after": 10.603003501013452
+        }
+      ]
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-35-17-891": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 999367,
+        "input": 9670555,
+        "output": 18849045,
+        "gain": 3925992,
+        "harm": 13104482,
+        "improved": 76504,
+        "worsened": 899931
+      },
+      "drop": {
+        "n": 140463,
+        "candidate": 111381,
+        "input": 9670555,
+        "output": 6184821,
+        "gain": 3925992,
+        "harm": 440258,
+        "improved": 76504,
+        "worsened": 31079
+      },
+      "normal": {
+        "n": 1264337,
+        "candidate": 887986,
+        "input": 0,
+        "output": 12664224,
+        "gain": 0,
+        "harm": 12664224,
+        "improved": 0,
+        "worsened": 868852
+      },
+      "glass": {
+        "n": 0,
+        "candidate": 0,
+        "input": 0,
+        "output": 0,
+        "gain": 0,
+        "harm": 0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-36-53-169": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 969925,
+        "input": 9876788,
+        "output": 18817305,
+        "gain": 4454987,
+        "harm": 13395504,
+        "improved": 92563,
+        "worsened": 864730
+      },
+      "drop": {
+        "n": 139786,
+        "candidate": 120066,
+        "input": 9876788,
+        "output": 5797288,
+        "gain": 4454987,
+        "harm": 375487,
+        "improved": 92563,
+        "worsened": 23625
+      },
+      "normal": {
+        "n": 1265014,
+        "candidate": 849859,
+        "input": 0,
+        "output": 13020017,
+        "gain": 0,
+        "harm": 13020017,
+        "improved": 0,
+        "worsened": 841105
+      },
+      "glass": {
+        "n": 0,
+        "candidate": 0,
+        "input": 0,
+        "output": 0,
+        "gain": 0,
+        "harm": 0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-37-33-301": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 1096504,
+        "input": 9446372,
+        "output": 23029268,
+        "gain": 4175081,
+        "harm": 17757977,
+        "improved": 91412,
+        "worsened": 997746
+      },
+      "drop": {
+        "n": 140465,
+        "candidate": 126211,
+        "input": 9446372,
+        "output": 5715809,
+        "gain": 4175081,
+        "harm": 444518,
+        "improved": 91412,
+        "worsened": 31475
+      },
+      "normal": {
+        "n": 1264335,
+        "candidate": 970293,
+        "input": 0,
+        "output": 17313459,
+        "gain": 0,
+        "harm": 17313459,
+        "improved": 0,
+        "worsened": 966271
+      },
+      "glass": {
+        "n": 2610,
+        "candidate": 2610,
+        "input": 0,
+        "output": 27600,
+        "gain": 0,
+        "harm": 27600,
+        "improved": 0,
+        "worsened": 2610
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-38-17-828": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 1042789,
+        "input": 13960410,
+        "output": 27158452,
+        "gain": 5501075,
+        "harm": 18699117,
+        "improved": 83980,
+        "worsened": 951758
+      },
+      "drop": {
+        "n": 140213,
+        "candidate": 113700,
+        "input": 13960410,
+        "output": 9388995,
+        "gain": 5501075,
+        "harm": 929660,
+        "improved": 83980,
+        "worsened": 27786
+      },
+      "normal": {
+        "n": 1264587,
+        "candidate": 929089,
+        "input": 0,
+        "output": 17769457,
+        "gain": 0,
+        "harm": 17769457,
+        "improved": 0,
+        "worsened": 923972
+      },
+      "glass": {
+        "n": 8531,
+        "candidate": 8531,
+        "input": 0,
+        "output": 83463,
+        "gain": 0,
+        "harm": 83463,
+        "improved": 0,
+        "worsened": 8515
+      }
+    },
+    "2018-10-19-09-30-39_2018-10-19-09-39-08-561": {
+      "whole": {
+        "n": 1404800,
+        "candidate": 729315,
+        "input": 7910016,
+        "output": 15025454,
+        "gain": 2988982,
+        "harm": 10104420,
+        "improved": 59051,
+        "worsened": 661323
+      },
+      "drop": {
+        "n": 139909,
+        "candidate": 80619,
+        "input": 7910016,
+        "output": 5406661,
+        "gain": 2988982,
+        "harm": 485627,
+        "improved": 59051,
+        "worsened": 19161
+      },
+      "normal": {
+        "n": 1264891,
+        "candidate": 648696,
+        "input": 0,
+        "output": 9618793,
+        "gain": 0,
+        "harm": 9618793,
+        "improved": 0,
+        "worsened": 642162
+      },
+      "glass": {
+        "n": 0,
+        "candidate": 0,
+        "input": 0,
+        "output": 0,
+        "gain": 0,
+        "harm": 0,
+        "improved": 0,
+        "worsened": 0
+      }
+    }
+  },
+  "total": {
+    "whole": {
+      "n": 12643200,
+      "candidate": 8078800,
+      "input": 92698667,
+      "output": 180928039,
+      "gain": 37348986,
+      "harm": 125578358,
+      "improved": 663779,
+      "worsened": 7327602
+    },
+    "drop": {
+      "n": 1261234,
+      "candidate": 912201,
+      "input": 92698667,
+      "output": 60718309,
+      "gain": 37348986,
+      "harm": 5368628,
+      "improved": 663779,
+      "worsened": 224616
+    },
+    "normal": {
+      "n": 11381966,
+      "candidate": 7166599,
+      "input": 0,
+      "output": 120209730,
+      "gain": 0,
+      "harm": 120209730,
+      "improved": 0,
+      "worsened": 7102986
+    },
+    "glass": {
+      "n": 61566,
+      "candidate": 31390,
+      "input": 0,
+      "output": 610840,
+      "gain": 0,
+      "harm": 610840,
+      "improved": 0,
+      "worsened": 31213
+    }
+  },
+  "glass_polygons": {
+    "09-32-04-060": [
+      [
+        [
+          0,
+          480
+        ],
+        [
+          36,
+          462
+        ],
+        [
+          236,
+          457
+        ],
+        [
+          210,
+          518
+        ],
+        [
+          0,
+          518
+        ]
+      ],
+      [
+        [
+          290,
+          463
+        ],
+        [
+          307,
+          456
+        ],
+        [
+          331,
+          510
+        ],
+        [
+          297,
+          515
+        ]
+      ]
+    ],
+    "09-33-46-722": [
+      [
+        [
+          744,
+          382
+        ],
+        [
+          1086,
+          382
+        ],
+        [
+          1086,
+          503
+        ],
+        [
+          705,
+          503
+        ]
+      ]
+    ],
+    "09-37-33-301": [
+      [
+        [
+          671,
+          419
+        ],
+        [
+          697,
+          402
+        ],
+        [
+          765,
+          398
+        ],
+        [
+          763,
+          420
+        ]
+      ],
+      [
+        [
+          785,
+          400
+        ],
+        [
+          811,
+          402
+        ],
+        [
+          851,
+          421
+        ],
+        [
+          783,
+          420
+        ]
+      ]
+    ],
+    "09-38-17-828": [
+      [
+        [
+          180,
+          457
+        ],
+        [
+          445,
+          459
+        ],
+        [
+          465,
+          481
+        ],
+        [
+          328,
+          481
+        ],
+        [
+          290,
+          495
+        ],
+        [
+          165,
+          495
+        ]
+      ]
+    ]
+  }
+}

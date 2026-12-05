@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "sunny-material-test402-v1",
+  "status": "failed",
+  "started_utc": "2026-12-04T09:22:58+00:00",
+  "git_commit": "bbdb59467fe1de8529b56a6f4a9a2c8294312acd",
+  "git_dirty_before_run": false,
+  "manifest": "manifests/sunny-v1.csv",
+  "manifest_sha256_lf": "bd1c8b500502a5cb82f784c3a77125035867fb52ad07b615ee1aa907be3fd447",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.12.16",
+  "argv": [
+    "python",
+    "tools/validate_material_grid.py",
+    "--split",
+    "test",
+    "--config",
+    "configs/sunny_fusion_v1.json",
+    "--binary",
+    "artifacts/upstream/sps-2702e4d4/spsbin",
+    "--out",
+    "artifacts/runs/sunny-material-test402-v1/frames",
+    "--workers",
+    "1"
+  ],
+  "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "config": {
+    "path": "configs/sunny_fusion_v1.json",
+    "sha256": "f5b748f1f7acd0eae82773f9c7e5dff68d307d75850c89e7a0109ca0f0564690"
+  },
+  "console_path": "artifacts/runs/sunny-material-test402-v1/console.log",
+  "ended_utc": "2026-12-04T10:19:00+00:00",
+  "exit_code": 1,
+  "console_sha256": "15deef8f096a818b51f7cc5ea80d74adf0828043c2a29ca425a57f4b13493bb3"
+}

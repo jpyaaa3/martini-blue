@@ -1,0 +1,80 @@
+{
+  "status": "success",
+  "pilot": true,
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-40-generic-x86_64-with-glibc2.35",
+  "frames": [
+    "2018-10-19-09-30-39_2018-10-19-09-43-59-714",
+    "2018-10-19-09-30-39_2018-10-19-09-50-22-772",
+    "2018-10-19-09-30-39_2018-10-19-09-56-20-815",
+    "2018-10-19-09-30-39_2018-10-19-10-03-48-750",
+    "2018-10-19-09-30-39_2018-10-19-10-13-54-285",
+    "2018-10-19-09-30-39_2018-10-19-10-20-52-296"
+  ],
+  "conditions": [
+    "c01_05pct_small_many_sharp",
+    "c02_05pct_small_many_soft",
+    "c03_05pct_large_few_sharp",
+    "c04_05pct_large_few_soft",
+    "c05_15pct_small_many_sharp",
+    "c06_15pct_small_many_soft",
+    "c07_15pct_large_few_sharp",
+    "c08_15pct_large_few_soft"
+  ],
+  "methods": [
+    "input",
+    "gan",
+    "half",
+    "yam",
+    "fusion"
+  ],
+  "restoration_rgb_checks": 240,
+  "downstream_outputs": 36,
+  "timed_samples": 15,
+  "source_sha256": {
+    "configs/sunny_water_matrix_v1.json": "c90291e8f9942d2e4a0710099d0acea729d97ab915b92f34015b7a89f5af4ea3",
+    "configs/sunny_fusion_v1.json": "f5b748f1f7acd0eae82773f9c7e5dff68d307d75850c89e7a0109ca0f0564690",
+    "configs/sunny_surface_v1.json": "1c6eae8cb8cf5f4cf2e919df6ae3f0cb313b0c2764b34e370b98671745367e84",
+    "configs/sunny_visible_contours_v1.json": "bc89f813cd6146cf3ef6ae878e9b29303fc094f771d7dee834415d8b3ac1cece",
+    "tools/sunny_final_eval.py": "d16ac2e5197afd6cccca6dfb69d9d907b331ab1e16e542074edeae3148c85dd0",
+    "tools/sunny_binocular.py": "ddd4bbeea0e0b41cc239cd4f704268016a0a1c83a54775e9083b7f21dd7c4a9b",
+    "tools/stereo_fusion.py": "430a4adce5c7eb995269dda22ea12f7a17ce4a5bc13da7e32d6700a44b9e6fcd",
+    "tools/score_yolo_lines.py": "39253c0d84ae4fbf060c61bd749c0973042b10a106d839c58c612241b2a2e95a",
+    "tools/score_restoration_pair.py": "c011bb5524cff3ac5e81002fba69f31edefb898fa683d18736d7f54527657e2e",
+    "tools/sunny_visible_contours.py": "2007be39693f4061f715fc7f88c6162a60813c6cb99b7aaa9382f3fc39c0c8d4",
+    "deraindrop/predict.py": "4a7eecd9194a8418d1676721ee27dad134a8e70c54c43eff03599292cadc9870",
+    "deraindrop/model.py": "17d315f190e90581c4c6847a305ec48df37ebd396424ed2dddadca3d42e86e46",
+    "yolox_zoo/demo.py": "44295a9a9616fd1d8dcb7ebf337f655d85db8e8e9413ca1d2e8a9891549c68d6",
+    "yolox_zoo/yolox.py": "c99d8f103d93d27d0fb1807c7b91cb32d2d6c4959326cb88c801f17d00468f84"
+  },
+  "initial_matrix_driver_sha256": "a8ea9fc3479151a3a43e817dfee17d68fae831f658a82b8cf2e38b82b03b24b3",
+  "artifact_sha256": {
+    "matrix.json": "90f70204696c9a28a1beeaa1df308f098d282765ff0ae5e3b913a6b5f25e997c",
+    "downstream.json": "45c36b9fd3d7fcbca8d44a1cd931281a0c10128f4ba3a83fbc9db78ef42167a1",
+    "matrix.log": "56510fb8dfaadf228226e5d18ab471294a1c6deebc86834d693aafd65c9aefb1",
+    "downstream.log": "449c51d163e0aca0c6c0888e36bda474ac377b1ba194b41f3d1123ef64b1ce71",
+    "cost-host.txt": "d3509f9fbd176a48ecc93f3b2efc4a5f0f576f84c0ead7d32ee05b9287ad6241",
+    "cost-input.json": "a1cf9cea77610076a2e973c09dcd0262be060d609c20c28c650090777041ae00",
+    "cost-gan.json": "7c8def262f5d8034978f71821b1477a45f0e5b318e2573e7d1416495ce55118b",
+    "cost-half.json": "04008224baf4c5e74c187a8e89560f3f6b2582342e5c3f615639c653b6c61ac6",
+    "cost-yam.json": "823f00f932458a95d206d0c24c2bad8816fac3542b4d0df6e662218064228817",
+    "cost-fusion.json": "b8e62b503c61303b03922d9b6d44d43fc275e4febb0744fa8824867fd45011ba"
+  },
+  "weights_and_sps": {
+    "sps": "4fa6452cb019296e033fab8b7888983b8df983f8c308ca4fe5939f478cf7649b",
+    "gan_weights": "d3a33a82b6bad049d414833213abaf5ee45c9db168ed7bb9d105615dcf30587d",
+    "yolo_weights": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "yolo_commit": "48b10fa505aeb51fbd127fc60a5c660040e823b7"
+  },
+  "commands": [
+    "PYTHONPATH=. .venv/bin/python tools/sunny_final_eval.py downstream",
+    "PYTHONPATH=. .venv/bin/python tools/sunny_final_eval.py matrix",
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES=0 PYTHONPATH=. taskset -c 79 <python> tools/sunny_final_eval.py <method>"
+  ],
+  "cost_interpreters": {
+    "gan": "~/miniconda3/envs/elesim-rl/bin/python",
+    "cpu": ".venv/bin/python"
+  }
+}
