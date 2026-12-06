@@ -1,0 +1,4454 @@
+[
+  {
+    "scene": "000",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5900,
+      "psnr": 32.50863888931224,
+      "ssim": 0.9283648876868096
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5889,
+      "psnr": 32.57115396538144,
+      "ssim": 0.9287223841892877
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6311,
+      "psnr": 37.646473617116214,
+      "ssim": 0.9636949042889947
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6170,
+      "broken": 5,
+      "segs": 201,
+      "psnr": 30.072113351121832,
+      "ssim": 0.9453954402394691
+    }
+  },
+  {
+    "scene": "000",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5923,
+      "psnr": 32.597100552983655,
+      "ssim": 0.9285207890264245
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5912,
+      "psnr": 32.65747043243155,
+      "ssim": 0.9289341311882735
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6298,
+      "psnr": 38.07021561800875,
+      "ssim": 0.9654088524802857
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6132,
+      "broken": 3,
+      "segs": 201,
+      "psnr": 29.26787430570861,
+      "ssim": 0.9445291308071938
+    }
+  },
+  {
+    "scene": "000",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5799,
+      "psnr": 25.434805386116487,
+      "ssim": 0.7143566981318012
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5799,
+      "psnr": 25.476168590961358,
+      "ssim": 0.7147247351988261
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6371,
+      "psnr": 27.44998930633622,
+      "ssim": 0.804771198964142
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6016,
+      "broken": 2,
+      "segs": 201,
+      "psnr": 23.834254005760723,
+      "ssim": 0.7169228738385819
+    }
+  },
+  {
+    "scene": "000",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5711,
+      "psnr": 25.142802693000444,
+      "ssim": 0.7011254208234892
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5726,
+      "psnr": 25.434806165513436,
+      "ssim": 0.7050884011411869
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6239,
+      "psnr": 27.558703602925494,
+      "ssim": 0.803291902794512
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6136,
+      "broken": 4,
+      "segs": 201,
+      "psnr": 24.482599098275845,
+      "ssim": 0.7267891868064043
+    }
+  },
+  {
+    "scene": "000",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5758,
+      "psnr": 24.82544189894189,
+      "ssim": 0.694983604847121
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5803,
+      "psnr": 25.116835849558846,
+      "ssim": 0.6986380784889085
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6151,
+      "psnr": 27.33915030239296,
+      "ssim": 0.7992132271069574
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6207,
+      "broken": 2,
+      "segs": 201,
+      "psnr": 24.195434819702776,
+      "ssim": 0.7235355699750738
+    }
+  },
+  {
+    "scene": "000",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5499,
+      "psnr": 24.490943749410548,
+      "ssim": 0.6926981969529719
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5535,
+      "psnr": 24.854120963922263,
+      "ssim": 0.6973989135896725
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6156,
+      "psnr": 27.232527900749854,
+      "ssim": 0.7966658296785684
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6026,
+      "broken": 4,
+      "segs": 201,
+      "psnr": 23.484846669527435,
+      "ssim": 0.7196939819600141
+    }
+  },
+  {
+    "scene": "000",
+    "case": "007",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5269,
+      "psnr": 24.177127421449185,
+      "ssim": 0.6841937007608062
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5259,
+      "psnr": 24.53724347196811,
+      "ssim": 0.6882306936130955
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 5549,
+      "psnr": 26.84823270255681,
+      "ssim": 0.7849027773076739
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 6009,
+      "broken": 3,
+      "segs": 201,
+      "psnr": 24.316763300690262,
+      "ssim": 0.7300353604642746
+    }
+  },
+  {
+    "scene": "000",
+    "case": "008",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 3830,
+      "psnr": 22.622548449322505,
+      "ssim": 0.6196273945987096
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 3852,
+      "psnr": 22.81620220710809,
+      "ssim": 0.6216137344568046
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 4663,
+      "psnr": 25.331044467899364,
+      "ssim": 0.7413477343670645
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 4818,
+      "broken": 9,
+      "segs": 201,
+      "psnr": 24.270989709457886,
+      "ssim": 0.706360598702236
+    }
+  },
+  {
+    "scene": "000",
+    "case": "009",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 3583,
+      "psnr": 21.254763854823587,
+      "ssim": 0.5947896122498921
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 3564,
+      "psnr": 21.503727045875777,
+      "ssim": 0.5985531580304149
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 4486,
+      "psnr": 24.152730818535396,
+      "ssim": 0.7266111107116913
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6820,
+      "line_kept": 4894,
+      "broken": 5,
+      "segs": 201,
+      "psnr": 24.23072698945221,
+      "ssim": 0.7004890635099514
+    }
+  },
+  {
+    "scene": "001",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6189,
+      "psnr": 24.203887244704774,
+      "ssim": 0.8429836438793935
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6266,
+      "psnr": 26.052845917099688,
+      "ssim": 0.8664796547226172
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6844,
+      "psnr": 28.960232930100464,
+      "ssim": 0.9143048796949546
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6807,
+      "broken": 2,
+      "segs": 230,
+      "psnr": 26.95613497944464,
+      "ssim": 0.9249244710194588
+    }
+  },
+  {
+    "scene": "001",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6154,
+      "psnr": 22.228949414902914,
+      "ssim": 0.8247380045479882
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6227,
+      "psnr": 23.142139800926973,
+      "ssim": 0.8392561514184514
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6700,
+      "psnr": 26.70380331172952,
+      "ssim": 0.8328840321196626
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 6867,
+      "broken": 4,
+      "segs": 230,
+      "psnr": 22.85178124708365,
+      "ssim": 0.90604800472227
+    }
+  },
+  {
+    "scene": "001",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 4238,
+      "psnr": 20.457276128440075,
+      "ssim": 0.7290088673235349
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 4332,
+      "psnr": 21.05306798204934,
+      "ssim": 0.7441927158116346
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 5407,
+      "psnr": 23.34089569805899,
+      "ssim": 0.7973693890157155
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 5655,
+      "broken": 0,
+      "segs": 230,
+      "psnr": 23.701554203139516,
+      "ssim": 0.8622117170170827
+    }
+  },
+  {
+    "scene": "001",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 3144,
+      "psnr": 18.904992901546642,
+      "ssim": 0.6447897515999835
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 3195,
+      "psnr": 19.406811869838492,
+      "ssim": 0.6652002058756764
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 4588,
+      "psnr": 22.25912169653607,
+      "ssim": 0.744051918997116
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 5537,
+      "broken": 7,
+      "segs": 230,
+      "psnr": 23.0744380250713,
+      "ssim": 0.8470474501532983
+    }
+  },
+  {
+    "scene": "001",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 3436,
+      "psnr": 18.42658783767558,
+      "ssim": 0.6199039635663642
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 3500,
+      "psnr": 18.9484750354469,
+      "ssim": 0.642297924208365
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 4817,
+      "psnr": 22.822318758179243,
+      "ssim": 0.7444884981891082
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 7938,
+      "line_kept": 5767,
+      "broken": 4,
+      "segs": 230,
+      "psnr": 22.95614171729492,
+      "ssim": 0.8476826852706667
+    }
+  },
+  {
+    "scene": "002",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 2,
+      "line_ref": 10220,
+      "line_kept": 8742,
+      "psnr": 21.425596806172674,
+      "ssim": 0.8519244527937532
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8760,
+      "psnr": 22.099996272476194,
+      "ssim": 0.8594535456201688
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 9559,
+      "psnr": 27.34884985785814,
+      "ssim": 0.9121991135892763
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 9501,
+      "broken": 1,
+      "segs": 247,
+      "psnr": 26.88202573807739,
+      "ssim": 0.9449520555728076
+    }
+  },
+  {
+    "scene": "002",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 2,
+      "line_ref": 10220,
+      "line_kept": 8897,
+      "psnr": 22.18210458350052,
+      "ssim": 0.86754562939526
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 1,
+      "line_ref": 10220,
+      "line_kept": 8928,
+      "psnr": 23.267083036790165,
+      "ssim": 0.8763616007784596
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 9635,
+      "psnr": 28.351711557031443,
+      "ssim": 0.9183127902700309
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 9699,
+      "broken": 3,
+      "segs": 247,
+      "psnr": 27.935604275355573,
+      "ssim": 0.9553458185418479
+    }
+  },
+  {
+    "scene": "002",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8898,
+      "psnr": 22.08352385417178,
+      "ssim": 0.8886070590411007
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8990,
+      "psnr": 23.89445663096406,
+      "ssim": 0.8993743349314773
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 9641,
+      "psnr": 29.662157147352342,
+      "ssim": 0.9438515543265679
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 9602,
+      "broken": 3,
+      "segs": 247,
+      "psnr": 28.02214856175003,
+      "ssim": 0.9610090947358643
+    }
+  },
+  {
+    "scene": "002",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 7136,
+      "psnr": 17.881668931333444,
+      "ssim": 0.7254823508575868
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 7086,
+      "psnr": 18.07533654526569,
+      "ssim": 0.7291570099141632
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 7787,
+      "psnr": 21.125218463715324,
+      "ssim": 0.7696325027505256
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8679,
+      "broken": 6,
+      "segs": 247,
+      "psnr": 23.22563590410855,
+      "ssim": 0.8666177804368337
+    }
+  },
+  {
+    "scene": "002",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 7309,
+      "psnr": 18.59221779335979,
+      "ssim": 0.7651292367323794
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 7201,
+      "psnr": 18.832931702496857,
+      "ssim": 0.7672154880651205
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8279,
+      "psnr": 23.3878673960527,
+      "ssim": 0.8306908116398604
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8579,
+      "broken": 2,
+      "segs": 247,
+      "psnr": 24.0064006298268,
+      "ssim": 0.8958561695736154
+    }
+  },
+  {
+    "scene": "002",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 7073,
+      "psnr": 17.978336425116325,
+      "ssim": 0.7394723639539571
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 7123,
+      "psnr": 18.249122843892085,
+      "ssim": 0.7443995282115909
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8226,
+      "psnr": 23.35171900390797,
+      "ssim": 0.8076858904198511
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 10220,
+      "line_kept": 8658,
+      "broken": 6,
+      "segs": 247,
+      "psnr": 22.87702349758932,
+      "ssim": 0.8731250000983287
+    }
+  },
+  {
+    "scene": "003",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5466,
+      "psnr": 24.43292824046534,
+      "ssim": 0.9265248400417714
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5446,
+      "psnr": 28.40659357739832,
+      "ssim": 0.9465723373089119
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5735,
+      "psnr": 33.92359677998983,
+      "ssim": 0.9739360716879552
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5775,
+      "broken": 2,
+      "segs": 212,
+      "psnr": 28.13806656223376,
+      "ssim": 0.9588370104480466
+    }
+  },
+  {
+    "scene": "003",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5317,
+      "psnr": 23.944633774418325,
+      "ssim": 0.8982340926508208
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5329,
+      "psnr": 27.857678645294122,
+      "ssim": 0.9250567476874444
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5764,
+      "psnr": 33.4752635609869,
+      "ssim": 0.9678797278855904
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5761,
+      "broken": 2,
+      "segs": 212,
+      "psnr": 30.598853317231903,
+      "ssim": 0.954395399827402
+    }
+  },
+  {
+    "scene": "003",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5231,
+      "psnr": 24.17078447317322,
+      "ssim": 0.9021587247131443
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5244,
+      "psnr": 27.137712325039516,
+      "ssim": 0.9262421683167829
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5690,
+      "psnr": 32.04750203899246,
+      "ssim": 0.9614023818138562
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5699,
+      "broken": 2,
+      "segs": 212,
+      "psnr": 29.505285691296844,
+      "ssim": 0.9562460508679494
+    }
+  },
+  {
+    "scene": "003",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 3758,
+      "psnr": 22.741125622215378,
+      "ssim": 0.8324146954694029
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 3810,
+      "psnr": 23.593681552940108,
+      "ssim": 0.8479207238131665
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 4416,
+      "psnr": 26.822716921621662,
+      "ssim": 0.8986975347209644
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5238,
+      "broken": 2,
+      "segs": 212,
+      "psnr": 26.041341343016033,
+      "ssim": 0.9244507506318965
+    }
+  },
+  {
+    "scene": "003",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 4238,
+      "psnr": 24.142018455698437,
+      "ssim": 0.8743136585176403
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 4158,
+      "psnr": 25.217894420806587,
+      "ssim": 0.8846292438698776
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 4834,
+      "psnr": 28.272313074986194,
+      "ssim": 0.9229886999312864
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5474,
+      "broken": 2,
+      "segs": 212,
+      "psnr": 28.41983170263104,
+      "ssim": 0.9432232455585058
+    }
+  },
+  {
+    "scene": "003",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 3776,
+      "psnr": 22.08125524787934,
+      "ssim": 0.8064485751780957
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 3832,
+      "psnr": 23.121785980673323,
+      "ssim": 0.8263741996461959
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 4779,
+      "psnr": 26.72061229844296,
+      "ssim": 0.8871382851449303
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6243,
+      "line_kept": 5497,
+      "broken": 2,
+      "segs": 212,
+      "psnr": 26.99400982986196,
+      "ssim": 0.9288032824366154
+    }
+  },
+  {
+    "scene": "004",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 12517,
+      "psnr": 27.102971705779495,
+      "ssim": 0.9317380315951398
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 12506,
+      "psnr": 27.423339719592597,
+      "ssim": 0.9339963505655404
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 13174,
+      "psnr": 30.879131485127203,
+      "ssim": 0.9562352586134446
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 13316,
+      "broken": 0,
+      "segs": 474,
+      "psnr": 28.51152537741481,
+      "ssim": 0.9596812441710438
+    }
+  },
+  {
+    "scene": "004",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 11668,
+      "psnr": 23.320155036203182,
+      "ssim": 0.8777230709739651
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 11706,
+      "psnr": 24.359644563607187,
+      "ssim": 0.8855768951239249
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 12612,
+      "psnr": 28.434633975340475,
+      "ssim": 0.9278914749235845
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 13055,
+      "broken": 5,
+      "segs": 474,
+      "psnr": 26.777069343249146,
+      "ssim": 0.9401221726152948
+    }
+  },
+  {
+    "scene": "004",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 1,
+      "line_ref": 14206,
+      "line_kept": 11834,
+      "psnr": 23.046400577792227,
+      "ssim": 0.8851761064604549
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 1,
+      "line_ref": 14206,
+      "line_kept": 11833,
+      "psnr": 23.62644177899268,
+      "ssim": 0.8900820634024622
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 12734,
+      "psnr": 27.446035761005856,
+      "ssim": 0.931614783610909
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 12929,
+      "broken": 5,
+      "segs": 474,
+      "psnr": 25.753806281220683,
+      "ssim": 0.9429094503656665
+    }
+  },
+  {
+    "scene": "004",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 7972,
+      "psnr": 20.225921581086837,
+      "ssim": 0.7586516942335136
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 7949,
+      "psnr": 20.560509513970942,
+      "ssim": 0.76386261728015
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 8956,
+      "psnr": 22.765933748511983,
+      "ssim": 0.8012192041513938
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 10252,
+      "broken": 9,
+      "segs": 474,
+      "psnr": 24.03559186751437,
+      "ssim": 0.8636404348597337
+    }
+  },
+  {
+    "scene": "004",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 8301,
+      "psnr": 20.716974264555155,
+      "ssim": 0.7575030972477121
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 8371,
+      "psnr": 20.95314437900693,
+      "ssim": 0.7627605910481938
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 10360,
+      "psnr": 24.458907601930466,
+      "ssim": 0.8266863958861852
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 10737,
+      "broken": 10,
+      "segs": 474,
+      "psnr": 24.397083595637,
+      "ssim": 0.8658803018916822
+    }
+  },
+  {
+    "scene": "004",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 8193,
+      "psnr": 20.288527650976246,
+      "ssim": 0.716133873211809
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 8169,
+      "psnr": 20.560432605784776,
+      "ssim": 0.7219317326209229
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 9443,
+      "psnr": 22.31461737919117,
+      "ssim": 0.7624500944957459
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14206,
+      "line_kept": 10881,
+      "broken": 10,
+      "segs": 474,
+      "psnr": 23.552091243098666,
+      "ssim": 0.85324710865956
+    }
+  },
+  {
+    "scene": "005",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 12857,
+      "psnr": 22.084977589097143,
+      "ssim": 0.9156709825431323
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 12930,
+      "psnr": 22.373534096203485,
+      "ssim": 0.9204195243966108
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 12696,
+      "psnr": 24.28750680659844,
+      "ssim": 0.9076495369269468
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 13529,
+      "broken": 1,
+      "segs": 503,
+      "psnr": 20.99910507733272,
+      "ssim": 0.9293863107136078
+    }
+  },
+  {
+    "scene": "005",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 12905,
+      "psnr": 22.54045961566298,
+      "ssim": 0.9212574699583612
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 12913,
+      "psnr": 22.852106452975498,
+      "ssim": 0.926121432298651
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 12462,
+      "psnr": 24.829840122930854,
+      "ssim": 0.9119081307504817
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 13486,
+      "broken": 2,
+      "segs": 503,
+      "psnr": 21.306726772071055,
+      "ssim": 0.9340739117575945
+    }
+  },
+  {
+    "scene": "005",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 14419,
+      "line_kept": 11431,
+      "psnr": 21.00594522107807,
+      "ssim": 0.8522054179511243
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 2,
+      "line_ref": 14419,
+      "line_kept": 11557,
+      "psnr": 21.489257789785672,
+      "ssim": 0.861809278768929
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 14419,
+      "line_kept": 12038,
+      "psnr": 24.043593001851143,
+      "ssim": 0.8730800698626681
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14419,
+      "line_kept": 12901,
+      "broken": 3,
+      "segs": 503,
+      "psnr": 20.525952370059617,
+      "ssim": 0.9131834120440168
+    }
+  },
+  {
+    "scene": "006",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5365,
+      "psnr": 26.62341458584615,
+      "ssim": 0.9155245509766051
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5418,
+      "psnr": 27.876694930790954,
+      "ssim": 0.9274399567815085
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5667,
+      "psnr": 31.45184981053226,
+      "ssim": 0.9562330723612882
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5539,
+      "broken": 0,
+      "segs": 248,
+      "psnr": 27.972513668546398,
+      "ssim": 0.9479367267969732
+    }
+  },
+  {
+    "scene": "006",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 4615,
+      "psnr": 24.00557844638881,
+      "ssim": 0.8736108669354701
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 4639,
+      "psnr": 24.88849113966566,
+      "ssim": 0.888374173999929
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5316,
+      "psnr": 29.565613848774717,
+      "ssim": 0.9342848896390078
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5417,
+      "broken": 3,
+      "segs": 248,
+      "psnr": 25.047761034011195,
+      "ssim": 0.9199606898526898
+    }
+  },
+  {
+    "scene": "006",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 4071,
+      "psnr": 22.197367110991383,
+      "ssim": 0.7886865689102732
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 4073,
+      "psnr": 23.143592886208182,
+      "ssim": 0.806328186686052
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5007,
+      "psnr": 27.690399299870762,
+      "ssim": 0.9073275305349575
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5265,
+      "broken": 0,
+      "segs": 248,
+      "psnr": 27.455388052024887,
+      "ssim": 0.8922157430429155
+    }
+  },
+  {
+    "scene": "006",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 4494,
+      "psnr": 23.866043377208285,
+      "ssim": 0.824843405567021
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 4415,
+      "psnr": 24.922595063969535,
+      "ssim": 0.8389555612158793
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5096,
+      "psnr": 28.11898733600158,
+      "ssim": 0.9003268529879321
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6253,
+      "line_kept": 5246,
+      "broken": 0,
+      "segs": 248,
+      "psnr": 28.330535431609217,
+      "ssim": 0.9021258768941546
+    }
+  },
+  {
+    "scene": "007",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5416,
+      "psnr": 26.012246349514548,
+      "ssim": 0.9086098586025869
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5438,
+      "psnr": 26.300303024001195,
+      "ssim": 0.9124996675341317
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5875,
+      "psnr": 32.2519562711772,
+      "ssim": 0.955552690484489
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5621,
+      "broken": 1,
+      "segs": 319,
+      "psnr": 27.68577602788044,
+      "ssim": 0.9327240768565773
+    }
+  },
+  {
+    "scene": "007",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5157,
+      "psnr": 23.47352271907958,
+      "ssim": 0.8836531821474067
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5161,
+      "psnr": 24.648587047994923,
+      "ssim": 0.8922469508238151
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5608,
+      "psnr": 30.539034051108782,
+      "ssim": 0.941447281328646
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5554,
+      "broken": 3,
+      "segs": 319,
+      "psnr": 26.052356468593135,
+      "ssim": 0.9249730975304429
+    }
+  },
+  {
+    "scene": "007",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5237,
+      "psnr": 24.163147391931478,
+      "ssim": 0.8531558598094771
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5217,
+      "psnr": 24.39070982042128,
+      "ssim": 0.8572093850233007
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5693,
+      "psnr": 29.249320915607214,
+      "ssim": 0.9207970259939441
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5494,
+      "broken": 2,
+      "segs": 319,
+      "psnr": 25.58956101603773,
+      "ssim": 0.8790436823075959
+    }
+  },
+  {
+    "scene": "007",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 4812,
+      "psnr": 23.079986853059168,
+      "ssim": 0.8158422477260714
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 4823,
+      "psnr": 23.294346269346505,
+      "ssim": 0.8225330318707738
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5341,
+      "psnr": 28.63945139253576,
+      "ssim": 0.9196616599679331
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5213,
+      "broken": 0,
+      "segs": 319,
+      "psnr": 23.132804877292937,
+      "ssim": 0.8394275808201686
+    }
+  },
+  {
+    "scene": "007",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5403,
+      "psnr": 23.126832434603365,
+      "ssim": 0.8803428843925197
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5416,
+      "psnr": 23.542996279223996,
+      "ssim": 0.8822817125438014
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5436,
+      "psnr": 27.039412563584012,
+      "ssim": 0.9053128106180449
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5724,
+      "broken": 0,
+      "segs": 319,
+      "psnr": 24.23687565730379,
+      "ssim": 0.912988197895166
+    }
+  },
+  {
+    "scene": "007",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 4093,
+      "psnr": 21.453183428788467,
+      "ssim": 0.7719422294694746
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 4040,
+      "psnr": 21.624661033341432,
+      "ssim": 0.776422979343918
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 4319,
+      "psnr": 23.863019577363662,
+      "ssim": 0.8299790936141787
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 6802,
+      "line_kept": 5071,
+      "broken": 0,
+      "segs": 319,
+      "psnr": 25.233688779898543,
+      "ssim": 0.865674081732524
+    }
+  },
+  {
+    "scene": "008",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 14291,
+      "line_kept": 12521,
+      "psnr": 28.426640877575316,
+      "ssim": 0.9178967510930828
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 12658,
+      "psnr": 29.938587077293842,
+      "ssim": 0.9329812388640141
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13618,
+      "psnr": 34.35436925014428,
+      "ssim": 0.9607086982239627
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 14015,
+      "broken": 1,
+      "segs": 372,
+      "psnr": 26.394123113846042,
+      "ssim": 0.956459562037782
+    }
+  },
+  {
+    "scene": "008",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 14291,
+      "line_kept": 12218,
+      "psnr": 26.656565681503068,
+      "ssim": 0.8995675338977737
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 12339,
+      "psnr": 28.401035682207944,
+      "ssim": 0.9174208933062498
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13417,
+      "psnr": 34.23170821650916,
+      "ssim": 0.9535233731470476
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13843,
+      "broken": 3,
+      "segs": 372,
+      "psnr": 26.41213536153736,
+      "ssim": 0.9495106548250508
+    }
+  },
+  {
+    "scene": "008",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 12302,
+      "psnr": 26.911863932002547,
+      "ssim": 0.911089043707446
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 12284,
+      "psnr": 27.600549333648985,
+      "ssim": 0.9181820932137668
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13111,
+      "psnr": 33.062861022500215,
+      "ssim": 0.9463482160225034
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13658,
+      "broken": 5,
+      "segs": 372,
+      "psnr": 26.21375344355441,
+      "ssim": 0.947989872713346
+    }
+  },
+  {
+    "scene": "008",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 10802,
+      "psnr": 25.726301217006903,
+      "ssim": 0.8958896016457472
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 14291,
+      "line_kept": 10895,
+      "psnr": 26.313473470753266,
+      "ssim": 0.9046000460232111
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 12633,
+      "psnr": 31.32631934992373,
+      "ssim": 0.9304403513659572
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13727,
+      "broken": 0,
+      "segs": 372,
+      "psnr": 26.081514800908852,
+      "ssim": 0.9465905059591608
+    }
+  },
+  {
+    "scene": "008",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 11184,
+      "psnr": 26.424420829557075,
+      "ssim": 0.9055292894324142
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 14291,
+      "line_kept": 11289,
+      "psnr": 27.012755188475683,
+      "ssim": 0.9137437902429705
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 12694,
+      "psnr": 31.168009077025637,
+      "ssim": 0.9404056316445492
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13851,
+      "broken": 2,
+      "segs": 372,
+      "psnr": 26.14832814218696,
+      "ssim": 0.9494368208382155
+    }
+  },
+  {
+    "scene": "008",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 7792,
+      "psnr": 23.365547401814567,
+      "ssim": 0.8233663363949333
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 7897,
+      "psnr": 23.894272095330056,
+      "ssim": 0.832861933100792
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 10272,
+      "psnr": 27.452625822841664,
+      "ssim": 0.8814353710471292
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 12396,
+      "broken": 5,
+      "segs": 372,
+      "psnr": 26.73670966832285,
+      "ssim": 0.9232064403799036
+    }
+  },
+  {
+    "scene": "008",
+    "case": "007",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 8967,
+      "psnr": 23.167911035771258,
+      "ssim": 0.8375714464170012
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 9017,
+      "psnr": 23.683923703290397,
+      "ssim": 0.8513395147117381
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 11288,
+      "psnr": 28.183799678841005,
+      "ssim": 0.9063616150437288
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14291,
+      "line_kept": 13204,
+      "broken": 6,
+      "segs": 372,
+      "psnr": 26.242635718693123,
+      "ssim": 0.9308318297568178
+    }
+  },
+  {
+    "scene": "009",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4836,
+      "psnr": 23.715302687414905,
+      "ssim": 0.8927047605651849
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4887,
+      "psnr": 24.306877953869666,
+      "ssim": 0.9073051366197102
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4903,
+      "psnr": 27.329002695859653,
+      "ssim": 0.912757764997537
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 5294,
+      "broken": 0,
+      "segs": 254,
+      "psnr": 27.814999769423036,
+      "ssim": 0.959562215827069
+    }
+  },
+  {
+    "scene": "009",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4623,
+      "psnr": 25.051347696483703,
+      "ssim": 0.8759151038322038
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4639,
+      "psnr": 25.903025215776275,
+      "ssim": 0.8901200448689225
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4808,
+      "psnr": 29.52802728598735,
+      "ssim": 0.9155511177363016
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 5092,
+      "broken": 0,
+      "segs": 254,
+      "psnr": 30.809685540975707,
+      "ssim": 0.9592229485367575
+    }
+  },
+  {
+    "scene": "009",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4013,
+      "psnr": 20.479428310761627,
+      "ssim": 0.845313086746006
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 1,
+      "line_ref": 6069,
+      "line_kept": 4036,
+      "psnr": 20.577165834490327,
+      "ssim": 0.8526200163054451
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4340,
+      "psnr": 24.913781444800943,
+      "ssim": 0.759672332067733
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4702,
+      "broken": 3,
+      "segs": 254,
+      "psnr": 22.8520874092694,
+      "ssim": 0.937133993789429
+    }
+  },
+  {
+    "scene": "009",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3956,
+      "psnr": 20.594092387601656,
+      "ssim": 0.8191958235621386
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3934,
+      "psnr": 20.77116297370143,
+      "ssim": 0.8281654808380498
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4478,
+      "psnr": 25.28265907415767,
+      "ssim": 0.7622764963381182
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4514,
+      "broken": 4,
+      "segs": 254,
+      "psnr": 22.428885565493708,
+      "ssim": 0.9070721910996867
+    }
+  },
+  {
+    "scene": "009",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3571,
+      "psnr": 19.64488278016401,
+      "ssim": 0.7965562111987521
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3579,
+      "psnr": 19.738720487636463,
+      "ssim": 0.8028107207603473
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3984,
+      "psnr": 23.787559336161223,
+      "ssim": 0.739076131135736
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4339,
+      "broken": 3,
+      "segs": 254,
+      "psnr": 21.311300898734284,
+      "ssim": 0.8949173514237847
+    }
+  },
+  {
+    "scene": "009",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3962,
+      "psnr": 20.78365088564855,
+      "ssim": 0.8268751794358805
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3992,
+      "psnr": 20.884922272476786,
+      "ssim": 0.8346172708439117
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 3,
+      "new": 1,
+      "line_ref": 6069,
+      "line_kept": 4335,
+      "psnr": 24.533753862298262,
+      "ssim": 0.7841665438780722
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4647,
+      "broken": 2,
+      "segs": 254,
+      "psnr": 23.24350204161048,
+      "ssim": 0.921329660029823
+    }
+  },
+  {
+    "scene": "009",
+    "case": "007",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3277,
+      "psnr": 20.745110478974453,
+      "ssim": 0.7700259313636065
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3328,
+      "psnr": 20.904897551564282,
+      "ssim": 0.7761585379722226
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3740,
+      "psnr": 25.051316708958915,
+      "ssim": 0.7101369713797654
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4364,
+      "broken": 3,
+      "segs": 254,
+      "psnr": 23.5391990122617,
+      "ssim": 0.9065067074137252
+    }
+  },
+  {
+    "scene": "009",
+    "case": "008",
+    "dirty_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3892,
+      "psnr": 22.86223416867509,
+      "ssim": 0.8115707947487949
+    },
+    "clean_fusion": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 3890,
+      "psnr": 23.15391199482417,
+      "ssim": 0.8181155795075047
+    },
+    "oracle": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4399,
+      "psnr": 26.739688444623265,
+      "ssim": 0.8157526383946444
+    },
+    "idt": {
+      "ref": 3,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 6069,
+      "line_kept": 4627,
+      "broken": 2,
+      "segs": 254,
+      "psnr": 26.79430129920923,
+      "ssim": 0.9236774354254229
+    }
+  },
+  {
+    "scene": "010",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4567,
+      "psnr": 24.29222293967532,
+      "ssim": 0.9034656021849737
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4491,
+      "psnr": 25.262423052444024,
+      "ssim": 0.9118248194662073
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4779,
+      "psnr": 28.17011396805384,
+      "ssim": 0.8439744199852361
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4981,
+      "broken": 1,
+      "segs": 197,
+      "psnr": 23.4323554622998,
+      "ssim": 0.9256330328126945
+    }
+  },
+  {
+    "scene": "010",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4070,
+      "psnr": 21.956918939428594,
+      "ssim": 0.8486226784974495
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4051,
+      "psnr": 23.423013046964076,
+      "ssim": 0.8620227087334268
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4716,
+      "psnr": 27.83950643903414,
+      "ssim": 0.9093384328782247
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4461,
+      "broken": 2,
+      "segs": 197,
+      "psnr": 24.73048571284311,
+      "ssim": 0.916499399246566
+    }
+  },
+  {
+    "scene": "010",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 2,
+      "line_ref": 5651,
+      "line_kept": 3890,
+      "psnr": 19.796635996609783,
+      "ssim": 0.7878727025532517
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 5651,
+      "line_kept": 3845,
+      "psnr": 21.225268733915314,
+      "ssim": 0.8017808430474471
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 1,
+      "line_ref": 5651,
+      "line_kept": 4404,
+      "psnr": 25.279781466490533,
+      "ssim": 0.8436507748051358
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4398,
+      "broken": 0,
+      "segs": 197,
+      "psnr": 21.156210972163944,
+      "ssim": 0.8700963180691469
+    }
+  },
+  {
+    "scene": "010",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 2,
+      "line_ref": 5651,
+      "line_kept": 3736,
+      "psnr": 17.51020267962519,
+      "ssim": 0.7466302090075969
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 2,
+      "line_ref": 5651,
+      "line_kept": 3689,
+      "psnr": 18.77093313502033,
+      "ssim": 0.762155395917702
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4428,
+      "psnr": 22.19887336395452,
+      "ssim": 0.8108240043472144
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4187,
+      "broken": 3,
+      "segs": 197,
+      "psnr": 18.147921134691433,
+      "ssim": 0.8126620558164233
+    }
+  },
+  {
+    "scene": "010",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 2,
+      "line_ref": 5651,
+      "line_kept": 3767,
+      "psnr": 17.31502757775724,
+      "ssim": 0.7526715540313068
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 2,
+      "line_ref": 5651,
+      "line_kept": 3836,
+      "psnr": 18.74432426930866,
+      "ssim": 0.7691160650178803
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 1,
+      "line_ref": 5651,
+      "line_kept": 4435,
+      "psnr": 21.856288239046844,
+      "ssim": 0.8168033531233176
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4213,
+      "broken": 3,
+      "segs": 197,
+      "psnr": 18.088473826159117,
+      "ssim": 0.816648279955986
+    }
+  },
+  {
+    "scene": "010",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3712,
+      "psnr": 20.656669151467163,
+      "ssim": 0.7978118117865727
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3648,
+      "psnr": 21.30050637502871,
+      "ssim": 0.8053639371824584
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3963,
+      "psnr": 24.839424475470846,
+      "ssim": 0.8385999617897603
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 1,
+      "line_ref": 5651,
+      "line_kept": 4533,
+      "broken": 0,
+      "segs": 197,
+      "psnr": 23.51365556524351,
+      "ssim": 0.8917103857707664
+    }
+  },
+  {
+    "scene": "010",
+    "case": "007",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3545,
+      "psnr": 22.186076348090438,
+      "ssim": 0.7960146100135967
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3545,
+      "psnr": 22.476306496976225,
+      "ssim": 0.8025762481345888
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4076,
+      "psnr": 25.428319859268605,
+      "ssim": 0.8399090215799586
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4432,
+      "broken": 2,
+      "segs": 197,
+      "psnr": 24.808241631056255,
+      "ssim": 0.8835529312562231
+    }
+  },
+  {
+    "scene": "010",
+    "case": "008",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 2801,
+      "psnr": 20.50497316653761,
+      "ssim": 0.7422915210128934
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 2784,
+      "psnr": 20.93306304331078,
+      "ssim": 0.7515501122008682
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3637,
+      "psnr": 23.75875920503654,
+      "ssim": 0.798574276994534
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3966,
+      "broken": 0,
+      "segs": 197,
+      "psnr": 23.838647850979655,
+      "ssim": 0.8594730359432436
+    }
+  },
+  {
+    "scene": "010",
+    "case": "009",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3048,
+      "psnr": 20.735707132980927,
+      "ssim": 0.7577554155057679
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3034,
+      "psnr": 21.081426013583915,
+      "ssim": 0.7660401496768994
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3745,
+      "psnr": 23.838121763965347,
+      "ssim": 0.8079652753983978
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4120,
+      "broken": 2,
+      "segs": 197,
+      "psnr": 23.757451880081817,
+      "ssim": 0.8707553219162135
+    }
+  },
+  {
+    "scene": "010",
+    "case": "010",
+    "dirty_fusion": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3198,
+      "psnr": 21.142664384414193,
+      "ssim": 0.7694433888533423
+    },
+    "clean_fusion": {
+      "ref": 2,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3225,
+      "psnr": 21.45289293893258,
+      "ssim": 0.7774535105889847
+    },
+    "oracle": {
+      "ref": 2,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 3843,
+      "psnr": 24.289610273730556,
+      "ssim": 0.8191671510209091
+    },
+    "idt": {
+      "ref": 2,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 5651,
+      "line_kept": 4180,
+      "broken": 1,
+      "segs": 197,
+      "psnr": 24.594915080088867,
+      "ssim": 0.8822573167290467
+    }
+  },
+  {
+    "scene": "011",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9344,
+      "psnr": 27.122612970653144,
+      "ssim": 0.915756778586668
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9395,
+      "psnr": 29.374544741920715,
+      "ssim": 0.9293300531358527
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9761,
+      "psnr": 34.31267358782159,
+      "ssim": 0.958018251427396
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9599,
+      "broken": 2,
+      "segs": 410,
+      "psnr": 25.493467168249122,
+      "ssim": 0.9337690423804731
+    }
+  },
+  {
+    "scene": "011",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 8276,
+      "psnr": 25.081840727006632,
+      "ssim": 0.8545106716001161
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 8384,
+      "psnr": 26.739845579675773,
+      "ssim": 0.8744750045339831
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9397,
+      "psnr": 31.045232572344837,
+      "ssim": 0.9247405128967426
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9635,
+      "broken": 3,
+      "segs": 410,
+      "psnr": 25.519902400591782,
+      "ssim": 0.9193594821229686
+    }
+  },
+  {
+    "scene": "011",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 7932,
+      "psnr": 22.137383764365175,
+      "ssim": 0.7987312244037281
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 7958,
+      "psnr": 24.012111730753855,
+      "ssim": 0.8216306382344087
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9032,
+      "psnr": 28.46370746387615,
+      "ssim": 0.8912155496804478
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 9099,
+      "broken": 3,
+      "segs": 410,
+      "psnr": 23.128660119111174,
+      "ssim": 0.884088535359871
+    }
+  },
+  {
+    "scene": "011",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 6850,
+      "psnr": 19.23728082138675,
+      "ssim": 0.681659633073476
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 6896,
+      "psnr": 19.502817208831974,
+      "ssim": 0.6874712405776436
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 10540,
+      "line_kept": 8277,
+      "psnr": 23.59543712526907,
+      "ssim": 0.7401106836878635
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 8205,
+      "broken": 6,
+      "segs": 410,
+      "psnr": 20.030044978319058,
+      "ssim": 0.8002177482046613
+    }
+  },
+  {
+    "scene": "011",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 6866,
+      "psnr": 18.88643291199053,
+      "ssim": 0.6152917741321742
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 6863,
+      "psnr": 19.195877397840995,
+      "ssim": 0.6221658327102558
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 7963,
+      "psnr": 22.59891605505895,
+      "ssim": 0.6869960707047305
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 7950,
+      "broken": 2,
+      "segs": 410,
+      "psnr": 18.269861340612323,
+      "ssim": 0.6940835838937247
+    }
+  },
+  {
+    "scene": "011",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 6769,
+      "psnr": 18.296820308787474,
+      "ssim": 0.5636357194514817
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 6765,
+      "psnr": 18.555560421131013,
+      "ssim": 0.5700641206865888
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 7780,
+      "psnr": 22.264911833692924,
+      "ssim": 0.6772141349311367
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 10540,
+      "line_kept": 7857,
+      "broken": 7,
+      "segs": 410,
+      "psnr": 15.672603497212132,
+      "ssim": 0.5902244307459524
+    }
+  },
+  {
+    "scene": "012",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7226,
+      "psnr": 23.24133074902145,
+      "ssim": 0.8711268210078913
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7227,
+      "psnr": 24.61101926546359,
+      "ssim": 0.8867078786816741
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7631,
+      "psnr": 29.21754363384679,
+      "ssim": 0.9325829055992788
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 8005,
+      "broken": 0,
+      "segs": 378,
+      "psnr": 27.849618520886956,
+      "ssim": 0.9497718419056796
+    }
+  },
+  {
+    "scene": "012",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7122,
+      "psnr": 23.192831344935215,
+      "ssim": 0.8707952491295106
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7091,
+      "psnr": 24.218113337414824,
+      "ssim": 0.8815972685237031
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7483,
+      "psnr": 28.05526888699205,
+      "ssim": 0.9274328269175699
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7979,
+      "broken": 4,
+      "segs": 378,
+      "psnr": 26.8583754375191,
+      "ssim": 0.94349548712792
+    }
+  },
+  {
+    "scene": "012",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 6919,
+      "psnr": 23.836615552476385,
+      "ssim": 0.8623396922166908
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 6887,
+      "psnr": 24.429901186521008,
+      "ssim": 0.8742675135347691
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7270,
+      "psnr": 27.97489403877547,
+      "ssim": 0.92029001437328
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7748,
+      "broken": 4,
+      "segs": 378,
+      "psnr": 26.965985999524857,
+      "ssim": 0.9404501340982786
+    }
+  },
+  {
+    "scene": "012",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 4625,
+      "psnr": 20.444381733333596,
+      "ssim": 0.7350406378254055
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 4634,
+      "psnr": 20.672353553826564,
+      "ssim": 0.7444505455670465
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5333,
+      "psnr": 22.88305344068373,
+      "ssim": 0.7967332383481874
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 6975,
+      "broken": 2,
+      "segs": 378,
+      "psnr": 24.73413198535698,
+      "ssim": 0.8900510463265958
+    }
+  },
+  {
+    "scene": "012",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 4588,
+      "psnr": 19.716276105862093,
+      "ssim": 0.7155796682515387
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 4646,
+      "psnr": 19.910451386240283,
+      "ssim": 0.7226616502722927
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5255,
+      "psnr": 22.491552983285796,
+      "ssim": 0.7880518975558208
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 6947,
+      "broken": 3,
+      "segs": 378,
+      "psnr": 24.12965765905306,
+      "ssim": 0.8790367981081553
+    }
+  },
+  {
+    "scene": "012",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5101,
+      "psnr": 19.69770778988358,
+      "ssim": 0.7440032059736726
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5122,
+      "psnr": 19.857970309772362,
+      "ssim": 0.7516231076022636
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5461,
+      "psnr": 22.513960920881473,
+      "ssim": 0.7974247704893965
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7377,
+      "broken": 7,
+      "segs": 378,
+      "psnr": 22.485205427828014,
+      "ssim": 0.8846087805837701
+    }
+  },
+  {
+    "scene": "012",
+    "case": "007",
+    "dirty_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5314,
+      "psnr": 19.76145414582397,
+      "ssim": 0.7360051922725402
+    },
+    "clean_fusion": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5249,
+      "psnr": 19.96698814514675,
+      "ssim": 0.7436787713536941
+    },
+    "oracle": {
+      "ref": 1,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 5475,
+      "psnr": 22.033796319583963,
+      "ssim": 0.7844836763056343
+    },
+    "idt": {
+      "ref": 1,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 8881,
+      "line_kept": 7276,
+      "broken": 3,
+      "segs": 378,
+      "psnr": 23.243686107339208,
+      "ssim": 0.885369182026815
+    }
+  },
+  {
+    "scene": "013",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 11902,
+      "psnr": 28.288580665076797,
+      "ssim": 0.901875910130436
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 11920,
+      "psnr": 30.102072531757894,
+      "ssim": 0.9179394768458957
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 5,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12792,
+      "psnr": 35.24021776452595,
+      "ssim": 0.9634650085804646
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 5,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12654,
+      "broken": 1,
+      "segs": 357,
+      "psnr": 31.442937497620207,
+      "ssim": 0.9546120017104957
+    }
+  },
+  {
+    "scene": "013",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 11138,
+      "psnr": 26.980393846051427,
+      "ssim": 0.8816172007243571
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 11208,
+      "psnr": 28.29994651722934,
+      "ssim": 0.8978499885735934
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 4,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12586,
+      "psnr": 34.52204789094773,
+      "ssim": 0.957845890476711
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 5,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12612,
+      "broken": 4,
+      "segs": 357,
+      "psnr": 31.47197723761723,
+      "ssim": 0.9513464603377351
+    }
+  },
+  {
+    "scene": "013",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10881,
+      "psnr": 25.54643018346717,
+      "ssim": 0.865799960547433
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10867,
+      "psnr": 27.26655099788198,
+      "ssim": 0.8864798727518439
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 4,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12446,
+      "psnr": 32.72023693561039,
+      "ssim": 0.951169542789576
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12525,
+      "broken": 8,
+      "segs": 357,
+      "psnr": 29.189612722029686,
+      "ssim": 0.9417174541253347
+    }
+  },
+  {
+    "scene": "013",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10441,
+      "psnr": 24.512617897343375,
+      "ssim": 0.857360762230345
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10350,
+      "psnr": 25.611678993032907,
+      "ssim": 0.8648912462317072
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 4,
+      "new": 1,
+      "line_ref": 13490,
+      "line_kept": 11552,
+      "psnr": 30.502417541481208,
+      "ssim": 0.9200402506175954
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 11796,
+      "broken": 6,
+      "segs": 357,
+      "psnr": 28.502474996682942,
+      "ssim": 0.9213840322021434
+    }
+  },
+  {
+    "scene": "013",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10991,
+      "psnr": 27.26372812885108,
+      "ssim": 0.8898059403122773
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10949,
+      "psnr": 27.9828585293019,
+      "ssim": 0.8950978643671256
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12028,
+      "psnr": 32.60177439823544,
+      "ssim": 0.9426221873245535
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 3,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 12180,
+      "broken": 2,
+      "segs": 357,
+      "psnr": 30.401544826264725,
+      "ssim": 0.9421752928807877
+    }
+  },
+  {
+    "scene": "013",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 9440,
+      "psnr": 21.053992702731108,
+      "ssim": 0.802960844253784
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 9463,
+      "psnr": 21.575743332487445,
+      "ssim": 0.8138413098277959
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10454,
+      "psnr": 23.7694797376814,
+      "ssim": 0.8637879520546908
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 4,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 11304,
+      "broken": 5,
+      "segs": 357,
+      "psnr": 23.741253879089115,
+      "ssim": 0.9021559279390899
+    }
+  },
+  {
+    "scene": "013",
+    "case": "007",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 9819,
+      "psnr": 21.322675846164643,
+      "ssim": 0.8101406393714844
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 9716,
+      "psnr": 21.84008124642242,
+      "ssim": 0.8214744543166892
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 10685,
+      "psnr": 24.065558744912178,
+      "ssim": 0.8683171064986421
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 4,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 11484,
+      "broken": 4,
+      "segs": 357,
+      "psnr": 24.001088310869832,
+      "ssim": 0.9088098444510884
+    }
+  },
+  {
+    "scene": "013",
+    "case": "008",
+    "dirty_fusion": {
+      "ref": 5,
+      "kept": 1,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 8524,
+      "psnr": 20.41687107698641,
+      "ssim": 0.7694073912760018
+    },
+    "clean_fusion": {
+      "ref": 5,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 8468,
+      "psnr": 20.93725913749793,
+      "ssim": 0.7831191483944676
+    },
+    "oracle": {
+      "ref": 5,
+      "kept": 2,
+      "new": 0,
+      "line_ref": 13490,
+      "line_kept": 9911,
+      "psnr": 23.324396806078745,
+      "ssim": 0.8392037048027693
+    },
+    "idt": {
+      "ref": 5,
+      "kept": 4,
+      "new": 1,
+      "line_ref": 13490,
+      "line_kept": 10974,
+      "broken": 4,
+      "segs": 357,
+      "psnr": 23.01419096198235,
+      "ssim": 0.8767538136514421
+    }
+  },
+  {
+    "scene": "014",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7761,
+      "psnr": 26.243993605861245,
+      "ssim": 0.9085060352283183
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7744,
+      "psnr": 27.315614575857253,
+      "ssim": 0.918434344061042
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 8756,
+      "psnr": 33.183084953643444,
+      "ssim": 0.9626012881164214
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 8717,
+      "broken": 3,
+      "segs": 344,
+      "psnr": 28.48270024583279,
+      "ssim": 0.9476111565610881
+    }
+  },
+  {
+    "scene": "014",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7614,
+      "psnr": 25.31634431297498,
+      "ssim": 0.8938977548740934
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7628,
+      "psnr": 26.259885204414772,
+      "ssim": 0.9055959142581209
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 8479,
+      "psnr": 31.483414536038804,
+      "ssim": 0.952648846223523
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 8484,
+      "broken": 1,
+      "segs": 344,
+      "psnr": 27.578670676686823,
+      "ssim": 0.9401068102498706
+    }
+  },
+  {
+    "scene": "014",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7530,
+      "psnr": 25.003814523166543,
+      "ssim": 0.8863965093066308
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7521,
+      "psnr": 25.886467508626218,
+      "ssim": 0.8967126010231776
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 8568,
+      "psnr": 32.18948324198393,
+      "ssim": 0.95193721074507
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 8403,
+      "broken": 1,
+      "segs": 344,
+      "psnr": 27.930873831762767,
+      "ssim": 0.9343095331227395
+    }
+  },
+  {
+    "scene": "014",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 6612,
+      "psnr": 23.10778825245094,
+      "ssim": 0.8509418967933949
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 6556,
+      "psnr": 23.475072605014947,
+      "ssim": 0.8577251564574374
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7837,
+      "psnr": 28.99133985443261,
+      "ssim": 0.923031754463655
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 7855,
+      "broken": 1,
+      "segs": 344,
+      "psnr": 26.139976559763973,
+      "ssim": 0.9058426081377442
+    }
+  },
+  {
+    "scene": "014",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 5726,
+      "psnr": 21.534174873224686,
+      "ssim": 0.8025889385325813
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 5668,
+      "psnr": 22.14281949528093,
+      "ssim": 0.8145393648891717
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 7080,
+      "psnr": 26.76937958217597,
+      "ssim": 0.8879668531540359
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 7349,
+      "broken": 3,
+      "segs": 344,
+      "psnr": 24.113073856664123,
+      "ssim": 0.8733439961823612
+    }
+  },
+  {
+    "scene": "014",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 9491,
+      "line_kept": 5585,
+      "psnr": 21.802563183700666,
+      "ssim": 0.7954451541443431
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 5584,
+      "psnr": 22.26490190613342,
+      "ssim": 0.8101896361398511
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 6940,
+      "psnr": 26.637997427711618,
+      "ssim": 0.8815740654238874
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 1,
+      "line_ref": 9491,
+      "line_kept": 7253,
+      "broken": 2,
+      "segs": 344,
+      "psnr": 23.810544968743685,
+      "ssim": 0.8583742538203156
+    }
+  },
+  {
+    "scene": "015",
+    "case": "001",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12587,
+      "psnr": 27.1802557453092,
+      "ssim": 0.943458714509393
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12620,
+      "psnr": 27.423812658853684,
+      "ssim": 0.9459743148250965
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 13365,
+      "psnr": 31.042704257810215,
+      "ssim": 0.967294379581791
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 13394,
+      "broken": 3,
+      "segs": 559,
+      "psnr": 31.052381471009546,
+      "ssim": 0.9770196345557307
+    }
+  },
+  {
+    "scene": "015",
+    "case": "002",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12029,
+      "psnr": 25.02864326428178,
+      "ssim": 0.9081065066678203
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12036,
+      "psnr": 25.4468452586018,
+      "ssim": 0.9135194117969664
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 13307,
+      "psnr": 30.50352058172504,
+      "ssim": 0.957392258197608
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 13113,
+      "broken": 3,
+      "segs": 559,
+      "psnr": 31.55123233288048,
+      "ssim": 0.9652656735966618
+    }
+  },
+  {
+    "scene": "015",
+    "case": "003",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11425,
+      "psnr": 24.73140357520693,
+      "ssim": 0.8785941031456208
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11452,
+      "psnr": 25.470665102714865,
+      "ssim": 0.8870371109035347
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 13054,
+      "psnr": 29.42041039519037,
+      "ssim": 0.9392021774433836
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12855,
+      "broken": 1,
+      "segs": 559,
+      "psnr": 30.386331315026634,
+      "ssim": 0.9564136416544269
+    }
+  },
+  {
+    "scene": "015",
+    "case": "004",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11381,
+      "psnr": 24.69586618547939,
+      "ssim": 0.8794033641587562
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11356,
+      "psnr": 25.40152968897416,
+      "ssim": 0.8874110151674066
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12957,
+      "psnr": 29.220294481240728,
+      "ssim": 0.9387656799204992
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12774,
+      "broken": 1,
+      "segs": 559,
+      "psnr": 30.66401291703883,
+      "ssim": 0.9566480954493816
+    }
+  },
+  {
+    "scene": "015",
+    "case": "005",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11664,
+      "psnr": 25.449552534902494,
+      "ssim": 0.890260846318073
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11683,
+      "psnr": 26.01093167719678,
+      "ssim": 0.8969427482117578
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12892,
+      "psnr": 29.45192582848202,
+      "ssim": 0.9423653687163741
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12836,
+      "broken": 0,
+      "segs": 559,
+      "psnr": 30.86184333894812,
+      "ssim": 0.9600331704918548
+    }
+  },
+  {
+    "scene": "015",
+    "case": "006",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 9962,
+      "psnr": 23.313507663008842,
+      "ssim": 0.8201654410318114
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 9874,
+      "psnr": 23.506288745781397,
+      "ssim": 0.8248262999560553
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12023,
+      "psnr": 27.305657242421333,
+      "ssim": 0.900050392907653
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12336,
+      "broken": 0,
+      "segs": 559,
+      "psnr": 28.41690454974652,
+      "ssim": 0.9250837163235244
+    }
+  },
+  {
+    "scene": "015",
+    "case": "007",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 9938,
+      "psnr": 20.5201131784234,
+      "ssim": 0.7984945983773474
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 9904,
+      "psnr": 20.626692104989168,
+      "ssim": 0.8025753798551046
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11158,
+      "psnr": 22.381629211173674,
+      "ssim": 0.8274371954805579
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12311,
+      "broken": 5,
+      "segs": 559,
+      "psnr": 21.657353164493614,
+      "ssim": 0.9149358076661105
+    }
+  },
+  {
+    "scene": "015",
+    "case": "008",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 10181,
+      "psnr": 20.571496068852532,
+      "ssim": 0.7986602585912193
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 10195,
+      "psnr": 20.68314747565271,
+      "ssim": 0.8030630394884787
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 11194,
+      "psnr": 22.537159891391966,
+      "ssim": 0.8306039905304867
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12386,
+      "broken": 3,
+      "segs": 559,
+      "psnr": 21.71586217996769,
+      "ssim": 0.9155951211774975
+    }
+  },
+  {
+    "scene": "015",
+    "case": "009",
+    "dirty_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 9426,
+      "psnr": 20.48059174574512,
+      "ssim": 0.7805079850845261
+    },
+    "clean_fusion": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 9374,
+      "psnr": 20.587843453206748,
+      "ssim": 0.7839248799678648
+    },
+    "oracle": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 10808,
+      "psnr": 22.496016807748305,
+      "ssim": 0.8225278298386235
+    },
+    "idt": {
+      "ref": 0,
+      "kept": 0,
+      "new": 0,
+      "line_ref": 14322,
+      "line_kept": 12204,
+      "broken": 3,
+      "segs": 559,
+      "psnr": 22.54942659770325,
+      "ssim": 0.9002833375618668
+    }
+  }
+]

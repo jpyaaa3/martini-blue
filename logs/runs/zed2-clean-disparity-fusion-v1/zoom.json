@@ -1,0 +1,15 @@
+{
+  "scene": "013",
+  "case": "003",
+  "x": 8,
+  "y": 240,
+  "width": 144,
+  "height": 96,
+  "psnr": {
+    "Wet left": 24.84273533338273,
+    "Wet disparity + fusion": 25.28753597795466,
+    "Clean disparity + fusion": 30.02574327946743,
+    "Clean disparity + oracle": 32.57039738858846,
+    "IDT": 37.014218752127384
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "counts": {
+    "c01_05pct_small_many_sharp/whole/input": [
+      121,
+      0,
+      281
+    ],
+    "all/whole/input": [
+      1484,
+      1,
+      1731
+    ],
+    "c01_05pct_small_many_sharp/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "all/whole/gan": [
+      3216,
+      0,
+      0
+    ],
+    "c01_05pct_small_many_sharp/wet/input": [
+      402,
+      0,
+      0
+    ],
+    "all/wet/input": [
+      3188,
+      0,
+      28
+    ],
+    "c01_05pct_small_many_sharp/wet/gan": [
+      402,
+      0,
+      0
+    ],
+    "all/wet/gan": [
+      3199,
+      0,
+      17
+    ],
+    "c02_05pct_small_many_soft/whole/input": [
+      0,
+      0,
+      402
+    ],
+    "c02_05pct_small_many_soft/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "c02_05pct_small_many_soft/wet/input": [
+      387,
+      0,
+      15
+    ],
+    "c02_05pct_small_many_soft/wet/gan": [
+      402,
+      0,
+      0
+    ],
+    "c03_05pct_large_few_sharp/whole/input": [
+      256,
+      0,
+      146
+    ],
+    "c03_05pct_large_few_sharp/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "c03_05pct_large_few_sharp/wet/input": [
+      402,
+      0,
+      0
+    ],
+    "c03_05pct_large_few_sharp/wet/gan": [
+      402,
+      0,
+      0
+    ],
+    "c04_05pct_large_few_soft/whole/input": [
+      90,
+      1,
+      311
+    ],
+    "c04_05pct_large_few_soft/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "c04_05pct_large_few_soft/wet/input": [
+      402,
+      0,
+      0
+    ],
+    "c04_05pct_large_few_soft/wet/gan": [
+      392,
+      0,
+      10
+    ],
+    "c05_15pct_small_many_sharp/whole/input": [
+      337,
+      0,
+      65
+    ],
+    "c05_15pct_small_many_sharp/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "c05_15pct_small_many_sharp/wet/input": [
+      402,
+      0,
+      0
+    ],
+    "c05_15pct_small_many_sharp/wet/gan": [
+      402,
+      0,
+      0
+    ],
+    "c06_15pct_small_many_soft/whole/input": [
+      6,
+      0,
+      396
+    ],
+    "c06_15pct_small_many_soft/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "c06_15pct_small_many_soft/wet/input": [
+      389,
+      0,
+      13
+    ],
+    "c06_15pct_small_many_soft/wet/gan": [
+      402,
+      0,
+      0
+    ],
+    "c07_15pct_large_few_sharp/whole/input": [
+      394,
+      0,
+      8
+    ],
+    "c07_15pct_large_few_sharp/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "c07_15pct_large_few_sharp/wet/input": [
+      402,
+      0,
+      0
+    ],
+    "c07_15pct_large_few_sharp/wet/gan": [
+      402,
+      0,
+      0
+    ],
+    "c08_15pct_large_few_soft/whole/input": [
+      280,
+      0,
+      122
+    ],
+    "c08_15pct_large_few_soft/whole/gan": [
+      402,
+      0,
+      0
+    ],
+    "c08_15pct_large_few_soft/wet/input": [
+      402,
+      0,
+      0
+    ],
+    "c08_15pct_large_few_soft/wet/gan": [
+      395,
+      0,
+      7
+    ]
+  },
+  "whole_MAE": {
+    "input": 1.6347039645906052,
+    "gan": 8.211707576289609,
+    "half": 5.712477355239274,
+    "yam": 2.673368702103921,
+    "fusion": 1.617617739607888
+  },
+  "identical_pilot_scores": {
+    "input": 48,
+    "half": 48,
+    "yam": 48,
+    "fusion": 48
+  }
+}

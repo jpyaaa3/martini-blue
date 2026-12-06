@@ -507,3 +507,86 @@ WSL 쪽 저자 SPS는 별도 CPU 작업이다. 한 쌍을 시작하려면 호스
 먼저 [최종 성적표](SUNNY_FINAL_EVALUATION.md)를 보면 된다. 좌우 독립 합성 물방울 6장면 × 8조건에서 컨텍스트 퓨전은 GAN을 48/48번 이겼고, 무보정은 22/48번 이겼다. [48건 원자료](../logs/runs/sunny-final-six-v1/matrix.json)와 [검산 기록](../logs/runs/sunny-final-six-v1/record.json)에 각 장면의 오차와 실행 환경을 남겼다.
 
 그다음 [야마시타까지 포함한 네 방법의 같은 장면](../logs/runs/sunny-final-six-v1/yam-four-c07.jpg)과 [오염 위치를 알려줘도 진 C06의 눈 선택 진단](../logs/runs/sunny-c06-eye-audit/diagnosis.json)을 보면 된다. 왼쪽 마스크 밖을 무보정으로 보존하면 야마시타 38승, 퓨전 48승, GAN 3승이었다. 가장 크게 진 한 장면에서는 오른쪽의 물방울만 지워도 잘못 가져온 색 대부분이 남았다. 나머지 9패의 원인별 분포는 아직 조사하지 않았다.
+
+### 2026-12-06 | Sunny 평가 402쌍 본실험 | sunny-main402-v1
+
+- 원격 실행을 등록했다. 평가 매니페스트의 test 402쌍 전체 × 파일럿과 동일한 8개 물방울 조건, replicate=0. 파일럿 6쌍도 포함해 다시 계산한다.
+- 비교 방법은 무보정, 기본 DeRaindrop, 50:50, 야마시타 양안 선택, 컨텍스트 퓨전. 세 스테레오 방법은 오른쪽 +1.5 px와 동일한 SPS 정렬을 공유한다. 정답 마스크는 영역 채점에 사용한다.
+- 화면 전체와 왼쪽 물방울 내부에서 원본 대비 RGB 절대오차 합을 비교한다. 퓨전의 오차가 작으면 승, 정수 합이 같으면 무승부. 각 비교 분모 3,216건. 결과 생성 전에는 파일럿 승률을 대입하지 않는다.
+- 원격 경로 ~/elesim-image-test/logs/runs/sunny-main402-v1. cpu/ 및 gpu/에 조건별 점수를 원자적으로 기록하고, 전체 검산 후 results.json을 만든다. 실행기 tools/sunny402.py 및 tools/sunny402-run.sh는 원격 프로젝트 루트에 배치한다.
+
+**완료 및 독립 검산**. 402개 test 장면 × 8조건의 고유 키 전부 확인. 3,216건 × 5방법 = 16,080개 점수. 원격 집계와 로컬 재집계의 36개 승무패 집계가 모두 일치했다.
+
+| 조건 | 전체 vs GAN | 전체 vs 무보정 | 물방울 안 vs GAN | 물방울 안 vs 무보정 |
+|---|---:|---:|---:|---:|
+| all | 3216/0/0 | 1484/1/1731 | 3199/0/17 | 3188/0/28 |
+| c01_05pct_small_many_sharp | 402/0/0 | 121/0/281 | 402/0/0 | 402/0/0 |
+| c02_05pct_small_many_soft | 402/0/0 | 0/0/402 | 402/0/0 | 387/0/15 |
+| c03_05pct_large_few_sharp | 402/0/0 | 256/0/146 | 402/0/0 | 402/0/0 |
+| c04_05pct_large_few_soft | 402/0/0 | 90/1/311 | 392/0/10 | 402/0/0 |
+| c05_15pct_small_many_sharp | 402/0/0 | 337/0/65 | 402/0/0 | 402/0/0 |
+| c06_15pct_small_many_soft | 402/0/0 | 6/0/396 | 402/0/0 | 389/0/13 |
+| c07_15pct_large_few_sharp | 402/0/0 | 394/0/8 | 402/0/0 | 402/0/0 |
+| c08_15pct_large_few_soft | 402/0/0 | 280/0/122 | 395/0/7 | 402/0/0 |
+
+각 칸은 퓨전의 승/무/패. 평균 전체 RGB MAE (0~255)는 퓨전 1.61762, 무보정 1.63470, 야마시타 2.67337, 반반 5.71248, GAN 8.21171. 파일럿 48건과 무보정 및 세 스테레오 방법의 영역별 오차 합이 모두 일치했다. GAN은 원격 CUDA에서 새로 계산했으며 파일럿과 정수 합이 달랐다.
+
+사례별 점수와 영역 픽셀 수는 [results.json](../logs/runs/sunny-main402-v1/results.json), 독립 검산은 [verification.json](../logs/runs/sunny-main402-v1/verification.json), 실행 파일·설정·가중치 지문은 [provenance.sha256](../logs/runs/sunny-main402-v1/provenance.sha256)에 기록했다.
+
+### Sunny 전수 후속 평가 · sunny-five402-v1 · 실행 중
+
+목적은 같은 test 402쌍 × 8조건에서 야마시타, 컨텍스트 퓨전, DeRaindrop, 물방울 전용 IDT, Raindrop Clarity 주간 DiT를 비교하는 것이다. 무보정은 별도의 기준행이다. 앞서 반반이 포함된 별도 실행은 대진 변경 시 중단했다. 이 실행의 결과에는 합산하지 않는다.
+
+- 평가 키 3,216개. 방법별 같은 1756×800 왼쪽 입력. 좌우 독립 합성, replicate 0. 정답 마스크는 채점에만 사용. 방법별 YOLOX 기준 박스 유지·신규 및 회복·추가 누락, LSD 기준선 보존·내부 단절·경계 가짜 선, 저자 루틴의 전체 Y-PSNR·SSIM을 기록한다. 무보정 포함 최종 19,296개 출력 평가가 필요하다.
+- IDT 저자 커밋 d72510c53af6d45eac5c22092e7a4dde9c64877f, net_raindrop.pth. 128px 타일, 20px 중첩, 저자 중심가중 합성. 타일을 8개씩 추론한다. RaindropClarity 저자 커밋 135e8dccc042193a30da95a4a11647736d2d8898, 주간 RainDrop_DiT_ddpm.pth.tar, EMA, 64px 타일·16px 간격·25스텝·시드 61. 한 장씩 동일 난수 시드로 재시작한다.
+- 원격 폴더 ~/elesim-image-test/logs/runs/sunny-five402-v1. GPU 2 제외, GPU 0 및 1만 사용. 새 모델 결과와 기존 방법 결과를 프레임·조건으로 결합한다. 기존 세 복원법과 무보정은 앞선 RGB 오차 원점수와 대조한다. 보고서는 402×8 키와 6개 출력이 모두 있을 때 작성한다. 현재 완료 성적표는 없다.
+
+**2026-12-06 14:00 KST 종료.** 이미지셋 피드백을 반영하기 위해 사용자 요청 시각에 원격 실험 프로세스 24개를 종료했다. 종료 확인 시 잔여 작업 0개. 장면×오염조건 단위로 무보정·야마시타·퓨전·DeRaindrop 공통 채점 505건, IDT 305건, Raindrop Clarity 3건이 저장됐다. 부분 기록은 원격 체크포인트로 보존하고 전체 순위는 산출하지 않았다. [종료 기록](../logs/runs/sunny-five402-v1/stopped.json)
+
+### ZED 2 실제 물방울 4방법 평가 · 공식 원본 대기
+
+원격에서 원 저자 레포 5aeb8e21166a39e23b587092ddf5bc36b5e3050b를 확인했다. README의 공식 SharePoint 데이터 링크가 HTTP 404 FILE NOT FOUND를 반환했다. 후속 SNNSIR 저장소 00c864f54e9d4f49cb99b1f225032957091c5631에 동봉된 영상은 val 8쌍, test 8쌍이다. 공식 분할 전체 val 89쌍(13장면), test 106쌍(16장면)을 확보하지 못했다.
+
+공개 검증 예시 8쌍의 좌우 GT 파일 해시를 기준으로 중복을 제거하니 서로 다른 깨끗한 좌우 정답은 2쌍이었다. 624×336에서 SIFT 0.75 양방향 매칭 후 기본행렬 RANSAC(1px). 장면별 유효 대응 207/220, 199/220. 대응 위치의 왼쪽 y − 오른쪽 y 중앙값 −1.156px, −1.056px. 이 측정은 공개 예시 해상도에 한정한다. 전 검증셋 정렬값 고정과 테스트 추론은 보류했다. GPU 미사용. [예비 정렬 측정값](../logs/runs/zed2-four-v1/sample-align.json)
+
+**대체 원본 배포처 확인.** OpenDataLab의 Stereo_Waterdrop(데이터 ID 4980) 공개 파일 목록에 raw/Stereo_Waterdrop.tar.gz, 602,300,223 bytes, SHA-256 08eec461f00e01ac4017f0bd202100dc54a8ed6ff05e5553e75d1d4be66cfb9a가 등록돼 있다. 서버에서 공식 다운로드 확인 API가 HTTP 401 login required를 반환했다. 원본 아카이브의 수신·내부 분할 검증은 아직 미완료. [배포 페이지](https://openxlab.org.cn/datasets/OpenDataLab/Stereo_Waterdrop) · [공개 파일 목록](https://openxlab.org.cn/datasets/api/v2/datasets/OpenDataLab%2FStereo_Waterdrop/r/main?prefix=%2Fraw%2F)
+
+SNNSIR가 별도로 공유한 waterdrop.zip도 서버에서 열어 확인했다. restored_l 및 restored_r 각각 106장과 성적 CSV만 있고 젖은 입력·깨끗한 정답은 없어 네 방법 비교에는 쓸 수 없다.
+
+**OpenDataLab 원본 확보 및 검증 정렬 고정.** 사용자가 받은 602,300,223바이트 파일을 로컬·서버에서 배포 SHA-256과 대조했다. Dataset.zip의 ZED 2 val 89쌍·13장면, test 106쌍·16장면을 확인했다. MYNT 분할을 제외했다. 배포 해상도 624×336. 검증 장면별 깨끗한 정답 13쌍에 양방향 SIFT 비율검사와 기본행렬 RANSAC를 적용하고, 장면당 같은 가중치로 수직차 중앙값을 취했다. 오른쪽 이동량 −1.1395569px 고정. 장면별 절대 수직 잔차 중앙값의 중앙값 1.140→0.190px, 90백분위의 중앙값 1.492→0.539px. 이 설정을 저장한 뒤 테스트를 개시했다. SPS와 퓨전·야마시타의 나머지 설정은 기존 팀 설정을 사용했다. GPU 0 DeRaindrop, GPU 1 IDT, CPU SPS·YOLOX·LSD·화질 채점. GPU 2 제외.
+
+**공식 테스트 완료.** 16장면의 실제 물방울 106쌍 각각에서 네 방법과 무보정 총 530개 결과를 채점했다. 전체 평균 선 보존율 / Y-PSNR / Y-SSIM은 무보정 72.22% / 22.65 / 0.8160, 야마시타 68.13% / 22.15 / 0.7967, 퓨전 71.86% / 23.68 / 0.8299, DeRaindrop 79.84% / 24.82 / 0.8724, IDT 84.68% / 25.37 / 0.8958. YOLO 기준 박스 118회 관측 중 유지 수는 같은 순서로 63, 52, 62, 69, 92이고 신규 박스는 11, 17, 12, 12, 4다. 실제 정답 객체 주석 대신 깨끗한 왼쪽 검출을 기준으로 삼았다. [16장면 × 5방법 전체 표](../logs/runs/zed2-four-v1/report.md) · [106건별 원점수](../logs/runs/zed2-four-v1/scores.tar.gz) · [고정 설정](../logs/runs/zed2-four-v1/frozen.json).
+
+**624×336 계산시간 실측.** 106쌍 전수, 각 방법 첫 장 워밍업 후 배치 1, CPU 코어 하나에 고정. 두 단안 방법은 같은 RTX A6000 GPU 0에서 순차 실행, GPU 2 제외. 디코딩된 RGB에서 최종 uint8 RGB까지 측정하고 GPU 동기화 포함. SPS 내부 입출력은 포함, 평가용 파일 읽기·저장과 YOLO 등 채점은 제외. 같은 정렬 시간을 두 스테레오 방법 각각에 전액 산입. 중앙값/p95는 DeRaindrop 44.1/45.2ms, IDT 337.3/342.5ms, 야마시타 1227.4/1325.7ms, 퓨전 1359.5/1459.6ms. SPS 중앙값 1201.6ms. 복원 결과 424개는 기존 채점 PNG와 픽셀 단위 일치. [GAN](../logs/runs/zed2-four-v1/cost-gan.json) · [IDT](../logs/runs/zed2-four-v1/cost-idt.json) · [스테레오](../logs/runs/zed2-four-v1/cost-stereo.json).
+
+### ZED 2 공식 테스트 106쌍 · 비학습 CUDA SGM 정렬 교체
+검증에서 고정한 우영상 수직 보정(위로 1.13956 px)과 CPU 컨텍스트 퓨전을 유지했다. A6000 GPU 0에서 Fixstars libSGM e4c669bb9e039b60f04178b080ac7d6077a4d4bd, 128시차, 8방향, subpixel, CPU 한 코어. 워밍업 후 디코딩된 RGB부터 출력 RGB까지 측정했고 저장 및 채점은 제외했다. SPS는 같은 서버·입력의 기존 기록을 사용했다. 정렬 중앙값 1201.6 → 7.3 ms, 전체 중앙값 1359.5 → 159.8 ms, p95 1459.6 → 170.1 ms. CPU 퓨전 중앙값 152.8 ms. Y-PSNR 23.680 → 22.914 dB, Y-SSIM 0.8299 → 0.8183, 각각 105/106건 하락. 촬영별 선 보존율 평균 71.86 → 72.25%, YOLO 유지 62/118 동일, 신규 12 → 16. GPU 정렬 유효 픽셀 비율은 프레임 평균 65.1%. [건별 결과](../logs/runs/zed2-libsgm-v1/paired.json) · [비교 그림](../logs/runs/zed2-libsgm-v1/comparison.jpg) · [실험 코드](../logs/runs/zed2-libsgm-v1/zed_libsgm_bench.py)
+
+### ZED 2 106쌍 · GPU SGM 뒤 컨텍스트 퓨전 CUDA 이식
+A6000 GPU 0, CPU 한 코어, 624×336, 단건 입력. 기존 libSGM·수직 보정·OpenCV remap을 유지하고 색 오프셋 중앙값부터 픽셀별 가중치와 최종 반올림까지 CUDA로 옮겼다. 워밍업 1회 후 디코딩된 호스트 RGB 입력부터 호스트 RGB 출력까지 측정했다. 호스트·GPU 전송은 포함하고 초기화·파일 I/O·채점은 제외했다. 퓨전 중앙값 152.83 → 2.25 ms, 전체 중앙값 159.83 → 9.76 ms, 전체 p95 11.01 ms, 최대 11.41 ms. 기존 CPU 퓨전 PNG와 106/106쌍 모든 RGB 값이 일치했다. 기존 동일 서버·동일 입력 DeRaindrop 기록(중앙값 44.06 ms)보다 106/106건 빨랐다.
+재현은 원격 프로젝트 루트에서 CUDA 12.8 nvcc로 아래와 같이 빌드·실행한다. 기존 zed_gpu_sgm.so와 frozen.json을 사용한다.
+
+```sh
+/usr/local/cuda-12.8/bin/nvcc -O3 -arch=sm_86 --fmad=false -shared -Xcompiler=-fPIC zed_context.cu -o zed_context.so
+CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONPATH=.:tools LD_LIBRARY_PATH=$PWD/upstream/libSGM/build86/src:/usr/local/cuda-12.8/lib64 .venv/bin/python zed_cuda_fusion_bench.py
+```
+
+[촬영별 비교](../logs/runs/zed2-cuda-fusion-v1/records.json) · [CUDA 구현](../logs/runs/zed2-cuda-fusion-v1/zed_context.cu) · [측정 코드](../logs/runs/zed2-cuda-fusion-v1/zed_cuda_fusion_bench.py)
+
+### ZED 2 106쌍 · 야마시타 눈 선택 CUDA 이식과 네 방법 비교
+GPU 0에서 공통 GPU SGM·워프 뒤 후보 영역 추출, 8연결 성분 통계, 눈 선택 및 RGB 복사를 CUDA로 실행했다. 같은 정렬 입력에서 기존 야마시타 CPU 규칙과 선택 지도·최종 RGB가 106/106건 일치했다. 선택 중앙값 0.96 ms, 복원 전체 8.68 ms, p95 10.25 ms. 퓨전보다 중앙값 1.08 ms 빨랐고 PSNR 22.47 vs 22.91 dB, 원래 선 보존율 70.83% vs 72.25%였다. 세 비교 방법은 같은 서버·동일 106건의 기존 기록을 사용했다. [네 방법 비교표 및 재현 명령](../logs/runs/zed2-cuda-yam-v1/report.md) · [건별 채점·시간·동등성](../logs/runs/zed2-cuda-yam-v1/records.json).
+
+### ZED 2 · 동일 A6000에서 네 방법의 지연시간 재측정
+물리 GPU 0 UUID를 고정하고 하나의 프로세스에서 방법마다 10회 워밍업 후 배치 1로 106쌍(16장면, 624×336)을 모두 재실행했다. 촬영마다 첫 방법을 순환하고 순차 실행했다. 두 스테레오 방법은 각각 GPU SGM부터 계산했다. 각 방법은 CPU 입력 RGB부터 GPU 동기화 및 CPU 출력 RGB까지 측정했다. 모델 초기화, 파일 입출력, 결과 검증은 제외했다. 중앙값/p95(ms)는 야마시타 8.35/9.66, 컨텍스트 퓨전 9.35/10.85, DeRaindrop 44.10/44.53, IDT 343.91/349.58. 기존 채점 영상과 424개 출력의 RGB 최대 차이 0. [원시 기록](../logs/runs/zed2-matched-latency-v1/timings.json) · [측정 코드](../logs/runs/zed2-matched-latency-v1/zed_matched_latency.py).
+
+### ZED 2 106쌍 · 정답 휘도 기준 픽셀별 눈 선택 상한
+동일 GPU SGM, 수직 보정, 워프의 두 관측 RGB 중 깨끗한 왼쪽 정답과 Y 제곱오차가 작은 눈을 골랐다. 동점 또는 오른쪽 무효면 왼쪽 유지. 정답 사용은 진단에 한정. 퓨전 / 정답 선택 / IDT의 Y-PSNR 22.91 / 24.64 / 25.37 dB, SSIM 0.8183 / 0.8302 / 0.8958, 기준 검출 유지 62 / 56 / 92 (기준 118), 신규 16 / 23 / 4, 원래 선 보존 72.25 / 76.25 / 84.68%. 정답 선택 PSNR은 106/106건 퓨전보다 높았고 IDT보다 높은 경우 36건. SSIM은 각각 75건, 11건. 오른쪽 유효 범위는 전체 픽셀의 65.11%, 오른쪽 선택은 전체의 24.18%. 최종 잔여 휘도 제곱오차 합의 68.65%는 오른쪽 후보가 없는 영역에서 발생. [106건 기록](../logs/runs/zed2-eye-oracle-v1/records.json) · [013/003 그림](../logs/runs/zed2-eye-oracle-v1/comparison.png) · [실험 코드](../logs/runs/zed2-eye-oracle-v1/zed_eye_oracle.py).
+
+### ZED 2 106쌍 · 깨끗한 좌우 시차로 젖은 오른쪽 워프
+16장면의 깨끗한 좌우에서 동일 libSGM 시차를 구하고 각 오염 촬영의 오른쪽 RGB에만 적용했다. 동일 휘도 정답 눈 선택. 기존 결측 34.89% 중 66.54%가 유효로 전환. 전체 기준 복구 23.22%, 양쪽 조건 모두 무효 11.67%, 새로 무효 2.88%. 새 유효 5,160,013픽셀 중 2,287,649픽셀에서 실제 오른쪽 선택. 유효 범위 65.11→85.44%. 평균 PSNR 24.64→27.46 dB, SSIM 0.8302→0.8712, 기준 박스 56→77/118, 신규 23→8, 선 보존 76.25→80.81%. IDT는 25.37 dB, 0.8958, 92/118, 신규 4, 84.68%. IDT 대비 PSNR 79/106건, SSIM 36/106건 우세. 깨끗한 SGM도 가시성 정답은 아니다. 013/003에서 재유효 픽셀이 가장 많은 144×96 창을 8픽셀 간격 탐색해 동일 위치 확대. [측정값](../logs/runs/zed2-clean-disparity-oracle-v1/records.json) · [확대](../logs/runs/zed2-clean-disparity-oracle-v1/zoom.png) · [코드](../logs/runs/zed2-clean-disparity-oracle-v1/zed_clean_disparity_oracle.py).
+
+### ZED 2 106쌍 · 깨끗한 좌우 시차 + 기존 자동 컨텍스트 퓨전
+GPU 0, 16장면. 깨끗한 SGM 시차로 오염 우영상을 워프하고 기존 CUDA 퓨전에 오염 좌영상·워프·유효 마스크만 입력했다. 오염 시차 퓨전 대비 106건 모두 PSNR·SSIM 상승. 평균 22.91→23.65 dB, 0.8183→0.8280, 유지 검출 62→58/118, 신규 16→15, 선 72.25→72.33%. 같은 깨끗한 시차 정답 눈 선택은 27.46 dB, IDT 25.37 dB. 자동 퓨전은 IDT에 PSNR 27승, SSIM 0승. 013/003 고정 영역 (8,240), 144×96의 PSNR 순서대로 오염 시차 퓨전 25.29, 깨끗한 시차 퓨전 30.03, 깨끗한 시차 정답 선택 32.57, IDT 37.01 dB. [106건 기록](../logs/runs/zed2-clean-disparity-fusion-v1/records.json) · [동일 위치 확대](../logs/runs/zed2-clean-disparity-fusion-v1/zoom.png) · [코드](../logs/runs/zed2-clean-disparity-fusion-v1/zed_clean_disparity_fusion.py).
+
+### ZED 2 검증 13장면 89쌍 · 오염 시차와 오른눈 가중치
+기존 GPU SGM·퓨전 고정, 유효 픽셀만 가중치로 묶고 깨끗한 왼쪽 휘도와 대조. 퓨전 색 보정 후 오른눈이 더 가까운 비율은 α=0, (0,.1], (.1,.25], (.25,.5], (.5,.75], (.75,1] 순서로 33.03, 37.03, 59.60, 79.09, 91.94, 96.33%. 유효 픽셀의 95.33%가 α=0. 정답 기준 오른쪽이 더 유리한 픽셀에서 얻을 수 있는 제곱오차 감소량의 68.01%가 이 구간에 있으나 구간 전체를 오른쪽으로 복사하면 픽셀당 MSE 172.64 증가. α를 두 배(최대 1)로 만들면 23.2522→23.3386 dB, 87/89건, 장면 평균 13/13 개선. 기존 설정 유지, 검증 진단에 한정. [건별·구간별 집계](../logs/runs/zed2-weight-val89-v1/records.json) · [코드](../logs/runs/zed2-weight-val89-v1/zed_weight_val89.py).

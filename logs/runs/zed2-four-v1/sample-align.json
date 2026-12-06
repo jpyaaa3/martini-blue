@@ -1,0 +1,22 @@
+[
+  {
+    "file": "000_001.png",
+    "width": 624,
+    "height": 336,
+    "inliers": 207,
+    "mutual": 220,
+    "median_left_minus_right_y": -1.15557861328125,
+    "median_abs_y": 1.15557861328125,
+    "p90_abs_y": 1.3929443359375
+  },
+  {
+    "file": "001_001.png",
+    "width": 624,
+    "height": 336,
+    "inliers": 199,
+    "mutual": 220,
+    "median_left_minus_right_y": -1.0558013916015625,
+    "median_abs_y": 1.0558013916015625,
+    "p90_abs_y": 1.5012375116348267
+  }
+]

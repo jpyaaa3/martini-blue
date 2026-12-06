@@ -1,0 +1,1929 @@
+{
+  "summary": {
+    "yam": {
+      "median": 1.2273918935097754,
+      "p95": 1.325698605272919,
+      "total": 131.41363471420482,
+      "max_rgb_difference": 0,
+      "peak_alloc_MiB": 0
+    },
+    "fusion": {
+      "median": 1.359464584151283,
+      "p95": 1.4595679490594193,
+      "total": 145.43134451820515,
+      "max_rgb_difference": 0,
+      "peak_alloc_MiB": 0
+    },
+    "alignment_median": 1.2015792655292898
+  },
+  "records": [
+    {
+      "scene": "000",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.2180599581915885,
+      "align_seconds": 1.203120738035068,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3596782621461898,
+      "align_seconds": 1.203120738035068,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.207379332743585,
+      "align_seconds": 1.1919481598306447,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3511554137803614,
+      "align_seconds": 1.1919481598306447,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2041500040795654,
+      "align_seconds": 1.1891988061834127,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3473998131230474,
+      "align_seconds": 1.1891988061834127,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2070635783020407,
+      "align_seconds": 1.1896008402109146,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3478904883377254,
+      "align_seconds": 1.1896008402109146,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.2115202259737998,
+      "align_seconds": 1.1899567989166826,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.348937660921365,
+      "align_seconds": 1.1899567989166826,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2132126772776246,
+      "align_seconds": 1.1919990212190896,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.350100968265906,
+      "align_seconds": 1.1919990212190896,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "007",
+      "method": "yam",
+      "seconds": 1.2186574849765748,
+      "align_seconds": 1.1961870749946684,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "007",
+      "method": "fusion",
+      "seconds": 1.3512734959367663,
+      "align_seconds": 1.1961870749946684,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "008",
+      "method": "yam",
+      "seconds": 1.2273324159905314,
+      "align_seconds": 1.2006041679996997,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "008",
+      "method": "fusion",
+      "seconds": 1.3590954670216888,
+      "align_seconds": 1.2006041679996997,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "009",
+      "method": "yam",
+      "seconds": 1.2278849619906396,
+      "align_seconds": 1.1987470658496022,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "000",
+      "case": "009",
+      "method": "fusion",
+      "seconds": 1.3558422687929124,
+      "align_seconds": 1.1987470658496022,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.205831600818783,
+      "align_seconds": 1.186187855899334,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3431875808164477,
+      "align_seconds": 1.186187855899334,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2737097539938986,
+      "align_seconds": 1.2534428830258548,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.4085536592174321,
+      "align_seconds": 1.2534428830258548,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.3055917569436133,
+      "align_seconds": 1.2797536149155349,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.4372204928658903,
+      "align_seconds": 1.2797536149155349,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.3706169100478292,
+      "align_seconds": 1.341125045903027,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.5048475358635187,
+      "align_seconds": 1.341125045903027,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.3385206460952759,
+      "align_seconds": 1.3067749140318483,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "001",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.4671228621155024,
+      "align_seconds": 1.3067749140318483,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.2145770268980414,
+      "align_seconds": 1.1925646339077502,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3488804218359292,
+      "align_seconds": 1.1925646339077502,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2157456651329994,
+      "align_seconds": 1.1933390190824866,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3488636990077794,
+      "align_seconds": 1.1933390190824866,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2022304371930659,
+      "align_seconds": 1.1813386750873178,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3389625372365117,
+      "align_seconds": 1.1813386750873178,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2498216768726707,
+      "align_seconds": 1.220280828885734,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3801319228950888,
+      "align_seconds": 1.220280828885734,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.2436653231270611,
+      "align_seconds": 1.2201986729633063,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.3758965940214694,
+      "align_seconds": 1.2201986729633063,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2750798119232059,
+      "align_seconds": 1.2509573819115758,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "002",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.4078641140367836,
+      "align_seconds": 1.2509573819115758,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.1373881921172142,
+      "align_seconds": 1.1208503351081163,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.28876209910959,
+      "align_seconds": 1.1208503351081163,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.1586664069909602,
+      "align_seconds": 1.1375404209829867,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.2979895069729537,
+      "align_seconds": 1.1375404209829867,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2169373291544616,
+      "align_seconds": 1.1981923680286855,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.354742939118296,
+      "align_seconds": 1.1981923680286855,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2074717830400914,
+      "align_seconds": 1.1853047900367528,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3403396331705153,
+      "align_seconds": 1.1853047900367528,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.2364230768289417,
+      "align_seconds": 1.2143164109438658,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.3761875319760293,
+      "align_seconds": 1.2143164109438658,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.214469022816047,
+      "align_seconds": 1.1854623078834265,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "003",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.3485659298021346,
+      "align_seconds": 1.1854623078834265,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.220147656975314,
+      "align_seconds": 1.196829176042229,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.360020532971248,
+      "align_seconds": 1.196829176042229,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2432107250206172,
+      "align_seconds": 1.2171979839913547,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3812467569950968,
+      "align_seconds": 1.2171979839913547,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2397701537702233,
+      "align_seconds": 1.2141969858203083,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3742406629025936,
+      "align_seconds": 1.2141969858203083,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2515064890030771,
+      "align_seconds": 1.2228851120453328,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.38240298605524,
+      "align_seconds": 1.2228851120453328,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.2298671111930162,
+      "align_seconds": 1.200088198063895,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.3580151579808444,
+      "align_seconds": 1.200088198063895,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2613570836838335,
+      "align_seconds": 1.2271699127741158,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "004",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.3845068076625466,
+      "align_seconds": 1.2271699127741158,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "005",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.2121538501232862,
+      "align_seconds": 1.1870072321034968,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "005",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.353369712131098,
+      "align_seconds": 1.1870072321034968,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "005",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2173360511660576,
+      "align_seconds": 1.1923811631277204,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "005",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3570550121366978,
+      "align_seconds": 1.1923811631277204,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "005",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2218033918179572,
+      "align_seconds": 1.1904088698793203,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "005",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3551026498898864,
+      "align_seconds": 1.1904088698793203,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.1890842099674046,
+      "align_seconds": 1.1701813070103526,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3300044708885252,
+      "align_seconds": 1.1701813070103526,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.1849807798862457,
+      "align_seconds": 1.16279755695723,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3209484349936247,
+      "align_seconds": 1.16279755695723,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2231540530920029,
+      "align_seconds": 1.1951177271548659,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3539133530575782,
+      "align_seconds": 1.1951177271548659,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2539509199559689,
+      "align_seconds": 1.2264197580516338,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "006",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.4001211829017848,
+      "align_seconds": 1.2264197580516338,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.2181977350264788,
+      "align_seconds": 1.2025521870236844,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3651583220344037,
+      "align_seconds": 1.2025521870236844,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2131098918616772,
+      "align_seconds": 1.1944178598932922,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3553486128803343,
+      "align_seconds": 1.1944178598932922,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.1844755429774523,
+      "align_seconds": 1.1694988780654967,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3255091470200568,
+      "align_seconds": 1.1694988780654967,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.194810763001442,
+      "align_seconds": 1.1793769649229944,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3425989479292184,
+      "align_seconds": 1.1793769649229944,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.2265941719524562,
+      "align_seconds": 1.2018758088815957,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.3688075658865273,
+      "align_seconds": 1.2018758088815957,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2261516561266035,
+      "align_seconds": 1.2013407570775598,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "007",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.36146624898538,
+      "align_seconds": 1.2013407570775598,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.193749292055145,
+      "align_seconds": 1.1784025740344077,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3401739040855318,
+      "align_seconds": 1.1784025740344077,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2092341841198504,
+      "align_seconds": 1.191118662012741,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3549146591685712,
+      "align_seconds": 1.191118662012741,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2015620900783688,
+      "align_seconds": 1.1846533720381558,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3437038720585406,
+      "align_seconds": 1.1846533720381558,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2159180340822786,
+      "align_seconds": 1.1974565549753606,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3568695690482855,
+      "align_seconds": 1.1974565549753606,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.1969098660629243,
+      "align_seconds": 1.1795188609976321,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.3410906470380723,
+      "align_seconds": 1.1795188609976321,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2514780089259148,
+      "align_seconds": 1.2305591809563339,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.3861465537920594,
+      "align_seconds": 1.2305591809563339,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "007",
+      "method": "yam",
+      "seconds": 1.2222188981249928,
+      "align_seconds": 1.2020571019966155,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "008",
+      "case": "007",
+      "method": "fusion",
+      "seconds": 1.360366023145616,
+      "align_seconds": 1.2020571019966155,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.2618213437963277,
+      "align_seconds": 1.2386576819699258,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3992997489403933,
+      "align_seconds": 1.2386576819699258,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.315265439916402,
+      "align_seconds": 1.2872028059791774,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.448471438838169,
+      "align_seconds": 1.2872028059791774,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.311450214125216,
+      "align_seconds": 1.2818546469788998,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.4439062918536365,
+      "align_seconds": 1.2818546469788998,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2873832571785897,
+      "align_seconds": 1.2560940210241824,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.4189603340346366,
+      "align_seconds": 1.2560940210241824,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.3257156601175666,
+      "align_seconds": 1.295742039103061,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.4569019782356918,
+      "align_seconds": 1.295742039103061,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2994435857981443,
+      "align_seconds": 1.2687380148563534,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.4269459389615804,
+      "align_seconds": 1.2687380148563534,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "007",
+      "method": "yam",
+      "seconds": 1.34401213680394,
+      "align_seconds": 1.3109050868079066,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "007",
+      "method": "fusion",
+      "seconds": 1.4713435876183212,
+      "align_seconds": 1.3109050868079066,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "008",
+      "method": "yam",
+      "seconds": 1.324946000939235,
+      "align_seconds": 1.2939792729448527,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "009",
+      "case": "008",
+      "method": "fusion",
+      "seconds": 1.4534795170184225,
+      "align_seconds": 1.2939792729448527,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.235933095915243,
+      "align_seconds": 1.2178761910181493,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.380080247996375,
+      "align_seconds": 1.2178761910181493,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2363811172544956,
+      "align_seconds": 1.2170982412062585,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3762666820548475,
+      "align_seconds": 1.2170982412062585,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2541829941328615,
+      "align_seconds": 1.2331991230603307,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3921971970703453,
+      "align_seconds": 1.2331991230603307,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.325647440738976,
+      "align_seconds": 1.303450496867299,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.4689740429166704,
+      "align_seconds": 1.303450496867299,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.3073602402582765,
+      "align_seconds": 1.2849403561558574,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.4428965530823916,
+      "align_seconds": 1.2849403561558574,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.328140321886167,
+      "align_seconds": 1.3028197060339153,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.465914716012776,
+      "align_seconds": 1.3028197060339153,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "007",
+      "method": "yam",
+      "seconds": 1.3216776149347425,
+      "align_seconds": 1.2939804589841515,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "007",
+      "method": "fusion",
+      "seconds": 1.4604566060006618,
+      "align_seconds": 1.2939804589841515,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "008",
+      "method": "yam",
+      "seconds": 1.266117756254971,
+      "align_seconds": 1.2374270581640303,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "008",
+      "method": "fusion",
+      "seconds": 1.3971981750801206,
+      "align_seconds": 1.2374270581640303,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "009",
+      "method": "yam",
+      "seconds": 1.3005100837908685,
+      "align_seconds": 1.2696830448694527,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "009",
+      "method": "fusion",
+      "seconds": 1.4295424688607454,
+      "align_seconds": 1.2696830448694527,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "010",
+      "method": "yam",
+      "seconds": 1.2739034099504352,
+      "align_seconds": 1.2452409910038114,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "010",
+      "case": "010",
+      "method": "fusion",
+      "seconds": 1.4037499320693314,
+      "align_seconds": 1.2452409910038114,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.2896486623212695,
+      "align_seconds": 1.2633870961144567,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.424914730945602,
+      "align_seconds": 1.2633870961144567,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2811755377333611,
+      "align_seconds": 1.245741471881047,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.4052416349295527,
+      "align_seconds": 1.245741471881047,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2917678360827267,
+      "align_seconds": 1.2528430400416255,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.411721983924508,
+      "align_seconds": 1.2528430400416255,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.3135850289836526,
+      "align_seconds": 1.268129883799702,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.425566388759762,
+      "align_seconds": 1.268129883799702,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.306759482016787,
+      "align_seconds": 1.2490363570395857,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.4085188370663673,
+      "align_seconds": 1.2490363570395857,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.350659801857546,
+      "align_seconds": 1.3000725698657334,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "011",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.4550131168216467,
+      "align_seconds": 1.3000725698657334,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.2385943201370537,
+      "align_seconds": 1.2042615690734237,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.359250906156376,
+      "align_seconds": 1.2042615690734237,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.185589371016249,
+      "align_seconds": 1.1481439180206507,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.2976902211084962,
+      "align_seconds": 1.1481439180206507,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.247897855937481,
+      "align_seconds": 1.2144064819440246,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3726203918922693,
+      "align_seconds": 1.2144064819440246,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2582589611411095,
+      "align_seconds": 1.2164620740804821,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3776441509835422,
+      "align_seconds": 1.2164620740804821,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.2967786509543657,
+      "align_seconds": 1.2537357381079346,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.4055638499557972,
+      "align_seconds": 1.2537357381079346,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2219550830777735,
+      "align_seconds": 1.1822439800016582,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.3392895290162414,
+      "align_seconds": 1.1822439800016582,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "007",
+      "method": "yam",
+      "seconds": 1.2301167140249163,
+      "align_seconds": 1.1850116490386426,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "012",
+      "case": "007",
+      "method": "fusion",
+      "seconds": 1.3404633949976414,
+      "align_seconds": 1.1850116490386426,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.200910264858976,
+      "align_seconds": 1.1767593869008124,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3315722059924155,
+      "align_seconds": 1.1767593869008124,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.19442815403454,
+      "align_seconds": 1.1679838499985635,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3208760230336338,
+      "align_seconds": 1.1679838499985635,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.1871342223603278,
+      "align_seconds": 1.1593957501463592,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3159693360794336,
+      "align_seconds": 1.1593957501463592,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.2382985171861947,
+      "align_seconds": 1.2044757390394807,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.361929845996201,
+      "align_seconds": 1.2044757390394807,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.2392060202546418,
+      "align_seconds": 1.2089674391318113,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.370771688176319,
+      "align_seconds": 1.2089674391318113,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2501781089231372,
+      "align_seconds": 1.2152740329038352,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.3717450241092592,
+      "align_seconds": 1.2152740329038352,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "007",
+      "method": "yam",
+      "seconds": 1.2459210259839892,
+      "align_seconds": 1.2121800060849637,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "007",
+      "method": "fusion",
+      "seconds": 1.372343358118087,
+      "align_seconds": 1.2121800060849637,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "008",
+      "method": "yam",
+      "seconds": 1.2443857199978083,
+      "align_seconds": 1.2066357450094074,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "013",
+      "case": "008",
+      "method": "fusion",
+      "seconds": 1.3661799100227654,
+      "align_seconds": 1.2066357450094074,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.1840770239941776,
+      "align_seconds": 1.1623634409625083,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3182450928725302,
+      "align_seconds": 1.1623634409625083,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.2134180169086903,
+      "align_seconds": 1.1901934340130538,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.3596965060569346,
+      "align_seconds": 1.1901934340130538,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.2204094550106674,
+      "align_seconds": 1.1957682131323963,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3516628011129797,
+      "align_seconds": 1.1957682131323963,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.1878770550247282,
+      "align_seconds": 1.1627418750431389,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3117973250336945,
+      "align_seconds": 1.1627418750431389,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.1865699233021587,
+      "align_seconds": 1.155847370158881,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.305270855082199,
+      "align_seconds": 1.155847370158881,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.1991219548508525,
+      "align_seconds": 1.169570495840162,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "014",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.324757912894711,
+      "align_seconds": 1.169570495840162,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "001",
+      "method": "yam",
+      "seconds": 1.183515537995845,
+      "align_seconds": 1.1662115058861673,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "001",
+      "method": "fusion",
+      "seconds": 1.3209238650742918,
+      "align_seconds": 1.1662115058861673,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "002",
+      "method": "yam",
+      "seconds": 1.1888755501713604,
+      "align_seconds": 1.1685200170613825,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "002",
+      "method": "fusion",
+      "seconds": 1.319007254904136,
+      "align_seconds": 1.1685200170613825,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "003",
+      "method": "yam",
+      "seconds": 1.1888027482200414,
+      "align_seconds": 1.167576669016853,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "003",
+      "method": "fusion",
+      "seconds": 1.3202565039973706,
+      "align_seconds": 1.167576669016853,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "004",
+      "method": "yam",
+      "seconds": 1.20863003609702,
+      "align_seconds": 1.186205028090626,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "004",
+      "method": "fusion",
+      "seconds": 1.3397863740101457,
+      "align_seconds": 1.186205028090626,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "005",
+      "method": "yam",
+      "seconds": 1.200344557641074,
+      "align_seconds": 1.179389570839703,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "005",
+      "method": "fusion",
+      "seconds": 1.3321926649659872,
+      "align_seconds": 1.179389570839703,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "006",
+      "method": "yam",
+      "seconds": 1.2274513710290194,
+      "align_seconds": 1.2002525171265006,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "006",
+      "method": "fusion",
+      "seconds": 1.3525114993099123,
+      "align_seconds": 1.2002525171265006,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "007",
+      "method": "yam",
+      "seconds": 1.222421454032883,
+      "align_seconds": 1.1911389511078596,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "007",
+      "method": "fusion",
+      "seconds": 1.3429500891361386,
+      "align_seconds": 1.1911389511078596,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "008",
+      "method": "yam",
+      "seconds": 1.2343154537957162,
+      "align_seconds": 1.2031577529851347,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "008",
+      "method": "fusion",
+      "seconds": 1.3552607209421694,
+      "align_seconds": 1.2031577529851347,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "009",
+      "method": "yam",
+      "seconds": 1.2299238538835198,
+      "align_seconds": 1.2018177739810199,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    },
+    {
+      "scene": "015",
+      "case": "009",
+      "method": "fusion",
+      "seconds": 1.3529583760537207,
+      "align_seconds": 1.2018177739810199,
+      "peak_alloc_MiB": 0,
+      "max_rgb_difference": 0
+    }
+  ]
+}
