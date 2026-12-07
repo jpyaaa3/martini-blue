@@ -601,3 +601,7 @@ GPU 0, 16장면. 깨끗한 SGM 시차로 오염 우영상을 워프하고 기존
 저장된 방법별 오라클 결과에서 같은 영역을 채점했다. 010/004 건물 (72,48)에서는 무보정 대비 Y-PSNR이 일반 +1.46 dB, 풀오라클 +6.91 dB였다. 007/001 벽 (72,192)에서는 일반 −26.60 dB, 풀오라클 0.00 dB였고 오픈북 결과는 왼눈 입력과 전 픽셀이 같았다. 오픈북은 깨끗한 시차와 영역별 정답 선택을 동시에 사용하므로 이 두 사례만으로 각각의 효과를 분리할 수 없다. 퓨전 사례는 010/004 +2.22 dB, 009/005 −0.39 dB였다. 수치는 해당 확대 영역에 한정한다.
 
 [오픈북 비교 그림](presentation/yam-open-book.png) · [확대 좌표](presentation/zed2-talk-crops/examples.json) · [슬라이드 생성 코드](presentation/build.mjs). 재생성에는 Node.js와 Artifact Tool이 필요하다. ARTIFACT_TOOL_UTILS에 발표 도구의 artifact_tool_utils.mjs 경로를 지정하고, 설치형 패키지 대신 번들 런타임을 쓸 때는 ARTIFACT_TOOL_ENTRY에 artifact_tool.mjs 경로를 지정한다. 다음 발표 검토 시 일반 사례 바로 다음의 오픈북 사례와 전체 106쌍 결과를 구분해 설명한다.
+
+### 2026-12-07 · Codex · ZED 2 테스트 전체 복원 PNG 공유
+
+[결과 폴더](../outputs/zed2-test/)에 106쌍의 저장된 복원 출력 848장을 실험별로 공유했다. zed2-four-v1은 기본 4방법 424장, zed2-libsgm-v1은 GPU SGM 퓨전 106장, zed2-cuda-yam-v1은 GPU 야마시타 106장, zed2-method-oracles-v1은 방법별 풀오라클 212장이다. 모든 PNG의 SHA-256을 실험 서버 파일과 대조했다. 팀원은 결과 폴더에서 sha256sum -c SHA256SUMS로 파일을 검증할 수 있다.
