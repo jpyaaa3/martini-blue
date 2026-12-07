@@ -8,7 +8,7 @@ const p=Presentation.create({slideSize:{width:1280,height:720}});
 const ink='#2A1F15', teal='#805331', bg='#F4EAD0', pale='#FAF3DC', white='#FFF9EB';
 const lin={style:'solid',fill:'none',width:0};
 function txt(s,t,x,y,w,h,pt=24,c=ink,b=false){
- const center = s===p.slides.items[0] || (p.slides.items.length===14 && s===p.slides.items[13]);
+ const center = s===p.slides.items[0] || (p.slides.items.length===15 && s===p.slides.items[14]);
  let sh=s.shapes.add({name:t.slice(0,40),geometry:'textbox',position:{left:x,top:y,width:w,height:h},fill:'none',line:lin});
  sh.text=t;sh.text.style={typeface:pt>=32?'Quicksand':'Inter',fontSize:pt+'pt',color:c,bold:b,alignment:center?'center':'left',verticalAlignment:'middle',insets:{left:0,right:0,top:0,bottom:0}};return sh;
 }
@@ -86,6 +86,21 @@ for(const [m,title,caption,script] of cases){
  txt(s,'Clean-reference hints help clear the building and preserve the wall.',36,603,1210,66,23,ink,true);
  notes(s,'Examples · 0:30',['These are the same two crops as on the previous slide. The open-book method estimates disparity from the clean pair and uses the clean left reference to choose one wet view per candidate region by luminance error. The output takes its pixels from the wet views. Scores show local Y-PSNR change from wet left. The building improves by 6.91 dB versus 1.46 dB with automatic decisions. The wall crop is pixel-identical to the wet left, versus a loss of 26.60 dB with automatic decisions.'],['zed2-method-oracles-v1','zed2-talk-crops/examples.json']);
  }
+ if(m==='yam'){
+ s=page('Li GFF on the same building and wall');
+ const xx=[40,284,528,772,1016];
+ const headers=['Wet left','Raw wet right','Closed book','Open book','Clean left'];
+ for(let j=0;j<5;j++)txt(s,headers[j],xx[j],115,232,42,18,teal,true);
+ for(const [i,tag] of ['gain','loss'].entries()){
+ const top=170+207*i;
+ const files=['yam_'+tag+'_wet','yam_'+tag+'_raw','li_'+tag+'_wet','li_'+tag+'_hint','yam_'+tag+'_ref'];
+ for(const [j,file] of files.entries())await img(s,'zed2-talk-crops/'+file,xx[j],top,222,148);
+ txt(s,i?'Wall':'Building',xx[0],top+151,225,40,17,teal,true);
+ txt(s,i?'−24.80 dB':'+2.55 dB',xx[2],top+151,225,40,17,teal,true);
+ txt(s,i?'−2.03 dB':'+6.62 dB',xx[3],top+151,225,40,17,teal,true);}
+ txt(s,'Hints reduce damage on the wall. They do not fully preserve it.',40,607,1200,62,23,ink,true);
+ notes(s,'Examples · 0:30',['The raw right column shows the original camera crop at the same image coordinates. Restoration uses a disparity warp internally. Each dB value is the change in crop Y-PSNR from the wet left. Building: 010/004 at (72,48). Wall: 007/001 at (72,192). Both crops are 144 by 96. The open-book diagnostic uses clean disparity and selects the initial eye by luminance error to the clean left. Guided filtering and the two-scale blend still operate. The wall begins unusually close to the clean reference.'],['zed2-gff106-v1/records.json','https://doi.org/10.1109/TIP.2013.2244222']);
+ }
  continue;}
  for(let j=0;j<3;j++) txt(s,['Wet input','Restored','Clean reference'][j],243+j*318,118,302,44,19,teal,true);
  for(let i=0;i<2;i++){let kind=['gain','loss'][i],e=examples[m+'_'+kind];let yy=172+i*210;
@@ -129,6 +144,6 @@ s=page('Q&A   Do we need a learned droplet detector?');
 table(s,[['89 validation pairs','Share of valid pixels','Right view closer'],['Right-view weight = 0','95.33%','33.0%'],['Right-view weight > 0.75','0.16%','96.3%']],60,165,[452,370,338],87,20);
 txt(s,'High weights usually identified the better view.\nVery few pixels received a high weight.',60,492,1150,135,25);
 notes(s,"Q&A · about 40 seconds",["We have not established that learning is necessary. On a separate validation split of 89 pairs, a right-view weight above 0.75 meant the right pixel was closer to the clean target 96.3 percent of the time. But only 0.16 percent of valid pixels received such a high weight. The rule already identifies some good candidates; the harder part is extending that judgment to more of the image."],['zed2-weight-val89-v1/records.json']);
-await (await PresentationFile.exportPptx(p)).save(path.join(dir,'Rain - Yamashita Open Book.pptx'));
-const b=await p.export({slide:p.slides.items[3],format:'png',scale:1});
-await fs.writeFile(path.join(dir,'yam-open-book.png'),new Uint8Array(await b.arrayBuffer()));
+await (await PresentationFile.exportPptx(p)).save(path.join(dir,'Rain - Li GFF Cases.pptx'));
+const b=await p.export({slide:p.slides.items[4],format:'png',scale:1});
+await fs.writeFile(path.join(dir,'li-gff-cases.png'),new Uint8Array(await b.arrayBuffer()));

@@ -605,3 +605,12 @@ GPU 0, 16장면. 깨끗한 SGM 시차로 오염 우영상을 워프하고 기존
 ### 2026-12-07 · Codex · ZED 2 테스트 전체 복원 PNG 공유
 
 [결과 폴더](../outputs/zed2-test/)에 106쌍의 저장된 복원 출력 848장을 실험별로 공유했다. zed2-four-v1은 기본 4방법 424장, zed2-libsgm-v1은 GPU SGM 퓨전 106장, zed2-cuda-yam-v1은 GPU 야마시타 106장, zed2-method-oracles-v1은 방법별 풀오라클 212장이다. 모든 PNG의 SHA-256을 실험 서버 파일과 대조했다. 팀원은 결과 폴더에서 sha256sum -c SHA256SUMS로 파일을 검증할 수 있다.
+
+### 2026-12-07 · Codex · ZED 2 Li GFF 106쌍
+
+16장면 106쌍, 624×336. 기존 GPU 0 libSGM 정렬을 고정하고 MATLAB R2026a 단일 스레드로 318개 출력을 생성했다. VIFB 커밋 22b2ea9d91499cc5962d9bdcae9c290270f0fade의 methods/GFF/GFF.m, r1=45, eps1=0.3, r2=7, eps2=1e-6. Image Processing Toolbox 대신 기존 파일럿의 fspecial 및 imfilter 호환 함수 사용. 무효 대응은 GFF 전후 모두 오염 왼눈으로 대체했다. wet은 정답 미사용, clean은 깨끗한 시차만 제공, hint는 깨끗한 시차에 더해 깨끗한 왼쪽 기준 Y 절대오차가 더 작은 눈의 초기 이진 지도(동점 왼눈)를 제공했다. hint에서도 기본층과 세부층 가중치 필터는 원래대로 적용하므로 최종 출력 이론적 상한을 뜻하지 않는다. 같은 기존 YOLOX/LSD/저자 PSNR·SSIM 평가기로 채점하고 기존 결과와 촬영 키를 전수 대조했다. 무보정 대비 closed GFF의 PSNR은 61승 45패, SSIM은 8승 98패였다. GFF 공통 GPU 지연시간 미측정. 보고서 성능표에서는 문헌 GFF와 팀 가중평균을 별도 비교군으로 구분한다.
+[방법별 표](../logs/runs/zed2-gff106-v1/comparison.csv) · [건별 점수](../logs/runs/zed2-gff106-v1/records.json). 원격 출력은 artifacts/runs/zed2-gff106-v1/outputs 아래에 있다. setup_gff.ps1로 원본 MATLAB 소스와 초기 지도 치환본을 준비하고, 서버 루트에서 prepare.py, inputs 디렉터리 옆에서 run_gff106.m, 평가 서버 루트에서 score.py 순으로 실행한다.
+
+### Li GFF 발표 사례 · 2026-12-07 · Codex
+
+[발표자료](<presentation/Rain - Li GFF Cases.pptx>) 5번에 기존 야마시타와 같은 위치의 [건물·벽돌 비교](presentation/li-gff-cases.png)를 추가했다. 열은 오염 왼눈, raw 오른눈, 클로즈드북, 오픈북, 깨끗한 왼눈 순이다. 144×96 영역의 무보정 대비 Y-PSNR 변화는 건물 010/004 (72,48)에서 +2.55/+6.62 dB, 벽 007/001 (72,192)에서 −24.80/−2.03 dB다. 기존 확대 그림과 왼눈 입력·정답의 픽셀 일치를 확인했다.
